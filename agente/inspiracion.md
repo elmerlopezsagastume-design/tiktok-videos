@@ -16,3 +16,7 @@
 ## Estilo 3D (pedido de Elmer, 2026-12-25)
 - Elmer mostró una cuenta con millones de vistas: cada escena es un mundo animado 3D a pantalla completa (personajes tipo muñeco, lugares), texto mínimo arriba y subtítulos. Quiere ese estilo.
 - Desde ahora TODAS las escenas llevan "escena3d" (ver agente/escenas3d/mundo.html). Elegir el set que cuente la escena (fuego = incendio, grafica baja = crisis, escenario + confeti = éxito, banco + triste = rechazo, garaje = inicio humilde, mundo = presencia global). Variar cámara y set entre escenas seguidas.
+- CÓMO GENERARLO (importante para las corridas): el render 3D tarda 12 a 15 minutos, más que el límite de un comando. Córrelo en segundo plano:
+  `nohup python3 agente/render.py guiones/ARCHIVO.json videos/ARCHIVO.mp4 > /tmp/render.log 2>&1 &` y revisa /tmp/render.log cada 5 minutos (sleep 300) hasta que salga "VOZ: ..." y la duración.
+  Formato de cada escena: "escena3d": {"set","efecto","camara","cielo","pose","letrero","direccion"} (lista de opciones al inicio de agente/render.py; ejemplo completo: guiones/2026-12-25-1452-lego.json). La portada lleva también "escena3d" (la escena más dramática). En "letrero" solo años o palabras, nunca marcas.
+  Revisa el cuadro 0 (portada) y 3 cuadros más. Si el 3D falla dos veces, quita "escena3d" y publica con la portada simple, y avísale a Elmer.
