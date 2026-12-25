@@ -7,91 +7,188 @@
    "titulo": "SE INCENDIÓ DOS VECES",
    "texto": "Hoy vende miles de millones. Empezó en un taller de madera que se quemó dos veces.",
    "voz": "Esta empresa hoy vende miles de millones de dólares. Pero empezó en un taller de madera que se incendió dos veces, y después casi quiebra.",
-   "emoji": "🔥"
+   "emoji": "🔥",
+   "escena3d": {
+    "set": "taller",
+    "efecto": "fuego",
+    "cielo": "noche",
+    "camara": "alejar",
+    "pose": "triste"
+   }
   },
   {
    "titulo": "BILLUND, DINAMARCA",
    "texto": "1916: el carpintero Ole Kirk Christiansen compró un taller con sus ahorros.",
    "voz": "Es la historia de LEGO. En mil novecientos dieciséis, el carpintero Ole Kirk Christiansen compró un taller en Billund, Dinamarca.",
-   "emoji": "🪚"
+   "emoji": "🪚",
+   "escena3d": {
+    "set": "taller",
+    "cielo": "atardecer",
+    "letrero": "1916",
+    "camara": "acercar"
+   }
   },
   {
    "titulo": "EL PRIMER GOLPE",
    "texto": "1924: un incendio accidental destruyó su taller y la casa de su familia.",
    "voz": "En mil novecientos veinticuatro, un incendio accidental destruyó su taller y la casa de su familia. Volvió a construir.",
-   "emoji": "🏚️"
+   "emoji": "🏚️",
+   "escena3d": {
+    "set": "taller",
+    "efecto": "fuego",
+    "cielo": "noche",
+    "pose": "triste",
+    "camara": "orbita",
+    "variante": 5
+   }
   },
   {
    "titulo": "LLEGA LA GRAN DEPRESIÓN",
    "texto": "Los granjeros de la zona no tenían dinero. Sus clientes no podían pagarle.",
    "voz": "Luego llegó la Gran Depresión. Sus clientes, granjeros sin dinero, no podían pagarle.",
-   "emoji": "📉"
+   "emoji": "📉",
+   "escena3d": {
+    "set": "grafica",
+    "direccion": "baja",
+    "camara": "frente"
+   }
   },
   {
    "titulo": "ESCALERAS Y JUGUETES",
    "texto": "1932: para sobrevivir hacía escaleras, tablas de planchar y juguetes de madera.",
    "voz": "En mil novecientos treinta y dos, para sobrevivir, hacía escaleras, tablas de planchar y juguetes de madera.",
-   "emoji": "🪜"
+   "emoji": "🪜",
+   "escena3d": {
+    "set": "taller",
+    "cielo": "dia",
+    "letrero": "1932",
+    "camara": "orbita",
+    "variante": 3
+   }
   },
   {
    "titulo": "JUEGA BIEN",
    "texto": "1934: nace el nombre LEGO, de las palabras danesas leg godt: juega bien.",
    "voz": "En mil novecientos treinta y cuatro nace el nombre LEGO, del danés leg godt: juega bien.",
-   "emoji": "🧸"
+   "emoji": "🧸",
+   "escena3d": {
+    "set": "casa",
+    "cielo": "dia",
+    "pose": "celebrando",
+    "camara": "acercar"
+   }
   },
   {
    "titulo": "OTRA VEZ DESDE CERO",
    "texto": "1942: otro incendio destruyó la fábrica, el inventario y los planos.",
    "voz": "En mil novecientos cuarenta y dos, otro incendio destruyó la fábrica y los planos. Con un préstamo, la levantó otra vez.",
-   "emoji": "🧯"
+   "emoji": "🧯",
+   "escena3d": {
+    "set": "fabrica",
+    "efecto": "fuego",
+    "cielo": "noche",
+    "pose": "triste",
+    "camara": "alejar"
+   }
   },
   {
    "titulo": "EL GIRO: PLÁSTICO",
    "texto": "1947: primera máquina de plástico de un juguetero danés. 1949: primeros ladrillos.",
    "voz": "El giro: en mil novecientos cuarenta y siete compró una máquina de plástico, el primer juguetero danés en hacerlo. Dos años después, salieron los primeros ladrillos.",
-   "emoji": "🧱"
+   "emoji": "🧱",
+   "escena3d": {
+    "set": "fabrica",
+    "cielo": "dia",
+    "letrero": "1947",
+    "camara": "paneo"
+   }
   },
   {
    "titulo": "2003: LA GRAN CRISIS",
    "texto": "Perdió cerca de 210 millones de dólares. Sus ventas cayeron 26%.",
    "voz": "Pero en dos mil tres, LEGO casi se hunde. Perdió cerca de doscientos diez millones de dólares, y sus ventas cayeron veintiséis por ciento.",
-   "emoji": "⛈️"
+   "emoji": "⛈️",
+   "escena3d": {
+    "set": "oficina",
+    "pose": "triste",
+    "letrero": "2003",
+    "cielo": "noche",
+    "camara": "acercar"
+   }
   },
   {
    "titulo": "DEMASIADAS PIEZAS",
    "texto": "Pasó de unas 6 mil piezas distintas a más de 12 mil. No sabían cuánto costaban.",
    "voz": "¿El error? Crecer sin control: de unas seis mil piezas distintas a más de doce mil, sin saber cuánto costaba fabricar muchos sets.",
-   "emoji": "🧩"
+   "emoji": "🧩",
+   "escena3d": {
+    "set": "tienda",
+    "pose": "pensando",
+    "letrero": "12 MIL PIEZAS",
+    "camara": "frente"
+   }
   },
   {
    "titulo": "VOLVER A LO BÁSICO",
    "texto": "2004: nuevo director. Recortó piezas, revisó costos y volvió a los ladrillos clásicos.",
    "voz": "En dos mil cuatro llegó un nuevo director. Recortó piezas, revisó cada costo y volvió a lo básico: los ladrillos.",
-   "emoji": "🔧"
+   "emoji": "🔧",
+   "escena3d": {
+    "set": "oficina",
+    "pose": "señalando",
+    "letrero": "2004",
+    "camara": "orbita",
+    "variante": 4
+   }
   },
   {
    "titulo": "HOY: RÉCORD",
    "texto": "2024: ventas récord de más de 10 mil millones de dólares.",
    "voz": "¿Y hoy? En dos mil veinticuatro tuvo ventas récord, de más de diez mil millones de dólares.",
-   "emoji": "🏆"
+   "emoji": "🏆",
+   "escena3d": {
+    "set": "escenario",
+    "letrero": "2024",
+    "efecto": "confeti",
+    "camara": "frente"
+   }
   },
   {
    "titulo": "LA LECCIÓN",
    "texto": "Dos incendios, una depresión y una crisis. Tus problemas no son el final.",
    "voz": "La lección: si hoy tu negocio está en problemas, no eres el único. Construye otra vez, ladrillo por ladrillo.",
-   "emoji": "🌱"
+   "emoji": "🌱",
+   "escena3d": {
+    "set": "taller",
+    "cielo": "atardecer",
+    "pose": "celebrando",
+    "efecto": "brillos",
+    "camara": "orbita",
+    "variante": 8
+   }
   },
   {
    "titulo": "¿CUÁL SIGUE?",
    "texto": "¿Qué empresa quieres que cuente después? Comenta y sígueme para más.",
    "voz": "¿Qué empresa quieres que cuente después? Coméntalo y sígueme para más.",
-   "emoji": "💬"
+   "emoji": "💬",
+   "escena3d": {
+    "set": "mundo",
+    "camara": "acercar"
+   }
   }
  ],
  "portada": {
   "etiqueta": "Cómo empezó LEGO",
   "texto": "Se quemó dos veces y casi quiebra",
   "resalta": "quemó quiebra",
-  "emoji": "🔥"
+  "emoji": "🔥",
+  "escena3d": {
+   "set": "taller",
+   "efecto": "fuego",
+   "cielo": "noche",
+   "pose": "triste",
+   "camara": "frente"
+  }
  }
 }

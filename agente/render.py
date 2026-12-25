@@ -9,6 +9,11 @@ Uso: python3 render.py guion.json salida.mp4 [--sin-voz]
              sin narracion, para que Elmer grabe su propia voz leyendo los subtitulos (aporte original).
 Guion: {"idioma":"es|en","titulo","caption","escenas":[{"titulo","texto","voz","emoji"(opcional)}],
         "portada": {"etiqueta","texto","resalta","emoji"} (opcional; si falta se arma con la escena 1)}
+MODO 3D: si las escenas traen "escena3d": {"set","efecto","camara","cielo","letrero","pose","direccion","variante"},
+  el fondo de cada escena es un escenario 3D animado (agente/escenas3d/mundo.html, renderizado con render3d.js):
+  sets: taller garaje oficina ciudad banco fabrica tienda escenario dinero grafica casa mundo
+  efectos: ninguno fuego lluvia confeti monedas billetes brillos | camaras: orbita acercar alejar paneo arriba frente
+  cielos: dia atardecer noche tormenta | poses: parado celebrando triste trabajando pensando señalando caminando
 PORTADA: el primer cuadro del video es la portada que TikTok muestra en el perfil y en el feed.
   Se dibuja una portada llamativa (etiqueta de serie, emoji gigante, titular enorme con palabras
   resaltadas en amarillo) que se ve el primer segundo y luego pasa a la escena 1.
@@ -179,6 +184,20 @@ for s in escenas:
     starts.append(t); t += s["dur"]
 TOTAL = t
 NF = int(math.ceil(TOTAL * FPS))
+MODO3D = all(e.get("escena3d") for e in g["escenas"])
+BG3D = None
+if MODO3D:
+    CAMS = ["orbita", "acercar", "paneo", "alejar", "arriba", "orbita"]
+    tomas = []
+    for i, s_ in enumerate(escenas):
+        o = dict(s_["e"]["escena3d"]); o.setdefault("variante", i + 1)
+        o.setdefault("camara", CAMS[i % len(CAMS)])
+        n = int(round(s_["dur"] * FPS)) if i < len(escenas) - 1 else NF - sum(int(round(x["dur"] * FPS)) for x in escenas[:-1]) + 2
+        o["dur"] = n / FPS; tomas.append(o)
+    with open(f"{work}/plan3d.json", "w") as fp:
+        json.dump({"fps": FPS, "w": 720, "h": 1280, "tomas": tomas}, fp)
+    BG3D = f"{work}/fondo3d.mp4"
+    subprocess.run(["node", os.path.join(AQUI, "escenas3d", "render3d.js"), f"{work}/plan3d.json", BG3D], check=True)
 
 # ---------- 2. Audio: voz + musica + efectos ----------
 n = int(TOTAL * SR) + SR
@@ -240,8 +259,8 @@ wav_final = f"{work}/mix.f32"
 # ---------- 3. Capas por escena ----------
 for i, s in enumerate(escenas):
     pal = PALETAS[i % len(PALETAS)]; acc = pal[2]
-    s["bg"] = fondo(pal, i)
-    s["tit"] = capa_titulo(s["e"]["titulo"], acc)
+    s["bg"] = None if MODO3D else fondo(pal, i)
+    s["tit"] = capa_titulo(s["e"]["titulo"], (255, 255, 255) if MODO3D else acc)
     s["card"] = capa_tarjeta(s["e"].get("texto", ""), acc)
     em = s["e"].get("emoji") or EMOJI_DEF[i % len(EMOJI_DEF)]
     s["emo"] = emoji_img(em, 330) or emoji_img("💰", 330)
@@ -259,8 +278,21 @@ FCAP = ImageFont.truetype(FB, 84)
 FMARCA = ImageFont.truetype(FR, 36)
 
 
-def frame_escena(i, ts):
+SOMBRA = None
+if MODO3D:  # degradado oscuro arriba y abajo para que se lean los textos sobre la escena 3D
+    a_ = np.zeros((H, 1), np.float32); yv = np.arange(H)[:, None]
+    a_ += np.clip(1 - yv / 560, 0, 1) * 150 + np.clip((yv - 1180) / 740, 0, 1) * 185
+    SOMBRA = Image.fromarray(np.dstack([np.zeros((H, W, 3), np.uint8), np.repeat(a_, W, 1).astype(np.uint8)]), "RGBA")
+
+
+def frame_escena(i, ts, bg=None):
     s = escenas[i]; acc = PALETAS[i % len(PALETAS)][2]
+    if MODO3D:
+        im = bg.convert("RGBA"); im.alpha_composite(SOMBRA)
+        k = ease_out(ts / 0.35); tl = s["tit"].copy()
+        if k < 1: tl.putalpha(tl.getchannel("A").point(lambda v: int(v * k)))
+        im.alpha_composite(tl, (0, int(90 - 60 * (1 - k))))
+        return subtitulos(im, s, ts, 1450)
     im = s["bg"].copy()
     # titulo: entra desde arriba
     k = ease_out(ts / 0.35)
@@ -279,6 +311,10 @@ def frame_escena(i, ts):
         if kc < 1:
             c = c.copy(); c.putalpha(c.getchannel("A").point(lambda v: int(v * kc)))
         im.alpha_composite(c, (70, int(1080 + 50 * (1 - kc))))
+    return subtitulos(im, s, ts, 1530)
+
+
+def subtitulos(im, s, ts, ybase):
     # subtitulos palabra por palabra
     d = ImageDraw.Draw(im)
     g_act = None
@@ -298,7 +334,7 @@ def frame_escena(i, ts):
             f2 = FCAP
         x = W / 2 - total / 2
         pop = 1 - ease_out((ts - g_act[0][1]) / 0.12)
-        y = 1530 - pop * 18
+        y = ybase - pop * 18
         for w, p, aw in zip(g_act, textos, anchos):
             activo = w[1] - 0.03 <= ts <= w[2] + 0.08
             col = (255, 225, 40) if activo else (255, 255, 255)
@@ -329,6 +365,14 @@ def portada_img():
     col1 = np.array((255, 80, 40), np.float32); col2 = np.array((255, 200, 40), np.float32)
     img = base[None, None, :] + (rayos * 0.16 * (1 - np.minimum(dist / 1100, 1)))[:, :, None] * col2 + glow[:, :, None] * col1 * 0.55
     im = Image.fromarray(np.clip(img, 0, 255).astype(np.uint8)).convert("RGBA")
+    if MODO3D:
+        o = dict(pc.get("escena3d") or e0["escena3d"]); o.setdefault("variante", 1)
+        jpg = f"{work}/portada3d.jpg"
+        subprocess.run(["node", os.path.join(AQUI, "escenas3d", "render3d.js"), "--foto", json.dumps(o), "3", jpg], check=True)
+        im = Image.open(jpg).convert("RGB").resize((W, H), Image.LANCZOS).convert("RGBA")
+        yv = np.arange(H)[:, None]
+        a_ = np.clip(1 - yv / 520, 0, 1) * 120 + np.clip((yv - 900) / 600, 0, 1) * 215
+        im.alpha_composite(Image.fromarray(np.dstack([np.zeros((H, W, 3), np.uint8), np.repeat(a_, W, 1).astype(np.uint8)]), "RGBA"))
     d = ImageDraw.Draw(im)
     # etiqueta tipo cinta roja
     if etiqueta:
@@ -339,16 +383,17 @@ def portada_img():
         x0 = W / 2 - tw / 2 - 40
         d.rounded_rectangle([x0, 290, x0 + tw + 80, 390], 50, fill=(230, 20, 50))
         d.text((W / 2, 340), etiqueta, font=fe, fill=(255, 255, 255), anchor="mm")
-    # emoji gigante
-    e = emoji_img(em, 470) or emoji_img("💰", 470)
-    im.alpha_composite(e, (W // 2 - e.width // 2, 690 - e.height // 2))
+    # emoji gigante (en 3D la escena ya es la ilustracion)
+    if not MODO3D:
+        e = emoji_img(em, 470) or emoji_img("💰", 470)
+        im.alpha_composite(e, (W // 2 - e.width // 2, 690 - e.height // 2))
     # titular enorme
     for tam in (150, 136, 122, 110, 98, 88):
         ft = ImageFont.truetype(FB, tam)
         ls = wrap(d, texto, ft, W - 110)
         if len(ls) <= 4: break
     lh = int(tam * 1.12)
-    y = 1290 - (len(ls) - 1) * lh / 2
+    y = (1330 if MODO3D else 1290) - (len(ls) - 1) * lh / 2
     esp = d.textlength(" ", font=ft)
     for ln in ls:
         ws = ln.split(); anchos = [d.textlength(w, font=ft) for w in ws]
@@ -372,14 +417,23 @@ ff = subprocess.Popen(["ffmpeg", "-y", "-v", "error",
                        "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-pix_fmt", "yuv420p",
                        "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", out], stdin=subprocess.PIPE)
 marca = "@reactionvideo502"
-prev_last = None
+lector = None
+if MODO3D:
+    lector = subprocess.Popen(["ffmpeg", "-v", "error", "-i", BG3D, "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
+bg_prev, ultimo = None, {}
 for fi in range(NF):
     t = fi / FPS
     i = max(j for j, st in enumerate(starts) if st <= t + 1e-9)
     ts = t - starts[i]
-    im = frame_escena(i, ts)
+    bg = None
+    if MODO3D:
+        raw = lector.stdout.read(W * H * 3)
+        bg = Image.frombytes("RGB", (W, H), raw) if len(raw) == W * H * 3 else bg_prev
+        bg_prev = bg
+    im = frame_escena(i, ts, bg)
+    ultimo[i] = im
     if i > 0 and ts < TR:  # transicion desde la escena anterior
-        old = frame_escena(i - 1, escenas[i - 1]["dur"] - 0.01)
+        old = ultimo.get(i - 1) if MODO3D else frame_escena(i - 1, escenas[i - 1]["dur"] - 0.01)
         k = ease_out(ts / TR); tipo = escenas[i]["tr"]
         base = old.copy()
         if tipo == "slide":
@@ -402,6 +456,7 @@ for fi in range(NF):
     d.text((W // 2, 1760), marca, font=FMARCA, fill=(230, 230, 230), anchor="mm")
     ff.stdin.write(im.convert("RGB").tobytes())
 ff.stdin.close(); ff.wait()
+if lector: lector.kill()
 print("VOZ:", ",".join(sorted(usadas)), "(sin voz en el video)" if SIN_VOZ else "")
 # guion para leer, con el tiempo de inicio de cada escena
 with open(os.path.splitext(out)[0] + "-guion.txt", "w") as gt:

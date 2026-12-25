@@ -12,3 +12,7 @@
 ## Portadas y títulos (pedido de Elmer, 2026-12-25)
 - Elmer se quejó: las portadas salían casi vacías (fondo verde) y nada llamativas. TikTok usa el PRIMER CUADRO como portada.
 - Desde ahora render.py dibuja una portada el primer segundo: cinta roja con la serie/tema, emoji gigante y titular enorme (máx. 7 palabras) con 1 o 2 palabras clave en amarillo. Siempre poner "portada" en el guion con un titular de curiosidad o contraste ("Se quemó dos veces y casi quiebra").
+
+## Estilo 3D (pedido de Elmer, 2026-12-25)
+- Elmer mostró una cuenta con millones de vistas: cada escena es un mundo animado 3D a pantalla completa (personajes tipo muñeco, lugares), texto mínimo arriba y subtítulos. Quiere ese estilo.
+- Desde ahora TODAS las escenas llevan "escena3d" (ver agente/escenas3d/mundo.html). Elegir el set que cuente la escena (fuego = incendio, grafica baja = crisis, escenario + confeti = éxito, banco + triste = rechazo, garaje = inicio humilde, mundo = presencia global). Variar cámara y set entre escenas seguidas.
