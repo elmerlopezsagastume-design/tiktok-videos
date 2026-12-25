@@ -1,4 +1,23 @@
-import json, subprocess, sys, os, re, wave
+import json, subprocess, sys, os, re, shutil
+
+# Voces neurales de Microsoft (las mas usadas en videos de narracion en TikTok)
+VOCES = {"es": ("es-MX-JorgeNeural", "mb-es2"), "en": ("en-US-ChristopherNeural", "en-us")}
+
+def dur_audio(f):
+    return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration",
+        "-of", "csv=p=0", f], capture_output=True, text=True).stdout.strip())
+
+def narrar(texto, idioma, base):
+    neural, respaldo = VOCES[idioma]
+    mp3 = base + ".mp3"
+    if shutil.which("edge-tts"):
+        r = subprocess.run(["edge-tts", "--voice", neural, "--rate", "+8%", "--text", texto,
+                            "--write-media", mp3], capture_output=True)
+        if r.returncode == 0 and os.path.exists(mp3) and os.path.getsize(mp3) > 1000:
+            return mp3, "neural"
+    wav = base + ".wav"
+    subprocess.run(["espeak-ng", "-v", respaldo, "-s", "140", "-w", wav, texto], check=True, capture_output=True)
+    return wav, "respaldo"
 from PIL import Image, ImageDraw, ImageFont
 
 W, H = 1080, 1920
@@ -28,12 +47,11 @@ for y in range(H):
     c = (int(8 + 10 * y / H), int(20 + 40 * y / H), int(18 + 20 * y / H))
     for x in range(W): px[x, y] = c
 
+idioma = g.get("idioma", "es"); usadas = set()
 n = len(g["escenas"]); parts = []
 for i, e in enumerate(g["escenas"]):
-    wav = f"{work}/a{i}.wav"
-    subprocess.run(["espeak-ng", "-v", "mb-es2", "-s", "140", "-w", wav, e["voz"]],
-                   check=True, capture_output=True)
-    with wave.open(wav) as w: dur = w.getnframes() / w.getframerate() + 0.35
+    wav, tipo = narrar(e["voz"], idioma, f"{work}/a{i}"); usadas.add(tipo)
+    dur = dur_audio(wav) + 0.35
     im = bg.copy(); d = ImageDraw.Draw(im)
     d.rectangle([0, 0, int(W * (i + 1) / n), 14], fill=(46, 204, 113))
     ft = ImageFont.truetype(B, 84); fb = ImageFont.truetype(B, 66)
@@ -56,5 +74,6 @@ lst = f"{work}/list.txt"
 open(lst, "w").write("".join(f"file '{p}'\n" for p in parts))
 subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst,
                 "-c", "copy", "-movflags", "+faststart", out], check=True)
+print("VOZ:", ",".join(sorted(usadas)))
 print(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", out],
                      capture_output=True, text=True).stdout.strip())
