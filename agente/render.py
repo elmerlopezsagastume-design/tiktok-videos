@@ -10,9 +10,9 @@ def dur_audio(f):
 def narrar(texto, idioma, base):
     neural, respaldo = VOCES[idioma]
     mp3 = base + ".mp3"
-    if shutil.which("edge-tts"):
-        r = subprocess.run(["edge-tts", "--voice", neural, "--rate", "+8%", "--text", texto,
-                            "--write-media", mp3], capture_output=True)
+    tts = os.path.join(os.path.dirname(os.path.abspath(__file__)), "tts.py")
+    for intento in range(2):
+        r = subprocess.run([sys.executable, tts, neural, texto, mp3], capture_output=True)
         if r.returncode == 0 and os.path.exists(mp3) and os.path.getsize(mp3) > 1000:
             return mp3, "neural"
     wav = base + ".wav"
