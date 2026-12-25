@@ -4,7 +4,9 @@
 - Ilustracion (emoji) animada por escena, tarjeta con el dato clave
 - Transiciones entre escenas, barra de progreso
 - Musica de fondo original (sintetizada) + efectos de sonido
-Uso: python3 render.py guion.json salida.mp4
+Uso: python3 render.py guion.json salida.mp4 [--sin-voz]
+  --sin-voz: la voz neural solo se usa para medir los tiempos; el video sale con musica y efectos,
+             sin narracion, para que Elmer grabe su propia voz leyendo los subtitulos (aporte original).
 Guion: {"idioma":"es|en","titulo","caption","escenas":[{"titulo","texto","voz","emoji"(opcional)}]}
 """
 import json, os, re, subprocess, sys, math, random
@@ -24,7 +26,9 @@ PALETAS = [((10, 32, 24), (18, 74, 52), (46, 204, 113)),
            ((24, 10, 44), (66, 30, 120), (180, 130, 255))]
 EMOJI_DEF = ["💰", "🤔", "📉", "💸", "📊", "🧠", "✅", "🏦", "🚀", "📌", "🔥", "💡", "👇", "🎯"]
 
-src, out = sys.argv[1], sys.argv[2]
+args = [a for a in sys.argv[1:] if not a.startswith("--")]
+SIN_VOZ = "--sin-voz" in sys.argv
+src, out = args[0], args[1]
 work = os.path.join(os.path.dirname(os.path.abspath(out)), "tmp_render")
 os.makedirs(work, exist_ok=True)
 g = json.load(open(src))
@@ -221,6 +225,9 @@ for st in starts:  # pop al aparecer la ilustracion
     p = np.sin(2 * np.pi * (600 + 900 * tl / tl[-1]) * tl) * np.exp(-tl * 35) * 0.12
     sfx[i0:i0 + L] += p[:max(0, min(L, n - i0))]
 
+if SIN_VOZ:
+    voz[:] = 0
+    mus = mus * 0.8
 mix = voz + mus + sfx
 mix = np.clip(mix / max(1.0, np.max(np.abs(mix)) / 0.97), -1, 1)
 wav_final = f"{work}/mix.f32"
@@ -325,5 +332,10 @@ for fi in range(NF):
     d.text((W // 2, 1760), marca, font=FMARCA, fill=(230, 230, 230), anchor="mm")
     ff.stdin.write(im.convert("RGB").tobytes())
 ff.stdin.close(); ff.wait()
-print("VOZ:", ",".join(sorted(usadas)))
+print("VOZ:", ",".join(sorted(usadas)), "(sin voz en el video)" if SIN_VOZ else "")
+# guion para leer, con el tiempo de inicio de cada escena
+with open(os.path.splitext(out)[0] + "-guion.txt", "w") as gt:
+    gt.write(g.get("titulo", "") + "\n\nCAPTION PARA TIKTOK:\n" + g.get("caption", "") + "\n\nGUION PARA LEER (sigue los subtitulos del video):\n\n")
+    for s_, st in zip(escenas, starts):
+        gt.write(f"[{int(st // 60)}:{int(st % 60):02d}] {s_['e']['voz']}\n\n")
 print(f"{dur_audio(out):.2f}")
