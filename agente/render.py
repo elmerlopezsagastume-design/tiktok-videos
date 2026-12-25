@@ -7,7 +7,11 @@
 Uso: python3 render.py guion.json salida.mp4 [--sin-voz]
   --sin-voz: la voz neural solo se usa para medir los tiempos; el video sale con musica y efectos,
              sin narracion, para que Elmer grabe su propia voz leyendo los subtitulos (aporte original).
-Guion: {"idioma":"es|en","titulo","caption","escenas":[{"titulo","texto","voz","emoji"(opcional)}]}
+Guion: {"idioma":"es|en","titulo","caption","escenas":[{"titulo","texto","voz","emoji"(opcional)}],
+        "portada": {"etiqueta","texto","resalta","emoji"} (opcional; si falta se arma con la escena 1)}
+PORTADA: el primer cuadro del video es la portada que TikTok muestra en el perfil y en el feed.
+  Se dibuja una portada llamativa (etiqueta de serie, emoji gigante, titular enorme con palabras
+  resaltadas en amarillo) que se ve el primer segundo y luego pasa a la escena 1.
 """
 import json, os, re, subprocess, sys, math, random
 import numpy as np
@@ -303,6 +307,64 @@ def frame_escena(i, ts):
     return im
 
 
+
+# ---------- Portada (primer cuadro = miniatura de TikTok) ----------
+PORTADA_DUR = 1.0
+
+
+def portada_img():
+    pc = g.get("portada") or {}
+    e0 = g["escenas"][0]
+    etiqueta = sin_emoji(pc.get("etiqueta") or g.get("titulo", "")).upper()
+    texto = sin_emoji(pc.get("texto") or e0["titulo"]).upper()
+    resalta = set(sin_emoji(pc.get("resalta", "")).upper().split())
+    em = pc.get("emoji") or e0.get("emoji") or "💰"
+    # fondo oscuro con rayos de luz y brillo central
+    yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
+    ang = np.arctan2(yy - 760, xx - W / 2)
+    rayos = (np.sin(ang * 14) > 0.35).astype(np.float32)
+    dist = np.sqrt((xx - W / 2) ** 2 + (yy - 760) ** 2)
+    glow = np.exp(-(dist / 520) ** 2)
+    base = np.array((12, 8, 30), np.float32)
+    col1 = np.array((255, 80, 40), np.float32); col2 = np.array((255, 200, 40), np.float32)
+    img = base[None, None, :] + (rayos * 0.16 * (1 - np.minimum(dist / 1100, 1)))[:, :, None] * col2 + glow[:, :, None] * col1 * 0.55
+    im = Image.fromarray(np.clip(img, 0, 255).astype(np.uint8)).convert("RGBA")
+    d = ImageDraw.Draw(im)
+    # etiqueta tipo cinta roja
+    if etiqueta:
+        fe = ImageFont.truetype(FB, 54)
+        tw = d.textlength(etiqueta, font=fe)
+        if tw > W - 200:
+            fe = ImageFont.truetype(FB, int(54 * (W - 200) / tw)); tw = d.textlength(etiqueta, font=fe)
+        x0 = W / 2 - tw / 2 - 40
+        d.rounded_rectangle([x0, 290, x0 + tw + 80, 390], 50, fill=(230, 20, 50))
+        d.text((W / 2, 340), etiqueta, font=fe, fill=(255, 255, 255), anchor="mm")
+    # emoji gigante
+    e = emoji_img(em, 470) or emoji_img("💰", 470)
+    im.alpha_composite(e, (W // 2 - e.width // 2, 690 - e.height // 2))
+    # titular enorme
+    for tam in (150, 136, 122, 110, 98, 88):
+        ft = ImageFont.truetype(FB, tam)
+        ls = wrap(d, texto, ft, W - 110)
+        if len(ls) <= 4: break
+    lh = int(tam * 1.12)
+    y = 1290 - (len(ls) - 1) * lh / 2
+    esp = d.textlength(" ", font=ft)
+    for ln in ls:
+        ws = ln.split(); anchos = [d.textlength(w, font=ft) for w in ws]
+        x = W / 2 - (sum(anchos) + esp * (len(ws) - 1)) / 2
+        for w, aw in zip(ws, anchos):
+            limpio = re.sub(r"[^\wÁÉÍÓÚÑÜ]", "", w)
+            col = (255, 225, 40) if (w in resalta or limpio in {re.sub(r"[^\wÁÉÍÓÚÑÜ]", "", r) for r in resalta}) else (255, 255, 255)
+            d.text((x, y), w, font=ft, fill=col, anchor="lm", stroke_width=12, stroke_fill=(0, 0, 0))
+            x += aw + esp
+        y += lh
+    return im
+
+
+PORTADA = portada_img()
+
+
 ff = subprocess.Popen(["ffmpeg", "-y", "-v", "error",
                        "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
                        "-f", "f32le", "-ar", str(SR), "-ac", "2", "-i", wav_final,
@@ -327,6 +389,14 @@ for fi in range(NF):
         else:
             sc = 0.6 + 0.4 * k; z = im.resize((int(W * sc), int(H * sc)), Image.BILINEAR)
             z.putalpha(int(255 * k)); base.alpha_composite(z, ((W - z.width) // 2, (H - z.height) // 2)); im = base
+    if t < PORTADA_DUR:  # portada al inicio, luego se desvanece hacia la escena 1
+        k = 0.0 if t < PORTADA_DUR - 0.3 else ease_out((t - (PORTADA_DUR - 0.3)) / 0.3)
+        pc = PORTADA.copy()
+        if k > 0:
+            pc.putalpha(pc.getchannel("A").point(lambda v: int(v * (1 - k))))
+        im = im.copy(); im.alpha_composite(pc)
+        if k == 0:
+            ff.stdin.write(im.convert("RGB").tobytes()); continue
     d = ImageDraw.Draw(im)
     d.rectangle([0, 0, int(W * t / TOTAL), 12], fill=(255, 225, 40))
     d.text((W // 2, 1760), marca, font=FMARCA, fill=(230, 230, 230), anchor="mm")

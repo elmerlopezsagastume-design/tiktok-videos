@@ -87,5 +87,11 @@
    "voz": "¿Qué empresa quieres que cuente después? Coméntalo y sígueme para más.",
    "emoji": "💬"
   }
- ]
+ ],
+ "portada": {
+  "etiqueta": "Cómo empezó LEGO",
+  "texto": "Se quemó dos veces y casi quiebra",
+  "resalta": "quemó quiebra",
+  "emoji": "🔥"
+ }
 }

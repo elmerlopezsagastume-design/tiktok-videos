@@ -8,3 +8,7 @@
 
 ## Resultados propios
 - 2026-12-25 08:59 [es] Gastos hormiga (voz robótica): 42 vistas y 2 likes en los primeros 15 minutos.
+
+## Portadas y títulos (pedido de Elmer, 2026-12-25)
+- Elmer se quejó: las portadas salían casi vacías (fondo verde) y nada llamativas. TikTok usa el PRIMER CUADRO como portada.
+- Desde ahora render.py dibuja una portada el primer segundo: cinta roja con la serie/tema, emoji gigante y titular enorme (máx. 7 palabras) con 1 o 2 palabras clave en amarillo. Siempre poner "portada" en el guion con un titular de curiosidad o contraste ("Se quemó dos veces y casi quiebra").
