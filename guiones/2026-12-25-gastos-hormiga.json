@@ -5,67 +5,81 @@
   {
    "titulo": "¿A DÓNDE SE VA TU DINERO?",
    "texto": "Si cada fin de mes te preguntas a dónde se fue tu dinero, quédate hasta el final, porque te voy a enseñar a encontrarlo.",
-   "voz": "Si cada fin de mes te preguntas a dónde se fue tu dinero, quédate hasta el final, porque te voy a enseñar a encontrarlo."
+   "voz": "Si cada fin de mes te preguntas a dónde se fue tu dinero, quédate hasta el final, porque te voy a enseñar a encontrarlo.",
+   "emoji": "💸"
   },
   {
    "titulo": "LOS GASTOS HORMIGA",
    "texto": "Se llaman gastos hormiga: pequeños, diarios y casi invisibles.",
-   "voz": "Se llaman gastos hormiga. Son pequeños, diarios, y casi invisibles. Pero juntos se comen tu sueldo."
+   "voz": "Se llaman gastos hormiga. Son pequeños, diarios, y casi invisibles. Pero juntos se comen tu sueldo.",
+   "emoji": "🐜"
   },
   {
    "titulo": "EJEMPLO REAL",
    "texto": "Un café: Q15\nUna gaseosa: Q8\nUna golosina: Q5\nEnvío de comida: Q20",
-   "voz": "Mira este ejemplo. Un café de quince quetzales. Una gaseosa de ocho. Una golosina de cinco. Y un envío de comida de veinte."
+   "voz": "Mira este ejemplo. Un café de quince quetzales. Una gaseosa de ocho. Una golosina de cinco. Y un envío de comida de veinte.",
+   "emoji": "☕"
   },
   {
    "titulo": "Q48 AL DÍA",
    "texto": "Parece poco...\npero son Q48 cada día.",
-   "voz": "Parece poco, ¿verdad? Pero eso suma cuarenta y ocho quetzales cada día."
+   "voz": "Parece poco, ¿verdad? Pero eso suma cuarenta y ocho quetzales cada día.",
+   "emoji": "😱"
   },
   {
    "titulo": "Q1,440 AL MES",
    "texto": "En 30 días:\nQ1,440",
-   "voz": "En un mes son mil cuatrocientos cuarenta quetzales."
+   "voz": "En un mes son mil cuatrocientos cuarenta quetzales.",
+   "emoji": "📅"
   },
   {
    "titulo": "Q17,520 AL AÑO",
    "texto": "En un año:\nQ17,520",
-   "voz": "Y en un año, diecisiete mil quinientos veinte quetzales. Eso es más que muchos préstamos que la gente pide al banco."
+   "voz": "Y en un año, diecisiete mil quinientos veinte quetzales. Eso es más que muchos préstamos que la gente pide al banco.",
+   "emoji": "🏦"
   },
   {
    "titulo": "¿POR QUÉ PASA ESTO?",
    "texto": "Tu cerebro no siente los gastos pequeños como una pérdida.",
-   "voz": "¿Y por qué nos pasa esto? Porque el cerebro no siente los gastos pequeños como una pérdida. Pagar quinientos quetzales de golpe duele. Pagar quince, no. Y los comercios lo saben muy bien."
+   "voz": "¿Y por qué nos pasa esto? Porque el cerebro no siente los gastos pequeños como una pérdida. Pagar quinientos quetzales de golpe duele. Pagar quince, no. Y los comercios lo saben muy bien.",
+   "emoji": "🧠"
   },
   {
    "titulo": "PASO 1: ANÓTALO TODO",
    "texto": "Durante 7 días anota cada gasto, por pequeño que sea.",
-   "voz": "Paso uno. Durante siete días, anota cada gasto. Hasta el más pequeño. No para sentirte mal, sino para ver la verdad."
+   "voz": "Paso uno. Durante siete días, anota cada gasto. Hasta el más pequeño. No para sentirte mal, sino para ver la verdad.",
+   "emoji": "📝"
   },
   {
    "titulo": "PASO 2: ELIGE 2",
    "texto": "No elimines todo.\nElige solo 2 gastos para reducir.",
-   "voz": "Paso dos. No intentes eliminar todo, porque vas a fallar. Elige solo dos gastos para reducir a la mitad."
+   "voz": "Paso dos. No intentes eliminar todo, porque vas a fallar. Elige solo dos gastos para reducir a la mitad.",
+   "emoji": "✌️"
   },
   {
    "titulo": "PASO 3: PÁGATE PRIMERO",
    "texto": "Lo que ahorres, sepáralo el mismo día en otra cuenta.",
-   "voz": "Paso tres. Lo que ahorres, sepáralo ese mismo día en otra cuenta. Si se queda en tu bolsillo, se vuelve a gastar."
+   "voz": "Paso tres. Lo que ahorres, sepáralo ese mismo día en otra cuenta. Si se queda en tu bolsillo, se vuelve a gastar.",
+   "emoji": "🐷"
   },
   {
    "titulo": "BONUS: LA REGLA DE 24 HORAS",
    "texto": "Antes de una compra no planeada, espera 24 horas.",
-   "voz": "Y un bonus. Antes de cualquier compra que no tenías planeada, espera veinticuatro horas. La mayoría de las veces, al día siguiente ya no la quieres."
+   "voz": "Y un bonus. Antes de cualquier compra que no tenías planeada, espera veinticuatro horas. La mayoría de las veces, al día siguiente ya no la quieres.",
+   "emoji": "⏳"
   },
   {
    "titulo": "EL RESULTADO",
    "texto": "Reducir solo la mitad = Q8,760 al año",
-   "voz": "Si reduces solo la mitad, recuperas ocho mil setecientos sesenta quetzales al año. Dinero para un fondo de emergencia, o para empezar un negocio."
+   "voz": "Si reduces solo la mitad, recuperas ocho mil setecientos sesenta quetzales al año. Dinero para un fondo de emergencia, o para empezar un negocio.",
+   "emoji": "🎉"
   },
   {
    "titulo": "TU TURNO",
    "texto": "¿Cuál es tu gasto hormiga?\nComéntalo 👇\nSígueme para más",
-   "voz": "Ahora dime en los comentarios, ¿cuál es tu gasto hormiga? Y sígueme, porque cada día te enseño algo nuevo sobre dinero y negocios."
+   "voz": "Ahora dime en los comentarios, ¿cuál es tu gasto hormiga? Y sígueme, porque cada día te enseño algo nuevo sobre dinero y negocios.",
+   "emoji": "💬"
   }
- ]
+ ],
+ "idioma": "es"
 }

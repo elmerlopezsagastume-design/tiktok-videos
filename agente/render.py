@@ -1,34 +1,74 @@
-import json, subprocess, sys, os, re, shutil
+"""Genera un video vertical 1080x1920 estilo TikTok a partir de un guion JSON.
+- Voz neural (edge-tts via tts.py) con respaldo espeak-ng
+- Subtitulos grandes palabra por palabra sincronizados con la voz
+- Ilustracion (emoji) animada por escena, tarjeta con el dato clave
+- Transiciones entre escenas, barra de progreso
+- Musica de fondo original (sintetizada) + efectos de sonido
+Uso: python3 render.py guion.json salida.mp4
+Guion: {"idioma":"es|en","titulo","caption","escenas":[{"titulo","texto","voz","emoji"(opcional)}]}
+"""
+import json, os, re, subprocess, sys, math, random
+import numpy as np
+from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
-# Voces neurales de Microsoft (las mas usadas en videos de narracion en TikTok)
+W, H, FPS, SR = 1080, 1920, 30, 44100
+AQUI = os.path.dirname(os.path.abspath(__file__))
+FB = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
+FR = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
+FE = "/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf"
 VOCES = {"es": ("es-MX-JorgeNeural", "mb-es2"), "en": ("en-US-ChristopherNeural", "en-us")}
+PALETAS = [((10, 32, 24), (18, 74, 52), (46, 204, 113)),
+           ((12, 18, 44), (30, 46, 110), (90, 170, 255)),
+           ((40, 10, 30), (100, 24, 70), (255, 99, 160)),
+           ((36, 22, 6), (110, 64, 10), (255, 190, 60)),
+           ((24, 10, 44), (66, 30, 120), (180, 130, 255))]
+EMOJI_DEF = ["💰", "🤔", "📉", "💸", "📊", "🧠", "✅", "🏦", "🚀", "📌", "🔥", "💡", "👇", "🎯"]
+
+src, out = sys.argv[1], sys.argv[2]
+work = os.path.join(os.path.dirname(os.path.abspath(out)), "tmp_render")
+os.makedirs(work, exist_ok=True)
+g = json.load(open(src))
+idioma = g.get("idioma", "es")
+random.seed(len(g.get("titulo", "")))
+
+
+def sin_emoji(s):
+    return re.sub(r"[\U0001F000-\U0001FFFF\u2600-\u27BF\uFE0F]", "", s).strip()
+
 
 def dur_audio(f):
     return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration",
-        "-of", "csv=p=0", f], capture_output=True, text=True).stdout.strip())
+                                 "-of", "csv=p=0", f], capture_output=True, text=True).stdout.strip())
 
-def narrar(texto, idioma, base):
+
+def leer_audio(f):
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", f, "-f", "f32le", "-ac", "1", "-ar", str(SR), "-"],
+                         capture_output=True, check=True).stdout
+    return np.frombuffer(raw, dtype=np.float32).copy()
+
+
+def narrar(texto, base):
     neural, respaldo = VOCES[idioma]
     mp3 = base + ".mp3"
-    tts = os.path.join(os.path.dirname(os.path.abspath(__file__)), "tts.py")
-    for intento in range(2):
-        r = subprocess.run([sys.executable, tts, neural, texto, mp3], capture_output=True)
+    for _ in range(2):
+        r = subprocess.run([sys.executable, os.path.join(AQUI, "tts.py"), neural, texto, mp3], capture_output=True)
         if r.returncode == 0 and os.path.exists(mp3) and os.path.getsize(mp3) > 1000:
-            return mp3, "neural"
+            words = json.load(open(mp3 + ".json")) if os.path.exists(mp3 + ".json") else []
+            return mp3, words, "neural"
     wav = base + ".wav"
-    subprocess.run(["espeak-ng", "-v", respaldo, "-s", "140", "-w", wav, texto], check=True, capture_output=True)
-    return wav, "respaldo"
-from PIL import Image, ImageDraw, ImageFont
+    subprocess.run(["espeak-ng", "-v", respaldo, "-s", "145", "-w", wav, texto], check=True, capture_output=True)
+    return wav, [], "respaldo"
 
-W, H = 1080, 1920
-B = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
-R = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
-src, out = sys.argv[1], sys.argv[2]
-work = os.path.join(os.path.dirname(out), "tmp"); os.makedirs(work, exist_ok=True)
-g = json.load(open(src))
 
-def clean(s):  # quitar emojis que la fuente no tiene
-    return re.sub(r"[\U0001F000-\U0001FFFF\u2600-\u27BF]", "", s).strip()
+def tiempos_estimados(texto, dur):
+    ws = texto.split()
+    tot = sum(len(w) + 2 for w in ws) or 1
+    t, res = 0.1, []
+    for w in ws:
+        d = (dur - 0.2) * (len(w) + 2) / tot
+        res.append([w, t, t + d]); t += d
+    return res
+
 
 def wrap(d, text, font, maxw):
     lines = []
@@ -37,43 +77,253 @@ def wrap(d, text, font, maxw):
         for w in para.split():
             t = (cur + " " + w).strip()
             if d.textlength(t, font=font) <= maxw: cur = t
-            else: lines.append(cur); cur = w
-        lines.append(cur)
+            else:
+                if cur: lines.append(cur)
+                cur = w
+        if cur: lines.append(cur)
     return lines
 
-bg = Image.new("RGB", (W, H))
-px = bg.load()
-for y in range(H):
-    c = (int(8 + 10 * y / H), int(20 + 40 * y / H), int(18 + 20 * y / H))
-    for x in range(W): px[x, y] = c
 
-idioma = g.get("idioma", "es"); usadas = set()
-n = len(g["escenas"]); parts = []
+def emoji_img(ch, size):
+    f = ImageFont.truetype(FE, 109)
+    im = Image.new("RGBA", (160, 160), (0, 0, 0, 0))
+    ImageDraw.Draw(im).text((80, 80), ch, font=f, embedded_color=True, anchor="mm")
+    bb = im.getbbox()
+    if not bb:
+        return None
+    im = im.crop(bb)
+    s = size / max(im.size)
+    im = im.resize((int(im.width * s), int(im.height * s)), Image.LANCZOS)
+    sh = Image.new("RGBA", (im.width + 80, im.height + 80), (0, 0, 0, 0))
+    sh.paste((0, 0, 0, 140), (40, 60), im)
+    sh = sh.filter(ImageFilter.GaussianBlur(18))
+    sh.alpha_composite(im, (40, 40))
+    return sh
+
+
+def fondo(pal, seed):
+    a, b, acc = pal
+    y = np.linspace(0, 1, H)[:, None, None]
+    img = (np.array(a)[None, None, :] * (1 - y) + np.array(b)[None, None, :] * y).repeat(W, axis=1)
+    rng = np.random.default_rng(seed)
+    yy, xx = np.mgrid[0:H:4, 0:W:4]
+    for _ in range(3):
+        cx, cy, r = rng.uniform(0, W), rng.uniform(0, H), rng.uniform(300, 600)
+        m = np.exp(-(((xx - cx) ** 2 + (yy - cy) ** 2) / (2 * r * r)))
+        m = np.kron(m, np.ones((4, 4)))[:H, :W, None]
+        img = img + m * np.array(acc)[None, None, :] * 0.18
+    return Image.fromarray(np.clip(img, 0, 255).astype(np.uint8)).convert("RGBA")
+
+
+def capa_titulo(txt, acc):
+    f = ImageFont.truetype(FB, 80)
+    im = Image.new("RGBA", (W, 330), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    ls = wrap(d, sin_emoji(txt).upper(), f, W - 120)[:3]
+    y = 165 - (len(ls) - 1) * 48
+    for ln in ls:
+        d.text((W // 2, y), ln, font=f, fill=acc, anchor="mm", stroke_width=6, stroke_fill=(0, 0, 0)); y += 96
+    return im
+
+
+def capa_tarjeta(txt, acc):
+    txt = sin_emoji(txt)
+    if not txt:
+        return None
+    tmp = ImageDraw.Draw(Image.new("RGBA", (10, 10)))
+    for tam in (54, 48, 42, 38):
+        f = ImageFont.truetype(FB, tam)
+        ls = wrap(tmp, txt, f, W - 240)
+        if len(ls) <= 4: break
+    ls = ls[:5]; lh = int(tam * 1.3)
+    h = 60 + lh * len(ls)
+    im = Image.new("RGBA", (W - 140, h), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    d.rounded_rectangle([0, 0, W - 141, h - 1], 36, fill=(255, 255, 255, 236))
+    d.rounded_rectangle([0, 0, 18, h - 1], 9, fill=acc + (255,))
+    y = 30 + lh // 2
+    for ln in ls:
+        d.text(((W - 140) // 2 + 6, y), ln, font=f, fill=(20, 20, 28), anchor="mm"); y += lh
+    return im
+
+
+def ease_back(t):
+    t = min(max(t, 0), 1); c = 1.7
+    return 1 + (c + 1) * (t - 1) ** 3 + c * (t - 1) ** 2
+
+
+def ease_out(t):
+    t = min(max(t, 0), 1)
+    return 1 - (1 - t) ** 3
+
+
+# ---------- 1. Narracion por escena ----------
+escenas, usadas = [], set()
 for i, e in enumerate(g["escenas"]):
-    wav, tipo = narrar(e["voz"], idioma, f"{work}/a{i}"); usadas.add(tipo)
-    dur = dur_audio(wav) + 0.35
-    im = bg.copy(); d = ImageDraw.Draw(im)
-    d.rectangle([0, 0, int(W * (i + 1) / n), 14], fill=(46, 204, 113))
-    ft = ImageFont.truetype(B, 84); fb = ImageFont.truetype(B, 66)
-    y = 430
-    for ln in wrap(d, clean(e["titulo"]), ft, W - 140):
-        d.text((W // 2, y), ln, font=ft, fill=(46, 204, 113), anchor="mm"); y += 100
-    y += 120
-    for ln in wrap(d, clean(e["texto"]), fb, W - 160):
-        d.text((W // 2, y), ln, font=fb, fill="white", anchor="mm", stroke_width=3, stroke_fill="black"); y += 88
-    d.text((W // 2, H - 260), "@reactionvideo502", font=ImageFont.truetype(R, 40), fill=(200, 200, 200), anchor="mm")
-    png = f"{work}/s{i}.png"; im.save(png)
-    seg = f"{work}/seg{i}.mp4"
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-i", png, "-i", wav,
-        "-filter_complex", f"[0]scale=1188:-1,zoompan=z='min(zoom+0.0006,1.08)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={int(dur*30)}:s={W}x{H}:fps=30[v];[1]apad[a]",
-        "-map", "[v]", "-map", "[a]", "-t", f"{dur:.2f}", "-c:v", "libx264", "-preset", "veryfast",
-        "-crf", "22", "-pix_fmt", "yuv420p", "-c:a", "aac", "-ar", "44100", "-ac", "2", seg], check=True)
-    parts.append(seg)
+    f, words, tipo = narrar(e["voz"], f"{work}/a{i}"); usadas.add(tipo)
+    a = leer_audio(f)
+    dur = len(a) / SR + 0.25
+    if not words:
+        words = tiempos_estimados(e["voz"], len(a) / SR)
+    escenas.append(dict(e=e, audio=a, dur=dur, words=words))
 
-lst = f"{work}/list.txt"
-open(lst, "w").write("".join(f"file '{p}'\n" for p in parts))
-subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst,
-                "-c", "copy", "-movflags", "+faststart", out], check=True)
+TR = 0.28  # duracion transicion
+starts, t = [], 0.0
+for s in escenas:
+    starts.append(t); t += s["dur"]
+TOTAL = t
+NF = int(math.ceil(TOTAL * FPS))
+
+# ---------- 2. Audio: voz + musica + efectos ----------
+n = int(TOTAL * SR) + SR
+voz = np.zeros(n, np.float32)
+for s, st in zip(escenas, starts):
+    i0 = int(st * SR); voz[i0:i0 + len(s["audio"])] += s["audio"]
+pk = np.max(np.abs(voz)) or 1
+voz = voz / pk * 0.89
+
+tt = np.arange(n) / SR
+bpm = 92; beat = 60 / bpm
+prog = [(57, 60, 64), (53, 57, 60), (48, 52, 55), (55, 59, 62)] if idioma == "es" else [(52, 55, 59), (48, 52, 55), (55, 59, 62), (50, 54, 57)]
+mus = np.zeros(n, np.float32)
+bar = beat * 4
+for k in range(int(TOTAL / bar) + 2):
+    ch = prog[k % 4]; i0 = int(k * bar * SR); i1 = min(n, int((k + 1) * bar * SR))
+    if i0 >= n: break
+    tl = tt[i0:i1] - k * bar
+    env = np.minimum(1, tl / 0.4) * np.exp(-tl * 0.35)
+    for m in ch:
+        fr = 440 * 2 ** ((m - 69) / 12)
+        mus[i0:i1] += (0.5 * np.sin(2 * np.pi * fr * tl) + 0.15 * np.sin(4 * np.pi * fr * tl)) * env * 0.09
+    fb = 440 * 2 ** ((ch[0] - 12 - 69) / 12)
+    mus[i0:i1] += np.sin(2 * np.pi * fb * tl) * np.exp(-((tl % beat) * 5)) * 0.10
+for k in range(int(TOTAL / beat) + 2):  # bombo y hi-hat suaves
+    i0 = int(k * beat * SR)
+    if i0 >= n: break
+    L = min(int(0.25 * SR), n - i0); tl = np.arange(L) / SR
+    if k % 2 == 0:
+        mus[i0:i0 + L] += np.sin(2 * np.pi * (50 + 80 * np.exp(-tl * 30)) * tl) * np.exp(-tl * 14) * 0.35
+    j0 = int((k + 0.5) * beat * SR); L2 = min(int(0.05 * SR), max(0, n - j0))
+    if L2 > 0:
+        hh = np.random.default_rng(k).standard_normal(L2) * np.exp(-np.arange(L2) / SR * 90) * 0.04
+        mus[j0:j0 + L2] += np.diff(np.concatenate([[0], hh])).astype(np.float32)
+mus = mus / (np.max(np.abs(mus)) or 1) * 0.12
+mus[-int(1.5 * SR):] *= np.linspace(1, 0, int(1.5 * SR))
+
+sfx = np.zeros(n, np.float32)
+rng = np.random.default_rng(7)
+for st in starts[1:]:  # whoosh en cada transicion
+    L = int(0.45 * SR); i0 = max(0, int((st - 0.18) * SR)); tl = np.arange(L) / SR
+    nz = rng.standard_normal(L)
+    sm = np.convolve(nz, np.ones(25) / 25, mode="same")
+    w = (nz - sm) * np.sin(np.pi * tl / tl[-1]) ** 2 * 0.05 + sm * np.sin(np.pi * tl / tl[-1]) ** 2 * 0.25
+    sfx[i0:i0 + L] += w[:max(0, min(L, n - i0))]
+for st in starts:  # pop al aparecer la ilustracion
+    L = int(0.12 * SR); i0 = int((st + 0.12) * SR); tl = np.arange(L) / SR
+    p = np.sin(2 * np.pi * (600 + 900 * tl / tl[-1]) * tl) * np.exp(-tl * 35) * 0.12
+    sfx[i0:i0 + L] += p[:max(0, min(L, n - i0))]
+
+mix = voz + mus + sfx
+mix = np.clip(mix / max(1.0, np.max(np.abs(mix)) / 0.97), -1, 1)
+wav_final = f"{work}/mix.f32"
+(np.repeat(mix[:, None], 2, axis=1)).astype(np.float32).tofile(wav_final)
+
+# ---------- 3. Capas por escena ----------
+for i, s in enumerate(escenas):
+    pal = PALETAS[i % len(PALETAS)]; acc = pal[2]
+    s["bg"] = fondo(pal, i)
+    s["tit"] = capa_titulo(s["e"]["titulo"], acc)
+    s["card"] = capa_tarjeta(s["e"].get("texto", ""), acc)
+    em = s["e"].get("emoji") or EMOJI_DEF[i % len(EMOJI_DEF)]
+    s["emo"] = emoji_img(em, 330) or emoji_img("💰", 330)
+    # subtitulos: grupos de hasta 3 palabras
+    grupos, cur = [], []
+    for w in s["words"]:
+        cur.append(w)
+        if len(cur) == 3 or re.search(r"[.,;:?!]$", w[0]):
+            grupos.append(cur); cur = []
+    if cur: grupos.append(cur)
+    s["grupos"] = grupos
+    s["tr"] = ["slide", "up", "zoom"][i % 3]
+
+FCAP = ImageFont.truetype(FB, 84)
+FMARCA = ImageFont.truetype(FR, 36)
+
+
+def frame_escena(i, ts):
+    s = escenas[i]; acc = PALETAS[i % len(PALETAS)][2]
+    im = s["bg"].copy()
+    # titulo: entra desde arriba
+    k = ease_out(ts / 0.35)
+    tl = s["tit"].copy()
+    if k < 1: tl.putalpha(tl.getchannel("A").point(lambda v: int(v * k)))
+    im.alpha_composite(tl, (0, int(170 - 60 * (1 - k))))
+    # ilustracion: pop con rebote y flotacion
+    e = s["emo"]; sc = max(0.05, ease_back((ts - 0.1) / 0.45))
+    bob = math.sin(ts * 2.2) * 14
+    ew, eh = max(1, int(e.width * sc)), max(1, int(e.height * sc))
+    ei = e.resize((ew, eh), Image.BILINEAR)
+    im.alpha_composite(ei, (W // 2 - ew // 2, int(820 - eh // 2 + bob)))
+    # tarjeta con dato clave
+    if s["card"] is not None and ts > 0.45:
+        kc = ease_out((ts - 0.45) / 0.35); c = s["card"]
+        if kc < 1:
+            c = c.copy(); c.putalpha(c.getchannel("A").point(lambda v: int(v * kc)))
+        im.alpha_composite(c, (70, int(1080 + 50 * (1 - kc))))
+    # subtitulos palabra por palabra
+    d = ImageDraw.Draw(im)
+    g_act = None
+    for gr in s["grupos"]:
+        if gr[0][1] - 0.05 <= ts:
+            g_act = gr
+    if g_act and ts <= g_act[-1][2] + 0.6:
+        palabras = [sin_emoji(w[0]) for w in g_act]
+        textos = [p.upper() for p in palabras]
+        anchos = [d.textlength(p, font=FCAP) for p in textos]
+        esp = d.textlength(" ", font=FCAP)
+        total = sum(anchos) + esp * (len(textos) - 1)
+        if total > W - 100:
+            f2 = ImageFont.truetype(FB, int(84 * (W - 100) / total)); anchos = [d.textlength(p, font=f2) for p in textos]
+            esp = d.textlength(" ", font=f2); total = sum(anchos) + esp * (len(textos) - 1)
+        else:
+            f2 = FCAP
+        x = W / 2 - total / 2
+        pop = 1 - ease_out((ts - g_act[0][1]) / 0.12)
+        y = 1530 - pop * 18
+        for w, p, aw in zip(g_act, textos, anchos):
+            activo = w[1] - 0.03 <= ts <= w[2] + 0.08
+            col = (255, 225, 40) if activo else (255, 255, 255)
+            d.text((x, y), p, font=f2, fill=col, anchor="lm", stroke_width=9, stroke_fill=(0, 0, 0))
+            x += aw + esp
+    return im
+
+
+ff = subprocess.Popen(["ffmpeg", "-y", "-v", "error",
+                       "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
+                       "-f", "f32le", "-ar", str(SR), "-ac", "2", "-i", wav_final,
+                       "-map", "0:v", "-map", "1:a", "-t", f"{TOTAL:.2f}",
+                       "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-pix_fmt", "yuv420p",
+                       "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", out], stdin=subprocess.PIPE)
+marca = "@reactionvideo502"
+prev_last = None
+for fi in range(NF):
+    t = fi / FPS
+    i = max(j for j, st in enumerate(starts) if st <= t + 1e-9)
+    ts = t - starts[i]
+    im = frame_escena(i, ts)
+    if i > 0 and ts < TR:  # transicion desde la escena anterior
+        old = frame_escena(i - 1, escenas[i - 1]["dur"] - 0.01)
+        k = ease_out(ts / TR); tipo = escenas[i]["tr"]
+        base = old.copy()
+        if tipo == "slide":
+            base.alpha_composite(im, (int(W * (1 - k)), 0)); im = base
+        elif tipo == "up":
+            base.alpha_composite(im, (0, int(H * (1 - k)))); im = base
+        else:
+            sc = 0.6 + 0.4 * k; z = im.resize((int(W * sc), int(H * sc)), Image.BILINEAR)
+            z.putalpha(int(255 * k)); base.alpha_composite(z, ((W - z.width) // 2, (H - z.height) // 2)); im = base
+    d = ImageDraw.Draw(im)
+    d.rectangle([0, 0, int(W * t / TOTAL), 12], fill=(255, 225, 40))
+    d.text((W // 2, 1760), marca, font=FMARCA, fill=(230, 230, 230), anchor="mm")
+    ff.stdin.write(im.convert("RGB").tobytes())
+ff.stdin.close(); ff.wait()
 print("VOZ:", ",".join(sorted(usadas)))
-print(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", out],
-                     capture_output=True, text=True).stdout.strip())
+print(f"{dur_audio(out):.2f}")
