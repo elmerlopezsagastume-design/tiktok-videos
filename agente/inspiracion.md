@@ -24,3 +24,10 @@
 ## Aprendido 2026-12-25 (corrida 20:52)
 - Primer día con 3D: Nike 121 vistas, Airbnb 105, LEGO 87, Netflix (en) 65; casi 0 likes y 0 comentarios. Tiempo promedio visto solo 5 a 9 s (Airbnb el mejor, 9 s, con gancho concreto y raro: "colchones inflables" + "vendieron cereal").
 - Patrón para mañana: el gancho de los primeros 2 s debe ser un objeto o dato raro y visual (no solo "empezó en un garaje"); escena 1 más corta (1 frase) y que la portada prometa un giro concreto. Probar también formatos de crecimiento (dato de dinero que afecta a la gente) para comparar retención.
+
+## Público objetivo y cantidad (pedido de Elmer, 2026-12-26)
+- Bajamos de 6 a 3 videos al día (9:52 y 13:52 en español, 19:52 en inglés, hora de Guatemala) para subir la calidad y el RPM.
+- Nada local: cifras SIEMPRE en dólares (nunca quetzales), nada de leyes, salarios ni noticias de Guatemala, sin #guatemala. Temas que le interesen a cualquier nacionalidad.
+- Meta: público de ESTADOS UNIDOS. En español, para hispanos en EE. UU. (el grupo que más usa TikTok allá: 49% según Pew): crédito/credit score, deudas de tarjeta, renta y costo de la vida, fondo de emergencia, taxes y reembolso, enviar dinero a la familia sin perder en comisiones, side hustles, historias de latinos emprendedores.
+- Hashtags con más vistas del nicho (virlo.ai, semana al 25-dic-2026): #finance #investing #personalfinance #moneytok #moneytips #savingmoney. Mezclar 1 o 2 amplios (#fyp / #parati) con los del nicho; en español #finanzaspersonales #dinero #educacionfinanciera #latinosenusa #hispanosenusa.
+- Datos al 26-dic: las historias "Cómo empezaron" traen unas 240 vistas cada una; los de crecimiento con temas de Guatemala, entre 20 y 128.
