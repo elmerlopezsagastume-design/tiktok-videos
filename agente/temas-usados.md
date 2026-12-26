@@ -7,3 +7,4 @@
 - 2026-12-26 06:52 [es] [crecimiento]: Navidad con tarjeta — Q5,000 pueden costar Q9,380 (pago Q200 vs Q500 al mes) (publicado, privado hasta que Elmer lo cambie)
 - 2026-12-26 09:52 [es] [crecimiento]: Reto de las 52 semanas 2027 — Q10 → Q13,780, la trampa de diciembre y 3 trucos (publicado, privado hasta que Elmer lo cambie)
 - 2026-12-26 11:52 [es] [crecimiento]: Salario mínimo 2027 Guatemala — sube hasta Q320, montos por actividad, descuento IGSS, aguinaldo/bono 14 y truco de apartar la mitad (publicado, privado hasta que Elmer lo cambie)
+- 2026-12-26 14:52 [es] [crecimiento]: ¿Q1 millón o 1 centavo que se duplica 30 días? — interés compuesto, el giro del día 27/28, también aplica a deudas (publicado, privado hasta que Elmer lo cambie)
