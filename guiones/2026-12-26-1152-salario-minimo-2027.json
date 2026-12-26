@@ -1,0 +1,112 @@
+{
+ "idioma": "es",
+ "titulo": "Salario mínimo 2027 en Guatemala: cuánto queda y cuánto recibes",
+ "caption": "Desde el 1 de enero el salario mínimo sube hasta Q320 al mes 😮 Pero ojo: no todo llega a tu bolsa. Aquí los montos de 2027 y el truco para que el aumento no desaparezca. ¿A ti te sube el sueldo en enero? 👇 #salariominimo #guatemala #finanzaspersonales #dinero #aguinaldo #educacionfinanciera #ahorro",
+ "portada": {
+  "etiqueta": "Salario mínimo 2027",
+  "texto": "Tu sueldo sube hasta Q320, pero ojo",
+  "resalta": "Q320",
+  "emoji": "💵",
+  "escena3d": {
+   "set": "dinero",
+   "efecto": "billetes",
+   "cielo": "atardecer",
+   "pose": "celebrando",
+   "camara": "frente",
+   "letrero": "Q320"
+  }
+ },
+ "escenas": [
+  {
+   "titulo": "HASTA Q320 MÁS",
+   "texto": "Desde el 1 de enero, el salario mínimo sube hasta Q320 al mes.",
+   "voz": "Desde el primero de enero, el salario mínimo en Guatemala sube hasta trescientos veinte quetzales al mes.",
+   "emoji": "💵",
+   "escena3d": {"set": "dinero", "efecto": "monedas", "cielo": "dia", "pose": "señalando", "camara": "acercar", "letrero": "+Q320"}
+  },
+  {
+   "titulo": "YA ES OFICIAL",
+   "texto": "8% para trabajos no agrícolas. 6% para agrícolas, exportadoras y maquila.",
+   "voz": "Ya es oficial. Sube ocho por ciento para trabajos no agrícolas, y seis por ciento para los agrícolas, exportadores y de maquila.",
+   "emoji": "📄",
+   "escena3d": {"set": "oficina", "cielo": "dia", "pose": "trabajando", "camara": "orbita", "letrero": "2027"}
+  },
+  {
+   "titulo": "CAPITAL, NO AGRÍCOLA",
+   "texto": "Departamento de Guatemala: Q4,322.46 + Q250 de bonificación = Q4,572.46.",
+   "voz": "En el departamento de Guatemala, el no agrícola queda en cuatro mil trescientos veintidós quetzales, y con la bonificación de doscientos cincuenta, cuatro mil quinientos setenta y dos.",
+   "emoji": "🏙️",
+   "escena3d": {"set": "ciudad", "cielo": "dia", "pose": "caminando", "camara": "paneo", "letrero": "Q4,572"}
+  },
+  {
+   "titulo": "RESTO DEL PAÍS",
+   "texto": "No agrícola en los otros 21 departamentos: Q4,122.25 + Q250 = Q4,372.25.",
+   "voz": "En los otros veintiún departamentos, el no agrícola queda en cuatro mil ciento veintidós, y con bonificación, cuatro mil trescientos setenta y dos.",
+   "emoji": "🗺️",
+   "escena3d": {"set": "tienda", "cielo": "atardecer", "pose": "parado", "camara": "frente", "letrero": "Q4,372"}
+  },
+  {
+   "titulo": "TRABAJO AGRÍCOLA",
+   "texto": "Agrícola: Q4,018.67 en la capital y Q3,843.44 en el resto, más Q250.",
+   "voz": "En el trabajo agrícola, la base queda en cuatro mil dieciocho en la capital, y tres mil ochocientos cuarenta y tres en el resto del país, más la bonificación.",
+   "emoji": "🌽",
+   "escena3d": {"set": "taller", "cielo": "dia", "pose": "trabajando", "camara": "alejar", "letrero": "+6%"}
+  },
+  {
+   "titulo": "MAQUILA Y EXPORTACIÓN",
+   "texto": "Maquila y exportación: Q3,614.31 en la capital y Q3,414.37 en el resto, más Q250.",
+   "voz": "Y en maquila y exportación, la base queda en tres mil seiscientos catorce en la capital, y tres mil cuatrocientos catorce en el resto, más la bonificación.",
+   "emoji": "🏭",
+   "escena3d": {"set": "fabrica", "cielo": "dia", "pose": "trabajando", "camara": "orbita", "letrero": "+6%"}
+  },
+  {
+   "titulo": "PERO OJO",
+   "texto": "No todo ese dinero llega a tu bolsa. Hay un descuento que muchos olvidan.",
+   "voz": "Pero ojo. No todo ese dinero llega a tu bolsa. Hay un descuento que mucha gente olvida.",
+   "emoji": "⚠️",
+   "escena3d": {"set": "banco", "cielo": "tormenta", "efecto": "lluvia", "pose": "triste", "camara": "acercar"}
+  },
+  {
+   "titulo": "EL DESCUENTO DEL IGSS",
+   "texto": "El IGSS descuenta 4.83% del salario. Con Q4,322 son cerca de Q209 al mes.",
+   "voz": "El IGSS te descuenta el cuatro punto ochenta y tres por ciento del salario. Con cuatro mil trescientos veintidós, son cerca de doscientos nueve quetzales al mes.",
+   "emoji": "🧾",
+   "escena3d": {"set": "grafica", "direccion": "baja", "cielo": "noche", "pose": "pensando", "camara": "frente", "letrero": "-4.83%"}
+  },
+  {
+   "titulo": "LA BUENA NOTICIA",
+   "texto": "El aguinaldo y el bono 14 equivalen a un salario cada uno. También suben.",
+   "voz": "La buena noticia: el aguinaldo y el bono catorce equivalen a un salario mensual cada uno. Así que también suben.",
+   "emoji": "🎁",
+   "escena3d": {"set": "escenario", "efecto": "confeti", "cielo": "noche", "pose": "celebrando", "camara": "alejar", "letrero": "BONO 14"}
+  },
+  {
+   "titulo": "LA CUENTA DEL AÑO",
+   "texto": "Q320 más en 14 pagos: cerca de Q4,480 más al año, antes de descuentos.",
+   "voz": "Haz la cuenta. Trescientos veinte más, en catorce pagos al año, son cerca de cuatro mil cuatrocientos ochenta quetzales más, antes de descuentos.",
+   "emoji": "🧮",
+   "escena3d": {"set": "grafica", "direccion": "sube", "cielo": "dia", "pose": "señalando", "camara": "paneo", "letrero": "Q4,480"}
+  },
+  {
+   "titulo": "EL ERROR MÁS COMÚN",
+   "texto": "Subir tus gastos igual que tu sueldo. Así el aumento desaparece sin darte cuenta.",
+   "voz": "El error más común es subir tus gastos igual que tu sueldo. Así el aumento desaparece en compras, sin que te des cuenta.",
+   "emoji": "🛒",
+   "escena3d": {"set": "casa", "cielo": "atardecer", "pose": "pensando", "camara": "orbita"}
+  },
+  {
+   "titulo": "EL TRUCO",
+   "texto": "Aparta la mitad del aumento apenas te pagan: Q160 al mes son Q1,920 al año.",
+   "voz": "El truco: aparta la mitad del aumento el mismo día que te pagan. Ciento sesenta al mes son mil novecientos veinte quetzales al año.",
+   "emoji": "🐷",
+   "escena3d": {"set": "dinero", "efecto": "brillos", "cielo": "dia", "pose": "celebrando", "camara": "arriba", "letrero": "Q1,920"}
+  },
+  {
+   "titulo": "¿TE SUBE EN ENERO?",
+   "texto": "¿Tu sueldo sube en enero? ¿Qué harás con el aumento? Comenta y sígueme.",
+   "voz": "Y a ti, ¿te sube el sueldo en enero? ¿Qué vas a hacer con el aumento? Comenta, y sígueme para más datos de dinero.",
+   "emoji": "💬",
+   "escena3d": {"set": "mundo", "efecto": "confeti", "cielo": "dia", "pose": "señalando", "camara": "orbita"}
+  }
+ ]
+}
