@@ -1,0 +1,195 @@
+{
+ "idioma": "es",
+ "titulo": "Reto de las 52 semanas 2027: la trampa de diciembre",
+ "caption": "Con Q10 la primera semana puedes terminar 2027 con Q13,780… pero casi la mitad cae al final del año 😮 Te digo el truco para no rendirte. ¿Lo empiezas conmigo el 1 de enero? 👇 #ahorro #reto52semanas #finanzaspersonales #dinero #guatemala #educacionfinanciera #metas2027",
+ "portada": {
+  "etiqueta": "Reto de ahorro 2027",
+  "texto": "Empieza con Q10 y termina con Q13,780",
+  "resalta": "Q13,780",
+  "emoji": "🐷",
+  "escena3d": {
+   "set": "dinero",
+   "efecto": "monedas",
+   "cielo": "atardecer",
+   "pose": "celebrando",
+   "camara": "frente",
+   "letrero": "Q13,780"
+  }
+ },
+ "escenas": [
+  {
+   "titulo": "CON SOLO Q10",
+   "texto": "Q10 la primera semana. Q13,780 al final de 2027.",
+   "voz": "Con diez quetzales la primera semana, puedes terminar el dos mil veintisiete con trece mil setecientos ochenta.",
+   "emoji": "🐷",
+   "escena3d": {
+    "set": "dinero",
+    "efecto": "monedas",
+    "cielo": "dia",
+    "pose": "señalando",
+    "camara": "acercar",
+    "letrero": "Q10"
+   }
+  },
+  {
+   "titulo": "EL RETO VIRAL",
+   "texto": "Se llama el reto de las 52 semanas. Cada semana guardas un poquito más.",
+   "voz": "Se llama el reto de las cincuenta y dos semanas, y cada enero se vuelve viral. Cada semana guardas un poquito más.",
+   "emoji": "📅",
+   "escena3d": {
+    "set": "casa",
+    "cielo": "dia",
+    "pose": "pensando",
+    "camara": "orbita",
+    "letrero": "2027"
+   }
+  },
+  {
+   "titulo": "ASÍ FUNCIONA",
+   "texto": "Semana 1: Q10. Semana 2: Q20. Semana 3: Q30. Y así hasta la 52.",
+   "voz": "Semana uno, diez quetzales. Semana dos, veinte. Semana tres, treinta. Y así hasta la semana cincuenta y dos.",
+   "emoji": "🧮",
+   "escena3d": {
+    "set": "grafica",
+    "direccion": "sube",
+    "cielo": "dia",
+    "pose": "señalando",
+    "camara": "paneo"
+   }
+  },
+  {
+   "titulo": "LA CUENTA FINAL",
+   "texto": "Si sumas las 52 semanas, juntas Q13,780 en un año.",
+   "voz": "Si sumas las cincuenta y dos semanas, juntas trece mil setecientos ochenta quetzales. Sin préstamos.",
+   "emoji": "💰",
+   "escena3d": {
+    "set": "banco",
+    "efecto": "brillos",
+    "cielo": "dia",
+    "pose": "celebrando",
+    "camara": "frente",
+    "letrero": "Q13,780"
+   }
+  },
+  {
+   "titulo": "PERO OJO",
+   "texto": "Aquí está la trampa que hace que casi todos se rindan.",
+   "voz": "Pero aquí viene la trampa por la que mucha gente se rinde a medio camino.",
+   "emoji": "⚠️",
+   "escena3d": {
+    "set": "ciudad",
+    "cielo": "tormenta",
+    "efecto": "lluvia",
+    "pose": "pensando",
+    "camara": "alejar"
+   }
+  },
+  {
+   "titulo": "LA TRAMPA DE DICIEMBRE",
+   "texto": "La última semana te toca guardar Q520, justo antes de Navidad.",
+   "voz": "La última semana te toca guardar quinientos veinte quetzales. Y cae justo en diciembre, cuando más gastos hay.",
+   "emoji": "🎄",
+   "escena3d": {
+    "set": "tienda",
+    "cielo": "noche",
+    "efecto": "brillos",
+    "pose": "triste",
+    "camara": "acercar",
+    "letrero": "Q520"
+   }
+  },
+  {
+   "titulo": "CASI LA MITAD AL FINAL",
+   "texto": "De octubre a diciembre guardas Q5,980: más del 40% del reto.",
+   "voz": "De octubre a diciembre tendrías que guardar cinco mil novecientos ochenta quetzales. Más del cuarenta por ciento del reto.",
+   "emoji": "📉",
+   "escena3d": {
+    "set": "grafica",
+    "direccion": "baja",
+    "cielo": "tormenta",
+    "pose": "triste",
+    "camara": "frente",
+    "letrero": "Q5,980"
+   }
+  },
+  {
+   "titulo": "TRUCO 1: LAS CASILLAS",
+   "texto": "Haz una tabla del 1 al 52 y cada semana tacha la casilla que puedas pagar.",
+   "voz": "Truco uno. Haz una tabla del uno al cincuenta y dos. Cada semana tachas la casilla que puedas pagar. Semana apretada, casilla chiquita.",
+   "emoji": "✅",
+   "escena3d": {
+    "set": "oficina",
+    "cielo": "dia",
+    "pose": "trabajando",
+    "camara": "acercar",
+    "letrero": "1 AL 52"
+   }
+  },
+  {
+   "titulo": "MISMO TOTAL",
+   "texto": "Al tachar las 52 casillas, igual juntas Q13,780.",
+   "voz": "Al tachar todas las casillas, igual juntas los trece mil setecientos ochenta. Solo cambias el orden.",
+   "emoji": "🎯",
+   "escena3d": {
+    "set": "casa",
+    "efecto": "brillos",
+    "cielo": "atardecer",
+    "pose": "celebrando",
+    "camara": "paneo"
+   }
+  },
+  {
+   "titulo": "TRUCO 2: A TU MEDIDA",
+   "texto": "¿Q10 es mucho? Con Q5 juntas Q6,890. Con Q1, Q1,378.",
+   "voz": "Truco dos. Si diez es mucho, empieza con cinco quetzales y juntas seis mil ochocientos noventa. Con uno, mil trescientos setenta y ocho.",
+   "emoji": "🪙",
+   "escena3d": {
+    "set": "dinero",
+    "efecto": "monedas",
+    "cielo": "dia",
+    "pose": "señalando",
+    "camara": "orbita",
+    "letrero": "Q5"
+   }
+  },
+  {
+   "titulo": "TRUCO 3: APÁRTALO",
+   "texto": "Guárdalo en una cuenta o alcancía aparte, apenas recibes tu pago.",
+   "voz": "Truco tres. Apártalo el mismo día que te pagan, en una cuenta o alcancía aparte. Lo que no ves, no lo gastas.",
+   "emoji": "🏦",
+   "escena3d": {
+    "set": "banco",
+    "cielo": "dia",
+    "pose": "trabajando",
+    "camara": "arriba"
+   }
+  },
+  {
+   "titulo": "EMPIEZA EL 1 DE ENERO",
+   "texto": "Si arrancas el 1 de enero, en diciembre de 2027 tienes tu colchón listo.",
+   "voz": "Si arrancas el primero de enero, para la Navidad del dos mil veintisiete ya tienes tu colchón listo, sin tarjeta y sin deudas.",
+   "emoji": "🎉",
+   "escena3d": {
+    "set": "escenario",
+    "efecto": "confeti",
+    "cielo": "noche",
+    "pose": "celebrando",
+    "camara": "alejar",
+    "letrero": "2027"
+   }
+  },
+  {
+   "titulo": "¿TE UNES AL RETO?",
+   "texto": "¿Con cuánto empiezas: Q1, Q5 o Q10? Comenta y sígueme.",
+   "voz": "Y tú, ¿con cuánto empiezas el reto? ¿Uno, cinco o diez quetzales? Comenta, y sígueme para más trucos de dinero.",
+   "emoji": "💬",
+   "escena3d": {
+    "set": "mundo",
+    "efecto": "confeti",
+    "cielo": "dia",
+    "pose": "señalando",
+    "camara": "orbita"
+   }
+  }
+ ]
+}
