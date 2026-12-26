@@ -1,0 +1,191 @@
+{
+ "idioma": "es",
+ "titulo": "Tu Navidad con tarjeta: pago mínimo vs. pago fuerte",
+ "caption": "Una Navidad de Q5,000 en la tarjeta puede terminar costándote Q9,380 😱 La diferencia está en cuánto pagas cada mes. ¿Tú cuánto le abonas a tu tarjeta? 👇 #finanzaspersonales #dinero #tarjetadecredito #cuestadeenero #guatemala #educacionfinanciera #ahorro",
+ "portada": {
+  "etiqueta": "Dato de dinero",
+  "texto": "Tu Navidad de Q5,000 puede costar Q9,380",
+  "resalta": "Q9,380",
+  "emoji": "💳",
+  "escena3d": {
+   "set": "banco",
+   "efecto": "billetes",
+   "cielo": "tormenta",
+   "pose": "triste",
+   "camara": "frente",
+   "letrero": "Q9,380"
+  }
+ },
+ "escenas": [
+  {
+   "titulo": "OJO CON ESTO",
+   "texto": "Q5,000 de Navidad en la tarjeta pueden terminar costándote Q9,380.",
+   "voz": "Si pagaste la Navidad con tarjeta, cinco mil quetzales te pueden terminar costando más de nueve mil. Te explico por qué.",
+   "emoji": "💳",
+   "escena3d": {
+    "set": "tienda",
+    "efecto": "brillos",
+    "cielo": "noche",
+    "pose": "pensando",
+    "camara": "acercar",
+    "letrero": "Q5,000"
+   }
+  },
+  {
+   "titulo": "LA CUESTA DE ENERO",
+   "texto": "Después de las fiestas llega enero: muchas cuentas y poco dinero.",
+   "voz": "Después de las fiestas llega la cuesta de enero. Llegan las cuentas, y el dinero no alcanza.",
+   "emoji": "📅",
+   "escena3d": {
+    "set": "casa",
+    "efecto": "lluvia",
+    "cielo": "tormenta",
+    "pose": "triste",
+    "camara": "orbita"
+   }
+  },
+  {
+   "titulo": "LOS INTERESES",
+   "texto": "En Guatemala muchas tarjetas cobran más del 25% de interés al año.",
+   "voz": "Y aquí está el problema. En Guatemala muchas tarjetas cobran más del veinticinco por ciento de interés al año.",
+   "emoji": "🏦",
+   "escena3d": {
+    "set": "banco",
+    "cielo": "dia",
+    "pose": "señalando",
+    "camara": "paneo",
+    "letrero": "+25%"
+   }
+  },
+  {
+   "titulo": "NUESTRO EJEMPLO",
+   "texto": "Ejemplo: deuda de Q5,000 con 3% de interés al mes (36% al año).",
+   "voz": "Hagamos la cuenta. Una deuda de cinco mil quetzales, con tres por ciento de interés al mes. Treinta y seis al año.",
+   "emoji": "🧮",
+   "escena3d": {
+    "set": "oficina",
+    "cielo": "dia",
+    "pose": "trabajando",
+    "camara": "acercar",
+    "letrero": "3% AL MES"
+   }
+  },
+  {
+   "titulo": "OPCIÓN 1: Q200 AL MES",
+   "texto": "Si abonas Q200 cada mes, tardas 47 meses en pagar. Casi 4 años.",
+   "voz": "Opción uno. Abonas doscientos quetzales al mes. Tardas cuarenta y siete meses. Casi cuatro años pagando una Navidad.",
+   "emoji": "🐢",
+   "escena3d": {
+    "set": "grafica",
+    "direccion": "baja",
+    "cielo": "atardecer",
+    "pose": "triste",
+    "camara": "frente",
+    "letrero": "47 MESES"
+   }
+  },
+  {
+   "titulo": "Q4,380 EN INTERESES",
+   "texto": "Solo en intereses pagas cerca de Q4,380. En total, unos Q9,380.",
+   "voz": "Solo en intereses pagas cerca de cuatro mil trescientos ochenta quetzales. Casi el doble de lo que compraste.",
+   "emoji": "😱",
+   "escena3d": {
+    "set": "dinero",
+    "efecto": "monedas",
+    "cielo": "tormenta",
+    "pose": "triste",
+    "camara": "orbita",
+    "letrero": "Q4,380"
+   }
+  },
+  {
+   "titulo": "OPCIÓN 2: Q500 AL MES",
+   "texto": "Si abonas Q500 cada mes, terminas en 13 meses.",
+   "voz": "Opción dos. Misma deuda, pero abonas quinientos al mes. Terminas en trece meses.",
+   "emoji": "🚀",
+   "escena3d": {
+    "set": "grafica",
+    "direccion": "sube",
+    "cielo": "dia",
+    "pose": "señalando",
+    "camara": "alejar",
+    "letrero": "13 MESES"
+   }
+  },
+  {
+   "titulo": "AHORRAS MÁS DE Q3,300",
+   "texto": "Intereses: cerca de Q1,034. Te ahorras más de Q3,300.",
+   "voz": "Los intereses bajan a cerca de mil treinta y cuatro. Te ahorras más de tres mil trescientos quetzales.",
+   "emoji": "💰",
+   "escena3d": {
+    "set": "dinero",
+    "efecto": "brillos",
+    "cielo": "dia",
+    "pose": "celebrando",
+    "camara": "acercar",
+    "letrero": "Q3,300"
+   }
+  },
+  {
+   "titulo": "EL TRUCO DEL MÍNIMO",
+   "texto": "El pago mínimo está hecho para que sigas debiendo más tiempo.",
+   "voz": "Por eso el pago mínimo es una trampa. Quedas al día, pero la deuda casi no baja.",
+   "emoji": "🪤",
+   "escena3d": {
+    "set": "banco",
+    "cielo": "noche",
+    "pose": "pensando",
+    "camara": "arriba"
+   }
+  },
+  {
+   "titulo": "IDEA 1: ABONA MÁS",
+   "texto": "Abona más que el mínimo, aunque sean Q50 o Q100 extra.",
+   "voz": "¿Qué hacer? Primero, abona más que el mínimo, aunque sean cincuenta o cien quetzales extra.",
+   "emoji": "➕",
+   "escena3d": {
+    "set": "casa",
+    "cielo": "dia",
+    "pose": "trabajando",
+    "camara": "paneo"
+   }
+  },
+  {
+   "titulo": "IDEA 2: CONGÉLALA",
+   "texto": "No le sumes compras nuevas mientras la estás pagando.",
+   "voz": "Segundo, no le sumes compras nuevas mientras la pagas. Es como sacar agua de un barco con un hoyo.",
+   "emoji": "🧊",
+   "escena3d": {
+    "set": "ciudad",
+    "cielo": "atardecer",
+    "pose": "caminando",
+    "camara": "orbita"
+   }
+  },
+  {
+   "titulo": "IDEA 3: PREGUNTA",
+   "texto": "Pregunta a tu banco tu tasa exacta. Cada tarjeta es distinta.",
+   "voz": "Tercero, pregúntale a tu banco tu tasa exacta, porque cada tarjeta es distinta.",
+   "emoji": "📄",
+   "escena3d": {
+    "set": "oficina",
+    "cielo": "dia",
+    "pose": "señalando",
+    "camara": "frente"
+   }
+  },
+  {
+   "titulo": "¿Y TÚ CUÁNTO ABONAS?",
+   "texto": "¿Pagas el mínimo o más? Comenta y sígueme para más datos de dinero.",
+   "voz": "¿Y tú, pagas solo el mínimo o abonas más? Te leo en los comentarios. Y sígueme para más datos de dinero.",
+   "emoji": "💬",
+   "escena3d": {
+    "set": "escenario",
+    "efecto": "confeti",
+    "cielo": "noche",
+    "pose": "celebrando",
+    "camara": "alejar"
+   }
+  }
+ ]
+}
