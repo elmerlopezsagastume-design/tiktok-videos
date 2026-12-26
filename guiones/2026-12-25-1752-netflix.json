@@ -1,0 +1,203 @@
+{
+ "idioma": "en",
+ "titulo": "How Netflix Started",
+ "caption": "Blockbuster could have bought Netflix for $50 million… and laughed them out of the room 😮 Who really won? Which company should I cover next? 👇 How They Started #entrepreneur #business #success #netflix #startup #money #motivation",
+ "portada": {
+  "etiqueta": "How Netflix Started",
+  "texto": "They laughed at a $50M deal",
+  "resalta": "laughed $50M",
+  "emoji": "🎬",
+  "escena3d": {
+   "set": "banco",
+   "efecto": "billetes",
+   "cielo": "noche",
+   "pose": "triste",
+   "camara": "frente",
+   "letrero": "2000"
+  }
+ },
+ "escenas": [
+  {
+   "titulo": "THEY SAID NO",
+   "texto": "In 2000, Netflix offered itself for $50 million. The answer was a laugh.",
+   "voz": "In the year two thousand, a tiny startup offered to sell itself for fifty million dollars. The buyer laughed them out of the room. That startup was Netflix.",
+   "emoji": "😂",
+   "escena3d": {
+    "set": "banco",
+    "efecto": "ninguno",
+    "cielo": "noche",
+    "pose": "triste",
+    "camara": "acercar",
+    "letrero": "2000"
+   }
+  },
+  {
+   "titulo": "A SMALL TOWN START",
+   "texto": "1997: Reed Hastings and Marc Randolph found Netflix in Scotts Valley, California.",
+   "voz": "In nineteen ninety seven, Reed Hastings and Marc Randolph founded Netflix in Scotts Valley, California.",
+   "emoji": "🏡",
+   "escena3d": {
+    "set": "garaje",
+    "cielo": "atardecer",
+    "pose": "pensando",
+    "camara": "orbita",
+    "letrero": "1997"
+   }
+  },
+  {
+   "titulo": "MOVIES BY MAIL",
+   "texto": "The idea: rent DVDs online and mail them to your door.",
+   "voz": "Their idea sounded strange back then. Rent movies on a website, and get the DVD delivered to your mailbox.",
+   "emoji": "📦",
+   "escena3d": {
+    "set": "oficina",
+    "cielo": "dia",
+    "pose": "trabajando",
+    "camara": "paneo"
+   }
+  },
+  {
+   "titulo": "925 MOVIES",
+   "texto": "They launched with about 30 employees and 925 movies.",
+   "voz": "They launched with about thirty employees and nine hundred twenty five movies.",
+   "emoji": "📀",
+   "escena3d": {
+    "set": "tienda",
+    "cielo": "dia",
+    "pose": "señalando",
+    "camara": "alejar",
+    "letrero": "925"
+   }
+  },
+  {
+   "titulo": "NO LATE FEES",
+   "texto": "1999: a monthly subscription. Keep movies as long as you want.",
+   "voz": "In nineteen ninety nine they tried something new. A monthly subscription. No due dates, and no late fees.",
+   "emoji": "🗓️",
+   "escena3d": {
+    "set": "casa",
+    "cielo": "dia",
+    "pose": "celebrando",
+    "camara": "acercar",
+    "letrero": "1999"
+   }
+  },
+  {
+   "titulo": "LOSING MONEY",
+   "texto": "But Netflix was not profitable. They needed a way out.",
+   "voz": "But the company was losing money. So the founders went to meet the king of video rental, Blockbuster.",
+   "emoji": "📉",
+   "escena3d": {
+    "set": "grafica",
+    "direccion": "baja",
+    "cielo": "tormenta",
+    "camara": "frente"
+   }
+  },
+  {
+   "titulo": "LAUGHED OUT",
+   "texto": "Blockbuster's CEO called it a niche business and said no to $50 million.",
+   "voz": "They offered Netflix for fifty million dollars. Blockbuster's CEO called it a niche business and said no. Marc Randolph says they were laughed out of the room.",
+   "emoji": "🚪",
+   "escena3d": {
+    "set": "banco",
+    "cielo": "dia",
+    "pose": "triste",
+    "camara": "orbita",
+    "variante": 2
+   }
+  },
+  {
+   "titulo": "THEN IT GOT WORSE",
+   "texto": "2001: the dot-com crash. Netflix laid off a third of its employees.",
+   "voz": "Then it got worse. In two thousand one, the dot com bubble burst, and Netflix laid off a third of its staff.",
+   "emoji": "⛈️",
+   "escena3d": {
+    "set": "oficina",
+    "efecto": "lluvia",
+    "cielo": "tormenta",
+    "pose": "triste",
+    "camara": "alejar",
+    "letrero": "2001"
+   }
+  },
+  {
+   "titulo": "THEY KEPT GOING",
+   "texto": "2002: Netflix goes public at $15 per share.",
+   "voz": "But they kept going. In two thousand two, Netflix went public at fifteen dollars a share.",
+   "emoji": "🔔",
+   "escena3d": {
+    "set": "escenario",
+    "efecto": "brillos",
+    "cielo": "noche",
+    "pose": "celebrando",
+    "camara": "acercar",
+    "letrero": "2002"
+   }
+  },
+  {
+   "titulo": "THE BIG BET",
+   "texto": "2007: they start streaming, with only about 1,000 movies online.",
+   "voz": "In two thousand seven came the big bet. Streaming. At first, only about one thousand movies could be watched online.",
+   "emoji": "📺",
+   "escena3d": {
+    "set": "casa",
+    "cielo": "noche",
+    "pose": "señalando",
+    "camara": "paneo",
+    "letrero": "2007"
+   }
+  },
+  {
+   "titulo": "A HUGE MISTAKE",
+   "texto": "2011: the Qwikster plan backfired. Netflix lost about 800,000 subscribers.",
+   "voz": "In twenty eleven, a plan to split off the DVD business as Qwikster made customers furious. Netflix lost about eight hundred thousand subscribers.",
+   "emoji": "😬",
+   "escena3d": {
+    "set": "grafica",
+    "direccion": "baja",
+    "cielo": "noche",
+    "camara": "arriba",
+    "efecto": "lluvia"
+   }
+  },
+  {
+   "titulo": "THE COMEBACK",
+   "texto": "They canceled the plan within weeks and doubled down on their own shows.",
+   "voz": "They canceled the plan within weeks, said sorry, and doubled down on making their own shows.",
+   "emoji": "🎬",
+   "escena3d": {
+    "set": "fabrica",
+    "cielo": "dia",
+    "pose": "trabajando",
+    "camara": "orbita"
+   }
+  },
+  {
+   "titulo": "WHO WON?",
+   "texto": "Today: more than 300 million paid memberships. Blockbuster has one store left.",
+   "voz": "Today, Netflix has more than three hundred million paid memberships around the world. And Blockbuster? It has just one store left.",
+   "emoji": "🌎",
+   "escena3d": {
+    "set": "mundo",
+    "efecto": "confeti",
+    "cielo": "dia",
+    "camara": "orbita",
+    "letrero": "300 MILLION"
+   }
+  },
+  {
+   "titulo": "THE LESSON",
+   "texto": "Rejection is not the end. Which company should I cover next?",
+   "voz": "The lesson? Getting rejected is not the end. Sometimes, it's the start. Which company should I cover next? Comment below, and follow for more.",
+   "emoji": "💡",
+   "escena3d": {
+    "set": "escenario",
+    "efecto": "confeti",
+    "cielo": "atardecer",
+    "pose": "señalando",
+    "camara": "frente"
+   }
+  }
+ ]
+}
