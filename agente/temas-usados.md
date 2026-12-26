@@ -4,3 +4,4 @@
 - 2026-12-25 14:52 [es] [historia]: Cómo empezó LEGO (republicado con portada nueva, privado hasta que Elmer lo cambie; la primera versión sin portada se borra)
 - 2026-12-25 17:52 [en] [historia]: How Netflix Started (publicado, privado hasta que Elmer lo cambie)
 - 2026-12-25 20:52 [en] [historia]: How Amazon Started (publicado, privado hasta que Elmer lo cambie)
+- 2026-12-26 06:52 [es] [crecimiento]: Navidad con tarjeta — Q5,000 pueden costar Q9,380 (pago Q200 vs Q500 al mes) (publicado, privado hasta que Elmer lo cambie)
