@@ -20,3 +20,7 @@
   `nohup python3 agente/render.py guiones/ARCHIVO.json videos/ARCHIVO.mp4 > /tmp/render.log 2>&1 &` y revisa /tmp/render.log cada 5 minutos (sleep 300) hasta que salga "VOZ: ..." y la duración.
   Formato de cada escena: "escena3d": {"set","efecto","camara","cielo","pose","letrero","direccion"} (lista de opciones al inicio de agente/render.py; ejemplo completo: guiones/2026-12-25-1452-lego.json). La portada lleva también "escena3d" (la escena más dramática). En "letrero" solo años o palabras, nunca marcas.
   Revisa el cuadro 0 (portada) y 3 cuadros más. Si el 3D falla dos veces, quita "escena3d" y publica con la portada simple, y avísale a Elmer.
+
+## Aprendido 2026-12-25 (corrida 20:52)
+- Primer día con 3D: Nike 121 vistas, Airbnb 105, LEGO 87, Netflix (en) 65; casi 0 likes y 0 comentarios. Tiempo promedio visto solo 5 a 9 s (Airbnb el mejor, 9 s, con gancho concreto y raro: "colchones inflables" + "vendieron cereal").
+- Patrón para mañana: el gancho de los primeros 2 s debe ser un objeto o dato raro y visual (no solo "empezó en un garaje"); escena 1 más corta (1 frase) y que la portada prometa un giro concreto. Probar también formatos de crecimiento (dato de dinero que afecta a la gente) para comparar retención.
