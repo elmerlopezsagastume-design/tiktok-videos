@@ -1,0 +1,104 @@
+{
+ "idioma": "es",
+ "titulo": "¿Q1 millón hoy o un centavo que se duplica 30 días?",
+ "caption": "¿Q1 millón hoy o 1 centavo que se duplica cada día por 30 días? 🤔 Casi todos eligen mal… El día 27 todavía no llegas al millón, y el día 30 tienes más de Q5 millones. ¿Cuál hubieras elegido tú? 👇 #finanzaspersonales #dinero #interescompuesto #educacionfinanciera #ahorro #guatemala #quéharíastú",
+ "portada": {
+  "etiqueta": "¿Qué harías tú?",
+  "texto": "Q1 millón o 1 centavo",
+  "resalta": "1 centavo",
+  "escena3d": {"set": "dinero", "efecto": "billetes", "cielo": "atardecer", "pose": "pensando", "camara": "frente", "letrero": "¿Q1,000,000?"}
+ },
+ "escenas": [
+  {
+   "titulo": "¿CUÁL ELIGES?",
+   "texto": "Q1 millón hoy, o 1 centavo que se duplica cada día por 30 días.",
+   "voz": "¿Qué eliges? Un millón de quetzales hoy, o un centavo que se duplica cada día durante treinta días.",
+   "emoji": "🤔",
+   "escena3d": {"set": "dinero", "efecto": "monedas", "cielo": "dia", "pose": "pensando", "camara": "acercar", "letrero": "¿?"}
+  },
+  {
+   "titulo": "CASI TODOS AGARRAN",
+   "texto": "La mayoría toma el millón. Suena obvio. Vamos a hacer las cuentas.",
+   "voz": "Casi todos agarran el millón. Suena obvio, ¿verdad? Vamos a hacer las cuentas, día por día.",
+   "emoji": "💰",
+   "escena3d": {"set": "banco", "cielo": "dia", "pose": "celebrando", "camara": "orbita", "letrero": "Q1,000,000"}
+  },
+  {
+   "titulo": "LA PRIMERA SEMANA",
+   "texto": "Día 1: un centavo. Día 7: apenas 64 centavos.",
+   "voz": "Día uno, un centavo. Día dos, dos centavos. Para el día siete, apenas tienes sesenta y cuatro centavos. Ni para una tortilla.",
+   "emoji": "🪙",
+   "escena3d": {"set": "casa", "cielo": "dia", "pose": "triste", "camara": "frente", "letrero": "DÍA 7"}
+  },
+  {
+   "titulo": "DÍA 10",
+   "texto": "Día 10: Q5.12. Ya te estás arrepintiendo.",
+   "voz": "Día diez: cinco quetzales con doce centavos. A estas alturas ya te estás arrepintiendo de no haber agarrado el millón.",
+   "emoji": "😬",
+   "escena3d": {"set": "tienda", "cielo": "atardecer", "pose": "pensando", "camara": "paneo", "letrero": "Q5.12"}
+  },
+  {
+   "titulo": "DÍA 20",
+   "texto": "Día 20: Q5,242.88. Mejor, pero lejos del millón.",
+   "voz": "Día veinte: cinco mil doscientos cuarenta y dos quetzales. Mejor, pero todavía lejísimos del millón. Faltan solo diez días.",
+   "emoji": "📈",
+   "escena3d": {"set": "grafica", "direccion": "sube", "cielo": "dia", "pose": "señalando", "camara": "alejar", "letrero": "DÍA 20"}
+  },
+  {
+   "titulo": "AQUÍ VIENE EL GIRO",
+   "texto": "Día 27: Q671,088. Todavía no llegas al millón.",
+   "voz": "Y aquí viene el giro. Día veintisiete: seiscientos setenta y un mil quetzales. Faltando tres días, todavía no llegas al millón.",
+   "emoji": "⏳",
+   "escena3d": {"set": "oficina", "cielo": "noche", "pose": "trabajando", "camara": "acercar", "letrero": "DÍA 27"}
+  },
+  {
+   "titulo": "DÍA 28",
+   "texto": "Día 28: Q1,342,177. Ya pasaste el millón.",
+   "voz": "Día veintiocho: un millón trescientos cuarenta y dos mil. Ya pasaste el millón. Y todavía faltan dos días.",
+   "emoji": "🚀",
+   "escena3d": {"set": "ciudad", "efecto": "brillos", "cielo": "atardecer", "pose": "celebrando", "camara": "orbita", "letrero": "DÍA 28"}
+  },
+  {
+   "titulo": "DÍA 30",
+   "texto": "Día 30: más de Q5.3 millones. Cinco veces el millón.",
+   "voz": "Día treinta: cinco millones trescientos sesenta y ocho mil quetzales. Más de cinco veces el millón que casi todos eligieron.",
+   "emoji": "🤑",
+   "escena3d": {"set": "escenario", "efecto": "confeti", "cielo": "noche", "pose": "celebrando", "camara": "frente", "letrero": "DÍA 30"}
+  },
+  {
+   "titulo": "LA LECCIÓN",
+   "texto": "Los últimos 3 días hicieron casi todo. El secreto es el tiempo.",
+   "voz": "¿La lección? Los últimos tres días hicieron casi todo el trabajo. Cuando el dinero crece sobre lo que ya creció, el secreto es el tiempo.",
+   "emoji": "⏰",
+   "escena3d": {"set": "mundo", "efecto": "brillos", "cielo": "noche", "pose": "señalando", "camara": "paneo", "letrero": "TIEMPO"}
+  },
+  {
+   "titulo": "EN LA VIDA REAL",
+   "texto": "Nada se duplica cada día. Pero el interés compuesto funciona igual, más lento.",
+   "voz": "Ojo: en la vida real nada se duplica cada día. Pero el interés compuesto funciona igual, solo que mucho más lento, en años.",
+   "emoji": "🐢",
+   "escena3d": {"set": "taller", "cielo": "dia", "pose": "trabajando", "camara": "arriba", "letrero": "AÑOS"}
+  },
+  {
+   "titulo": "TAMBIÉN EN DEUDAS",
+   "texto": "Funciona al revés con las deudas: intereses sobre intereses.",
+   "voz": "Y cuidado, que funciona igual al revés con las deudas. Una tarjeta sin pagar te cobra intereses sobre intereses.",
+   "emoji": "💳",
+   "escena3d": {"set": "grafica", "direccion": "baja", "efecto": "lluvia", "cielo": "tormenta", "pose": "triste", "camara": "frente", "letrero": "DEUDA"}
+  },
+  {
+   "titulo": "EMPIEZA PEQUEÑO",
+   "texto": "Ahorrar poco pero temprano le gana a ahorrar mucho pero tarde.",
+   "voz": "Por eso, ahorrar poquito pero empezar temprano, muchas veces le gana a ahorrar mucho pero empezar tarde.",
+   "emoji": "🐷",
+   "escena3d": {"set": "casa", "efecto": "monedas", "cielo": "atardecer", "pose": "parado", "camara": "alejar", "letrero": "2027"}
+  },
+  {
+   "titulo": "¿TÚ CUÁL ELEGÍAS?",
+   "texto": "Comenta: ¿millón o centavo? Sígueme para más.",
+   "voz": "Ahora sé honesto: ¿tú cuál hubieras elegido, el millón o el centavo? Comenta, y sígueme para más datos de dinero.",
+   "emoji": "💬",
+   "escena3d": {"set": "dinero", "efecto": "billetes", "cielo": "dia", "pose": "señalando", "camara": "orbita", "letrero": "¿Y TÚ?"}
+  }
+ ]
+}
