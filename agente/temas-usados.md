@@ -2,3 +2,4 @@
 - 2026-12-25 09:52 [es] [historia]: Cómo empezó Nike (publicado)
 - 2026-12-25 11:52 [es] [historia]: Cómo empezó Airbnb (publicado, privado hasta que Elmer lo cambie)
 - 2026-12-25 14:52 [es] [historia]: Cómo empezó LEGO (republicado con portada nueva, privado hasta que Elmer lo cambie; la primera versión sin portada se borra)
+- 2026-12-25 17:52 [en] [historia]: How Netflix Started (publicado, privado hasta que Elmer lo cambie)
