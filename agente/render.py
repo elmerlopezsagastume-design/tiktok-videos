@@ -173,7 +173,7 @@ escenas, usadas = [], set()
 for i, e in enumerate(g["escenas"]):
     f, words, tipo = narrar(e["voz"], f"{work}/a{i}"); usadas.add(tipo)
     a = leer_audio(f)
-    dur = len(a) / SR + 0.25
+    dur = len(a) / SR + 0.12  # cortes rapidos: menos silencio entre escenas
     if not words:
         words = tiempos_estimados(e["voz"], len(a) / SR)
     escenas.append(dict(e=e, audio=a, dur=dur, words=words))
@@ -345,7 +345,7 @@ def subtitulos(im, s, ts, ybase):
 
 
 # ---------- Portada (primer cuadro = miniatura de TikTok) ----------
-PORTADA_DUR = 1.0
+PORTADA_DUR = 0.5  # portada breve: la voz y la accion arrancan casi de inmediato
 
 
 def portada_img():

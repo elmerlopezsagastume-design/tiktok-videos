@@ -36,3 +36,10 @@
 - Mejor retención del día: "¿Q1 millón o 1 centavo?" (formato ¿qué eliges? + cálculo día a día) con 9.9 s promedio, aunque con menos vistas (83, aún nuevo). Netflix en inglés sigue con más vistas (256). Todos casi sin likes ni comentarios: el cierre necesita una pregunta de A o B muy fácil de contestar.
 - Hashtags top (Virlo, 7 días al 25-dic): #finance 30.9M, #investing 21.3M, #personalfinance 20.6M, #moneytok 7M, #moneytips 6.9M, #savingmoney 4M.
 - Patrón para mañana: "matemática de dinero" con un número sorprendente en la portada (año o cifra en dólares) + giro a la mitad ("después de un año todavía debes...") + cierre A o B. Hoy se probó en inglés con deuda navideña (LendingTree dic-2026: 26% con deuda, promedio $1,240).
+
+## Plan para volverse viral (pedido de Elmer, 2026-12-26 noche)
+- Elmer: "ningún video se ha vuelto viral; quiero que se hagan con todo para que tengan millones de vistas". Datos: la gente ve 5 a 10 s de videos de ~100 s y solo ~1% los termina. Eso es lo que frena.
+- Elmer aprobó bajar la duración a 61-75 s (nunca menos de 61: Creator Rewards pide más de 1 minuto). 12 a 16 escenas de 3 a 6 s.
+- render.py ya está ajustado: la portada dura 0.5 s (antes 1 s), voz un poco más rápida (+14%) y menos silencio entre escenas.
+- Reglas: gancho dicho y escrito en el segundo 0 (sin saludo); un bucle abierto en la escena 1 que se cierra al final; un dato nuevo en cada escena; giro hacia los 30 s; final que conecta con el inicio para que se repita; cierre con pregunta de A o B que se contesta con una palabra; temas que cualquiera entiende en 1 segundo.
+- Metas por video: más de 15 s de promedio visto y más de 10% de vistas completas. Si un formato las pasa, repetirlo como serie.
