@@ -59,3 +59,8 @@
 - "¿Sabías que [dato que da orgullo de la comunidad]?"
 - "Si mandas dinero a tu familia, podrías estar perdiendo [$] sin saberlo."
 - Giro a los ~30 s: "Pero mira esto..." / "Y aquí viene lo que nadie cuenta..."
+
+## Decisión de Elmer (2026-12-27 tarde)
+- Seguimos con el mismo nicho (inmigrantes hispanos en EE. UU., en español). Si en unas 2 semanas no mejora (promedio visto < 15 s, vistas completas < 10%, sin compartidos), se cambia de nicho. Opciones ya habladas: "¿Qué pasaría si...?" en 3D, curiosidades, historias animadas con giro, o detailing de autos (con clips de un generador de video con IA o grabados por Elmer).
+- Datos al 27-dic: todos los videos se quedan en ~240-270 vistas; el mejor promedio visto fue el del centavo (12.4 s, formato "¿cuál eliges?"). Repetir ese formato con temas de dinero para hispanos en EE. UU.
+- Elmer dice que en su configuración los videos aparecen en "Todo el mundo": el freno es la retención de los primeros segundos, no la privacidad.
