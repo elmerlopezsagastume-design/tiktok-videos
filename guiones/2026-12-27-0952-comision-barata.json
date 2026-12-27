@@ -1,0 +1,210 @@
+{
+ "idioma": "es",
+ "titulo": "La comisión más barata te puede engañar",
+ "caption": "La comisión más barata NO siempre es la que más dinero le deja a tu familia 😮 Guárdalo y mándaselo a quien manda dinero cada mes. ¿De qué país eres? 👇 #latinosenusa #hispanosenusa #remesas #finanzaspersonales #latinos #parati #fyp",
+ "portada": {
+  "etiqueta": "Si mandas dinero",
+  "texto": "La comisión barata te engaña",
+  "resalta": "te engaña",
+  "escena3d": {
+   "set": "dinero",
+   "efecto": "billetes",
+   "camara": "frente",
+   "cielo": "atardecer",
+   "pose": "pensando",
+   "letrero": "$1.99 o $2.47"
+  }
+ },
+ "escenas": [
+  {
+   "titulo": "¿CUÁL ELIGES?",
+   "texto": "¿Comisión de $1.99 o de $2.47? Casi todos eligen mal.",
+   "voz": "¿Comisión de un dólar noventa y nueve, o de dos cuarenta y siete? Casi todos eligen mal.",
+   "emoji": "🤔",
+   "escena3d": {
+    "set": "dinero",
+    "efecto": "billetes",
+    "camara": "acercar",
+    "cielo": "atardecer",
+    "pose": "pensando",
+    "letrero": "$1.99 o $2.47"
+   }
+  },
+  {
+   "titulo": "QUÉDATE AL FINAL",
+   "texto": "Al final te digo el único número que de verdad importa.",
+   "voz": "Quédate, que al final te digo el único número que importa.",
+   "emoji": "🤫",
+   "escena3d": {
+    "set": "ciudad",
+    "camara": "paneo",
+    "cielo": "noche",
+    "pose": "señalando",
+    "letrero": "AL FINAL"
+   }
+  },
+  {
+   "titulo": "UNA PRUEBA REAL",
+   "texto": "Consumer Reports mandó $200 a México con dos apps distintas.",
+   "voz": "Consumer Reports mandó doscientos dólares a México con dos apps.",
+   "emoji": "📱",
+   "escena3d": {
+    "set": "mundo",
+    "efecto": "brillos",
+    "camara": "orbita",
+    "cielo": "dia",
+    "pose": "parado",
+    "letrero": "$200"
+   }
+  },
+  {
+   "titulo": "DOS COMISIONES",
+   "texto": "Una cobró $2.47. La otra, solo $1.99.",
+   "voz": "Una cobró dos cuarenta y siete. La otra, uno noventa y nueve.",
+   "emoji": "💵",
+   "escena3d": {
+    "set": "banco",
+    "camara": "frente",
+    "cielo": "dia",
+    "pose": "trabajando",
+    "letrero": "$2.47 / $1.99"
+   }
+  },
+  {
+   "titulo": "LA MÁS BARATA, ¿NO?",
+   "texto": "Eliges la más barata, ¿verdad?",
+   "voz": "Eliges la más barata, ¿verdad?",
+   "emoji": "✅",
+   "escena3d": {
+    "set": "oficina",
+    "camara": "alejar",
+    "cielo": "dia",
+    "pose": "celebrando",
+    "letrero": "$1.99"
+   }
+  },
+  {
+   "titulo": "PERO MIRA ESTO",
+   "texto": "Con la más barata, la familia recibió menos: $195 contra $197.",
+   "voz": "Pero mira esto: con la más barata, la familia recibió menos. Ciento noventa y cinco, contra ciento noventa y siete.",
+   "emoji": "😮",
+   "escena3d": {
+    "set": "grafica",
+    "direccion": "baja",
+    "camara": "acercar",
+    "cielo": "tormenta",
+    "pose": "triste",
+    "letrero": "$195"
+   }
+  },
+  {
+   "titulo": "LA COMISIÓN ESCONDIDA",
+   "texto": "La otra comisión se esconde en el tipo de cambio.",
+   "voz": "La otra comisión se esconde en el tipo de cambio.",
+   "emoji": "🕵️",
+   "escena3d": {
+    "set": "banco",
+    "camara": "orbita",
+    "cielo": "noche",
+    "pose": "pensando",
+    "letrero": "TIPO DE CAMBIO"
+   }
+  },
+  {
+   "titulo": "HASTA $21 DE DIFERENCIA",
+   "texto": "En $400 a México, Profeco halló unos $21 de diferencia entre empresas.",
+   "voz": "En cuatrocientos dólares a México, Profeco halló unos veintiún dólares de diferencia entre empresas.",
+   "emoji": "📊",
+   "escena3d": {
+    "set": "tienda",
+    "efecto": "monedas",
+    "camara": "paneo",
+    "cielo": "dia",
+    "pose": "señalando",
+    "letrero": "$21"
+   }
+  },
+  {
+   "titulo": "CADA MES, CADA AÑO",
+   "texto": "Cada mes, son unos $250 al año.",
+   "voz": "Cada mes, son unos doscientos cincuenta dólares al año.",
+   "emoji": "📅",
+   "escena3d": {
+    "set": "fabrica",
+    "camara": "arriba",
+    "cielo": "noche",
+    "pose": "trabajando",
+    "letrero": "$250 AL AÑO"
+   }
+  },
+  {
+   "titulo": "OJO CON LA TARJETA",
+   "texto": "Con tarjeta de crédito: de $1.78 a $14.39, misma app.",
+   "voz": "Y con tarjeta de crédito, la misma app pasó de uno setenta y ocho a catorce treinta y nueve.",
+   "emoji": "💳",
+   "escena3d": {
+    "set": "garaje",
+    "efecto": "fuego",
+    "camara": "acercar",
+    "cielo": "atardecer",
+    "pose": "triste",
+    "letrero": "$14.39"
+   }
+  },
+  {
+   "titulo": "EL NÚMERO QUE IMPORTA",
+   "texto": "Lo que importa: cuánto recibe tu familia, en su moneda.",
+   "voz": "El único número que importa: cuánto recibe tu familia, en su moneda.",
+   "emoji": "🏠",
+   "escena3d": {
+    "set": "casa",
+    "efecto": "brillos",
+    "camara": "frente",
+    "cielo": "atardecer",
+    "pose": "celebrando",
+    "letrero": "LO QUE RECIBEN"
+   }
+  },
+  {
+   "titulo": "COMPARA ANTES",
+   "texto": "Compara 2 o 3 apps con ese número, en cualquier país.",
+   "voz": "Compara dos o tres apps con ese número, en cualquier país.",
+   "emoji": "🔍",
+   "escena3d": {
+    "set": "taller",
+    "camara": "orbita",
+    "cielo": "dia",
+    "pose": "pensando",
+    "letrero": "COMPARA"
+   }
+  },
+  {
+   "titulo": "MÁNDASELO",
+   "texto": "Guárdalo y mándaselo a quien manda dinero cada mes.",
+   "voz": "Guárdalo y mándaselo a quien manda dinero cada mes.",
+   "emoji": "📤",
+   "escena3d": {
+    "set": "escenario",
+    "efecto": "confeti",
+    "camara": "frente",
+    "cielo": "noche",
+    "pose": "celebrando",
+    "letrero": "GUÁRDALO"
+   }
+  },
+  {
+   "titulo": "¿DE QUÉ PAÍS ERES?",
+   "texto": "Comenta tu país y sígueme. Y dime: ¿$1.99 o $2.47?",
+   "voz": "Comenta tu país y sígueme. Y dime: ¿uno noventa y nueve, o dos cuarenta y siete?",
+   "emoji": "💬",
+   "escena3d": {
+    "set": "dinero",
+    "efecto": "billetes",
+    "camara": "paneo",
+    "cielo": "atardecer",
+    "pose": "señalando",
+    "letrero": "¿TU PAÍS?"
+   }
+  }
+ ]
+}
