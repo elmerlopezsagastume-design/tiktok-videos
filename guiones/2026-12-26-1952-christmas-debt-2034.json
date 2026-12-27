@@ -1,0 +1,104 @@
+{
+ "idioma": "en",
+ "titulo": "Your Christmas, paid off in 2034?",
+ "caption": "Your $1,240 Christmas could take until 2034 to pay off 😳 Pay only the minimum and you hand the bank over $1,200 in interest. Minimum or 12 months — which are you doing? 👇 #moneytok #personalfinance #creditcarddebt #moneytips #savingmoney #finance #fyp",
+ "portada": {
+  "etiqueta": "Holiday Debt Math",
+  "texto": "Your Christmas gifts, paid off in 2034",
+  "resalta": "2034",
+  "escena3d": {"set": "casa", "efecto": "lluvia", "cielo": "tormenta", "pose": "triste", "camara": "frente", "letrero": "2034"}
+ },
+ "escenas": [
+  {
+   "titulo": "PAID OFF IN 2034?",
+   "texto": "Your Christmas gifts could still be unpaid in 2034.",
+   "voz": "Your Christmas gifts could still be unpaid in twenty thirty-four. Here's the math.",
+   "emoji": "🎁",
+   "escena3d": {"set": "casa", "efecto": "brillos", "cielo": "noche", "pose": "pensando", "camara": "acercar", "letrero": "2034"}
+  },
+  {
+   "titulo": "1 IN 4 AMERICANS",
+   "texto": "26% of Americans took on holiday debt this year. Average: $1,240.",
+   "voz": "A LendingTree survey from this month found that twenty-six percent of Americans took on holiday debt. The average? Twelve hundred and forty dollars.",
+   "emoji": "🛍️",
+   "escena3d": {"set": "tienda", "efecto": "billetes", "cielo": "atardecer", "pose": "caminando", "camara": "paneo", "letrero": "$1,240"}
+  },
+  {
+   "titulo": "ON A CREDIT CARD",
+   "texto": "Credit cards were the top choice. Typical rate: about 22% a year.",
+   "voz": "Credit cards were the most common way they borrowed. And cards that charge interest average about twenty-two percent a year, according to the Fed.",
+   "emoji": "💳",
+   "escena3d": {"set": "banco", "cielo": "dia", "pose": "parado", "camara": "orbita", "letrero": "22% APR"}
+  },
+  {
+   "titulo": "JUST THE MINIMUM",
+   "texto": "A common minimum: 1% of the balance plus interest, at least $25.",
+   "voz": "Now say you only pay the minimum. A common formula is one percent of the balance, plus that month's interest, with a twenty-five dollar floor.",
+   "emoji": "🧾",
+   "escena3d": {"set": "oficina", "cielo": "dia", "pose": "trabajando", "camara": "frente", "letrero": "MIN"}
+  },
+  {
+   "titulo": "LOOKS EASY",
+   "texto": "First payment: about $36. Feels totally fine.",
+   "voz": "Your first payment is only about thirty-six dollars. Feels totally fine, right?",
+   "emoji": "😌",
+   "escena3d": {"set": "dinero", "efecto": "monedas", "cielo": "dia", "pose": "celebrando", "camara": "alejar", "letrero": "$36"}
+  },
+  {
+   "titulo": "ONE YEAR LATER",
+   "texto": "After 12 payments, you still owe about $1,097.",
+   "voz": "Here's the twist. After a full year of payments, you still owe about one thousand ninety-seven dollars. You barely moved.",
+   "emoji": "😬",
+   "escena3d": {"set": "grafica", "direccion": "baja", "cielo": "tormenta", "pose": "triste", "camara": "acercar", "letrero": "$1,097"}
+  },
+  {
+   "titulo": "92 MONTHS",
+   "texto": "Paying the minimum takes 92 months. Last payment: 2034.",
+   "voz": "Keep paying the minimum and it takes ninety-two months. That's almost eight years. Your last payment lands in twenty thirty-four.",
+   "emoji": "📅",
+   "escena3d": {"set": "casa", "efecto": "lluvia", "cielo": "tormenta", "pose": "pensando", "camara": "orbita", "letrero": "2034"}
+  },
+  {
+   "titulo": "NEARLY DOUBLE",
+   "texto": "Total paid: about $2,462. Over $1,200 is just interest.",
+   "voz": "In total, you'd pay about twenty-four hundred sixty dollars. More than twelve hundred of that is pure interest. Almost double the gifts.",
+   "emoji": "💸",
+   "escena3d": {"set": "banco", "efecto": "billetes", "cielo": "noche", "pose": "triste", "camara": "paneo", "letrero": "$2,462"}
+  },
+  {
+   "titulo": "IT STACKS UP",
+   "texto": "1 in 3 borrowers is still paying off LAST year's holidays.",
+   "voz": "And it stacks. One in three holiday borrowers says they're still paying off last year's holidays.",
+   "emoji": "📚",
+   "escena3d": {"set": "ciudad", "efecto": "lluvia", "cielo": "atardecer", "pose": "caminando", "camara": "alejar", "letrero": "1 IN 3"}
+  },
+  {
+   "titulo": "THE 12-MONTH FIX",
+   "texto": "Pay $117 a month instead: done in 12 months, about $154 interest.",
+   "voz": "The fix: pay one hundred seventeen dollars a month instead. You're done in twelve months, and the interest drops to about one hundred fifty-four dollars.",
+   "emoji": "✅",
+   "escena3d": {"set": "grafica", "direccion": "sube", "efecto": "brillos", "cielo": "dia", "pose": "señalando", "camara": "frente", "letrero": "$117"}
+  },
+  {
+   "titulo": "OVER $1,000 SAVED",
+   "texto": "About $81 more a month keeps over $1,000 in your pocket.",
+   "voz": "That's about eighty-one dollars more per month, and it keeps over a thousand dollars in your pocket.",
+   "emoji": "🐷",
+   "escena3d": {"set": "escenario", "efecto": "confeti", "cielo": "noche", "pose": "celebrando", "camara": "orbita", "letrero": "+$1,000"}
+  },
+  {
+   "titulo": "MAKE ONE CALL",
+   "texto": "Ask your card for a lower rate. 84% who asked got one.",
+   "voz": "One more move: call your card company and ask for a lower rate. In another LendingTree survey, eighty-four percent of people who asked got one.",
+   "emoji": "📞",
+   "escena3d": {"set": "oficina", "cielo": "atardecer", "pose": "señalando", "camara": "acercar", "letrero": "84%"}
+  },
+  {
+   "titulo": "MINIMUM OR 12 MONTHS?",
+   "texto": "Which are you doing? Comment. Follow for more money math.",
+   "voz": "So be honest: are you paying the minimum, or knocking it out in twelve months? Comment below, and follow for more money math.",
+   "emoji": "💬",
+   "escena3d": {"set": "dinero", "efecto": "monedas", "cielo": "atardecer", "pose": "señalando", "camara": "frente", "letrero": "YOU?"}
+  }
+ ]
+}

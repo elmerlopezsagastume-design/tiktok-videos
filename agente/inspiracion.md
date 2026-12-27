@@ -31,3 +31,8 @@
 - Meta: público de ESTADOS UNIDOS. En español, para hispanos en EE. UU. (el grupo que más usa TikTok allá: 49% según Pew): crédito/credit score, deudas de tarjeta, renta y costo de la vida, fondo de emergencia, taxes y reembolso, enviar dinero a la familia sin perder en comisiones, side hustles, historias de latinos emprendedores.
 - Hashtags con más vistas del nicho (virlo.ai, semana al 25-dic-2026): #finance #investing #personalfinance #moneytok #moneytips #savingmoney. Mezclar 1 o 2 amplios (#fyp / #parati) con los del nicho; en español #finanzaspersonales #dinero #educacionfinanciera #latinosenusa #hispanosenusa.
 - Datos al 26-dic: las historias "Cómo empezaron" traen unas 240 vistas cada una; los de crecimiento con temas de Guatemala, entre 20 y 128.
+
+## Aprendido 2026-12-26 (corrida 19:52)
+- Mejor retención del día: "¿Q1 millón o 1 centavo?" (formato ¿qué eliges? + cálculo día a día) con 9.9 s promedio, aunque con menos vistas (83, aún nuevo). Netflix en inglés sigue con más vistas (256). Todos casi sin likes ni comentarios: el cierre necesita una pregunta de A o B muy fácil de contestar.
+- Hashtags top (Virlo, 7 días al 25-dic): #finance 30.9M, #investing 21.3M, #personalfinance 20.6M, #moneytok 7M, #moneytips 6.9M, #savingmoney 4M.
+- Patrón para mañana: "matemática de dinero" con un número sorprendente en la portada (año o cifra en dólares) + giro a la mitad ("después de un año todavía debes...") + cierre A o B. Hoy se probó en inglés con deuda navideña (LendingTree dic-2026: 26% con deuda, promedio $1,240).
