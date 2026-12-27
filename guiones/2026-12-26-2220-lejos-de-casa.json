@@ -1,0 +1,210 @@
+{
+ "idioma": "es",
+ "titulo": "Para ti, que pasaste las fiestas lejos de casa",
+ "caption": "Si pasaste estas fiestas lejos de casa, este video es para ti 🫶 Guárdalo y mándaselo a quien extrañas. ¿De qué país eres? 👇 #latinosenusa #hispanosenusa #lejosdecasa #navidad #latinos #parati",
+ "portada": {
+  "etiqueta": "Para el que está lejos",
+  "texto": "Pasaste Navidad lejos de casa",
+  "resalta": "lejos de casa",
+  "escena3d": {
+   "set": "casa",
+   "efecto": "brillos",
+   "cielo": "noche",
+   "pose": "triste",
+   "camara": "frente",
+   "letrero": "LEJOS"
+  }
+ },
+ "escenas": [
+  {
+   "titulo": "ESTO ES PARA TI",
+   "texto": "Si pasaste estas fiestas lejos de casa, este video es para ti.",
+   "voz": "Si pasaste estas fiestas lejos de casa, este video es para ti.",
+   "emoji": "🏠",
+   "escena3d": {
+    "set": "casa",
+    "efecto": "brillos",
+    "cielo": "noche",
+    "pose": "triste",
+    "camara": "acercar",
+    "letrero": "LEJOS"
+   }
+  },
+  {
+   "titulo": "QUÉDATE AL FINAL",
+   "texto": "Al final te digo algo que tu familia casi nunca te dice.",
+   "voz": "Quédate hasta el final, porque hay algo que tu familia casi nunca te dice.",
+   "emoji": "🤫",
+   "escena3d": {
+    "set": "ciudad",
+    "cielo": "noche",
+    "pose": "pensando",
+    "camara": "paneo",
+    "letrero": "AL FINAL"
+   }
+  },
+  {
+   "titulo": "NO ERES EL ÚNICO",
+   "texto": "Cerca de 27 millones de latinoamericanos viven en Estados Unidos.",
+   "voz": "No eres el único. Cerca de veintisiete millones de personas nacidas en Latinoamérica viven en Estados Unidos.",
+   "emoji": "🌎",
+   "escena3d": {
+    "set": "mundo",
+    "efecto": "brillos",
+    "cielo": "noche",
+    "pose": "parado",
+    "camara": "orbita",
+    "letrero": "27 MILLONES"
+   }
+  },
+  {
+   "titulo": "CENA EN VIDEOLLAMADA",
+   "texto": "Muchos brindaron a las doce con el teléfono en la mano.",
+   "voz": "Y muchos brindaron a las doce por videollamada, con el teléfono en la mano.",
+   "emoji": "📱",
+   "escena3d": {
+    "set": "casa",
+    "cielo": "noche",
+    "pose": "celebrando",
+    "camara": "frente",
+    "letrero": "12:00"
+   }
+  },
+  {
+   "titulo": "LO QUE EXTRAÑAS",
+   "texto": "Allá: los tamales, el pan, la cocina de mamá.",
+   "voz": "Allá quedaron los tamales, el pan dulce, la música y la cocina de mamá.",
+   "emoji": "🫓",
+   "escena3d": {
+    "set": "tienda",
+    "cielo": "atardecer",
+    "pose": "pensando",
+    "camara": "alejar",
+    "letrero": "HOGAR"
+   }
+  },
+  {
+   "titulo": "Y AQUÍ, TRABAJANDO",
+   "texto": "Aquí: un turno extra, para mandar la cena de allá.",
+   "voz": "Y aquí, muchos hicieron un turno extra para completar la cena de allá.",
+   "emoji": "👷",
+   "escena3d": {
+    "set": "fabrica",
+    "cielo": "noche",
+    "pose": "trabajando",
+    "camara": "paneo",
+    "letrero": "TURNO EXTRA"
+   }
+  },
+  {
+   "titulo": "PERO MIRA ESTO",
+   "texto": "En 2025, las remesas a Latinoamérica pasaron los $173 mil millones. Récord.",
+   "voz": "Pero mira esto: en dos mil veinticinco, las remesas a Latinoamérica y el Caribe pasaron los ciento setenta y tres mil millones de dólares. Récord.",
+   "emoji": "💸",
+   "escena3d": {
+    "set": "dinero",
+    "efecto": "billetes",
+    "cielo": "dia",
+    "pose": "señalando",
+    "camara": "orbita",
+    "letrero": "RÉCORD"
+   }
+  },
+  {
+   "titulo": "DETRÁS DE CADA DÓLAR",
+   "texto": "Detrás de cada dólar hay alguien que se perdió una Navidad.",
+   "voz": "Y detrás de cada dólar hay alguien como tú, que se perdió una Navidad para que otros la tuvieran.",
+   "emoji": "❤️",
+   "escena3d": {
+    "set": "grafica",
+    "direccion": "sube",
+    "efecto": "monedas",
+    "cielo": "atardecer",
+    "pose": "parado",
+    "camara": "acercar",
+    "letrero": "$173 MIL MILLONES"
+   }
+  },
+  {
+   "titulo": "LO QUE CONSTRUISTE",
+   "texto": "Cenas, útiles, estudios, casas que se levantan poco a poco.",
+   "voz": "Esos envíos pagan cenas, útiles, estudios, y casas que se levantan poco a poco.",
+   "emoji": "🧱",
+   "escena3d": {
+    "set": "taller",
+    "cielo": "dia",
+    "pose": "trabajando",
+    "camara": "arriba",
+    "letrero": "POCO A POCO"
+   }
+  },
+  {
+   "titulo": "NO SALE EN LAS FOTOS",
+   "texto": "Tu sacrificio no sale en las fotos. Pero se siente en cada plato.",
+   "voz": "Tu sacrificio no sale en las fotos de la cena. Pero se siente en cada plato.",
+   "emoji": "🍽️",
+   "escena3d": {
+    "set": "casa",
+    "efecto": "brillos",
+    "cielo": "atardecer",
+    "pose": "celebrando",
+    "camara": "orbita",
+    "letrero": "FAMILIA"
+   }
+  },
+  {
+   "titulo": "LO QUE NO TE DICEN",
+   "texto": "Y lo que tu familia casi nunca te dice es esto:",
+   "voz": "Y lo que tu familia casi nunca te dice, es esto.",
+   "emoji": "🤍",
+   "escena3d": {
+    "set": "ciudad",
+    "cielo": "atardecer",
+    "pose": "caminando",
+    "camara": "acercar",
+    "letrero": "..."
+   }
+  },
+  {
+   "titulo": "GRACIAS",
+   "texto": "Gracias. Estamos orgullosos de ti.",
+   "voz": "Gracias. Estamos muy orgullosos de ti.",
+   "emoji": "🙏",
+   "escena3d": {
+    "set": "escenario",
+    "efecto": "confeti",
+    "cielo": "noche",
+    "pose": "celebrando",
+    "camara": "frente",
+    "letrero": "GRACIAS"
+   }
+  },
+  {
+   "titulo": "MÁNDASELO A ELLOS",
+   "texto": "Guarda este video y mándaselo a quien extrañas.",
+   "voz": "Guarda este video y mándaselo a quien extrañas.",
+   "emoji": "📤",
+   "escena3d": {
+    "set": "mundo",
+    "efecto": "brillos",
+    "cielo": "atardecer",
+    "pose": "señalando",
+    "camara": "alejar",
+    "letrero": "TE EXTRAÑO"
+   }
+  },
+  {
+   "titulo": "¿DE QUÉ PAÍS ERES?",
+   "texto": "Comenta tu país y sígueme. Porque si estás lejos de casa…",
+   "voz": "Comenta de qué país eres, y sígueme. Porque si pasaste estas fiestas lejos de casa...",
+   "emoji": "💬",
+   "escena3d": {
+    "set": "casa",
+    "cielo": "noche",
+    "pose": "señalando",
+    "camara": "paneo",
+    "letrero": "¿TU PAÍS?"
+   }
+  }
+ ]
+}

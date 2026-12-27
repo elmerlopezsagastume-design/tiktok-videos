@@ -43,3 +43,19 @@
 - render.py ya está ajustado: la portada dura 0.5 s (antes 1 s), voz un poco más rápida (+14%) y menos silencio entre escenas.
 - Reglas: gancho dicho y escrito en el segundo 0 (sin saludo); un bucle abierto en la escena 1 que se cierra al final; un dato nuevo en cada escena; giro hacia los 30 s; final que conecta con el inicio para que se repita; cierre con pregunta de A o B que se contesta con una palabra; temas que cualquiera entiende en 1 segundo.
 - Metas por video: más de 15 s de promedio visto y más de 10% de vistas completas. Si un formato las pasa, repetirlo como serie.
+
+## Nuevo público: inmigrantes hispanos en EE. UU., todo en español (pedido de Elmer, 2026-12-26 noche)
+- Los 3 videos del día van en español para hispanos que viven en EE. UU.: emocionales para mandar a la familia (19:52), historias de éxito/Cómo empezaron (13:52), dinero que les sirve o curiosidades (9:52). Nada de política ni de temas migratorios legales.
+- Primer video: "Pasaste Navidad lejos de casa" (guiones/2026-12-26-2220-lejos-de-casa.json): gancho "si pasaste estas fiestas lejos de casa, este video es para ti", bucle "al final te digo lo que tu familia casi nunca te dice", giro con el récord de remesas de 2025 (BID: más de $173 mil millones) y cierre "Gracias, estamos orgullosos de ti" + "mándaselo a quien extrañas" + "¿de qué país eres?".
+
+## Normas para monetizar (Creator Rewards) — Elmer pidió recordarlas siempre
+- Más de 1 minuto (por eso 61-75 s), público ("Todo el mundo"), 100% original (voz, 3D y música propios; nada de clips, fotos, música ni logos de terceros), etiqueta de IA activada, nada engañoso, sin violencia, política, salud ni temas sensibles, y que cumpla las Normas de la Comunidad.
+
+## Banco de ganchos para que lo vean hasta el final
+- "Si [situación que vive el espectador], este video es para ti."
+- "Quédate hasta el final: hay algo que [tu familia / casi nadie] te dice."
+- "Esto le pasa a casi todos los que [envían dinero / pagan renta / llegaron con poco]."
+- "Llegó con [poco dinero] y hoy [logro]. Lo que hizo al principio te va a sorprender."
+- "¿Sabías que [dato que da orgullo de la comunidad]?"
+- "Si mandas dinero a tu familia, podrías estar perdiendo [$] sin saberlo."
+- Giro a los ~30 s: "Pero mira esto..." / "Y aquí viene lo que nadie cuenta..."
