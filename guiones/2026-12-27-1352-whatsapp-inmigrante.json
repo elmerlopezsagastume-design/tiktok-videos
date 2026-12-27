@@ -1,0 +1,245 @@
+{
+ "idioma": "es",
+ "titulo": "La app con la que llamas a tu mamá la creó un inmigrante",
+ "caption": "La app con la que llamas a tu familia la creó un inmigrante que comía con cupones de comida 😮 Guárdalo y mándaselo a ese amigo que empezó con poco. ¿De qué país eres? 👇 Serie Cómo Empezaron #latinosenusa #hispanosenusa #emprendimiento #historiasdeexito #latinos #parati #fyp",
+ "portada": {
+  "etiqueta": "Cómo empezó",
+  "texto": "De cupones a $19 mil millones",
+  "resalta": "$19 mil millones",
+  "escena3d": {
+   "set": "dinero",
+   "efecto": "billetes",
+   "camara": "frente",
+   "cielo": "noche",
+   "pose": "celebrando",
+   "letrero": "$19 MIL MILLONES"
+  }
+ },
+ "escenas": [
+  {
+   "titulo": "LA CREÓ UN INMIGRANTE",
+   "texto": "La app con la que llamas a tu mamá la creó un inmigrante.",
+   "voz": "La app con la que llamas a tu mamá la creó un inmigrante.",
+   "emoji": "📱",
+   "escena3d": {
+    "set": "mundo",
+    "efecto": "brillos",
+    "camara": "acercar",
+    "cielo": "noche",
+    "pose": "señalando",
+    "letrero": "LLAMANDO"
+   }
+  },
+  {
+   "titulo": "QUÉDATE AL FINAL",
+   "texto": "Al final te digo en qué puerta firmó $19 mil millones.",
+   "voz": "Al final te digo en qué puerta firmó diecinueve mil millones.",
+   "emoji": "🤫",
+   "escena3d": {
+    "set": "ciudad",
+    "efecto": "ninguno",
+    "camara": "paneo",
+    "cielo": "noche",
+    "pose": "pensando",
+    "letrero": "AL FINAL"
+   }
+  },
+  {
+   "titulo": "LLEGÓ A LOS 16",
+   "texto": "Se llama Jan Koum. Llegó a Estados Unidos a los 16, con su mamá.",
+   "voz": "Se llama Jan Koum. Llegó a Estados Unidos a los dieciséis años, con su mamá.",
+   "emoji": "✈️",
+   "escena3d": {
+    "set": "casa",
+    "efecto": "ninguno",
+    "camara": "frente",
+    "cielo": "atardecer",
+    "pose": "caminando",
+    "letrero": "16 AÑOS"
+   }
+  },
+  {
+   "titulo": "CUPONES DE COMIDA",
+   "texto": "Vivían en un apartamento pequeño y comían con cupones de comida.",
+   "voz": "Vivían en un apartamento pequeño, y comían gracias a cupones de comida.",
+   "emoji": "🥫",
+   "escena3d": {
+    "set": "casa",
+    "efecto": "lluvia",
+    "camara": "alejar",
+    "cielo": "noche",
+    "pose": "triste",
+    "letrero": "CUPONES"
+   }
+  },
+  {
+   "titulo": "BARRÍA UNA TIENDA",
+   "texto": "Su mamá cuidaba niños. Él barría el piso de una tienda.",
+   "voz": "Su mamá cuidaba niños, y él barría el piso de una tienda de abarrotes.",
+   "emoji": "🧹",
+   "escena3d": {
+    "set": "tienda",
+    "efecto": "ninguno",
+    "camara": "paneo",
+    "cielo": "dia",
+    "pose": "trabajando",
+    "letrero": "LIMPIEZA"
+   }
+  },
+  {
+   "titulo": "APRENDIÓ SOLO",
+   "texto": "Aprendió a programar solo, con libros usados que luego devolvía.",
+   "voz": "Aprendió a programar solo, con libros usados que luego devolvía.",
+   "emoji": "📚",
+   "escena3d": {
+    "set": "taller",
+    "efecto": "ninguno",
+    "camara": "acercar",
+    "cielo": "atardecer",
+    "pose": "pensando",
+    "letrero": "APRENDIENDO"
+   }
+  },
+  {
+   "titulo": "SU SOCIO",
+   "texto": "En una empresa de internet conoció a su socio, Brian Acton.",
+   "voz": "En una empresa de internet conoció a su socio, Brian Acton.",
+   "emoji": "🤝",
+   "escena3d": {
+    "set": "oficina",
+    "efecto": "ninguno",
+    "camara": "orbita",
+    "cielo": "dia",
+    "pose": "parado",
+    "letrero": "EQUIPO"
+   }
+  },
+  {
+   "titulo": "PERO MIRA ESTO",
+   "texto": "En 2009, Facebook rechazó a su socio para un trabajo.",
+   "voz": "Pero mira esto: en dos mil nueve, Facebook rechazó a su socio para un trabajo.",
+   "emoji": "🚫",
+   "escena3d": {
+    "set": "banco",
+    "efecto": "lluvia",
+    "camara": "frente",
+    "cielo": "tormenta",
+    "pose": "triste",
+    "letrero": "RECHAZADO"
+   }
+  },
+  {
+   "titulo": "ESE MISMO AÑO",
+   "texto": "Ese mismo año, Jan fundó WhatsApp en California.",
+   "voz": "Y ese mismo año, Jan fundó WhatsApp en California.",
+   "emoji": "🚀",
+   "escena3d": {
+    "set": "garaje",
+    "efecto": "ninguno",
+    "camara": "acercar",
+    "cielo": "noche",
+    "pose": "trabajando",
+    "letrero": "2009"
+   }
+  },
+  {
+   "titulo": "SIN ANUNCIOS",
+   "texto": "Su regla: sin anuncios, sin juegos, sin trucos.",
+   "voz": "Su regla: sin anuncios, sin juegos, sin trucos.",
+   "emoji": "💬",
+   "escena3d": {
+    "set": "grafica",
+    "efecto": "ninguno",
+    "camara": "alejar",
+    "cielo": "dia",
+    "pose": "señalando",
+    "letrero": "SIN ANUNCIOS",
+    "direccion": "sube"
+   }
+  },
+  {
+   "titulo": "CINCO AÑOS DESPUÉS",
+   "texto": "En 2014, Facebook la compró por $19 mil millones.",
+   "voz": "Cinco años después, Facebook la compró por diecinueve mil millones de dólares.",
+   "emoji": "💸",
+   "escena3d": {
+    "set": "dinero",
+    "efecto": "billetes",
+    "camara": "orbita",
+    "cielo": "atardecer",
+    "pose": "celebrando",
+    "letrero": "$19 MIL MILLONES"
+   }
+  },
+  {
+   "titulo": "LA MISMA EMPRESA",
+   "texto": "La misma empresa que había rechazado a su socio.",
+   "voz": "Sí, la misma empresa que había rechazado a su socio.",
+   "emoji": "😮",
+   "escena3d": {
+    "set": "escenario",
+    "efecto": "confeti",
+    "camara": "frente",
+    "cielo": "noche",
+    "pose": "celebrando",
+    "letrero": "2014"
+   }
+  },
+  {
+   "titulo": "3 MIL MILLONES",
+   "texto": "Hoy la usan más de 3 mil millones de personas al mes.",
+   "voz": "Hoy la usan más de tres mil millones de personas cada mes.",
+   "emoji": "🌎",
+   "escena3d": {
+    "set": "mundo",
+    "efecto": "brillos",
+    "camara": "orbita",
+    "cielo": "dia",
+    "pose": "parado",
+    "letrero": "3 MIL MILLONES"
+   }
+  },
+  {
+   "titulo": "¿Y LA PUERTA?",
+   "texto": "Firmó en la puerta de la oficina donde hacía fila por cupones.",
+   "voz": "¿Y dónde firmó? En la puerta de la oficina donde hacía fila por cupones.",
+   "emoji": "✍️",
+   "escena3d": {
+    "set": "ciudad",
+    "efecto": "brillos",
+    "camara": "acercar",
+    "cielo": "atardecer",
+    "pose": "parado",
+    "letrero": "AQUÍ"
+   }
+  },
+  {
+   "titulo": "MÁNDASELO",
+   "texto": "Guárdalo y mándaselo a ese amigo que empezó con poco.",
+   "voz": "Guarda este video y mándaselo a ese amigo que empezó con poco.",
+   "emoji": "📤",
+   "escena3d": {
+    "set": "fabrica",
+    "efecto": "ninguno",
+    "camara": "paneo",
+    "cielo": "atardecer",
+    "pose": "señalando",
+    "letrero": "MÁNDALO"
+   }
+  },
+  {
+   "titulo": "¿DE QUÉ PAÍS ERES?",
+   "texto": "Comenta tu país y sígueme. La próxima vez que llames a tu mamá…",
+   "voz": "Comenta de qué país eres, y sígueme. Y la próxima vez que llames a tu mamá, acuérdate...",
+   "emoji": "💬",
+   "escena3d": {
+    "set": "casa",
+    "efecto": "ninguno",
+    "camara": "arriba",
+    "cielo": "noche",
+    "pose": "celebrando",
+    "letrero": "¿TU PAÍS?"
+   }
+  }
+ ]
+}
