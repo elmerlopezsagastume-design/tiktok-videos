@@ -8,3 +8,4 @@
 - 2026-12-26 09:52 [es] [crecimiento]: Reto de las 52 semanas 2027 — Q10 → Q13,780, la trampa de diciembre y 3 trucos (publicado, privado hasta que Elmer lo cambie)
 - 2026-12-26 11:52 [es] [crecimiento]: Salario mínimo 2027 Guatemala — sube hasta Q320, montos por actividad, descuento IGSS, aguinaldo/bono 14 y truco de apartar la mitad (publicado, privado hasta que Elmer lo cambie)
 - 2026-12-26 14:52 [es] [crecimiento]: ¿Q1 millón o 1 centavo que se duplica 30 días? — interés compuesto, el giro del día 27/28, también aplica a deudas (publicado, privado hasta que Elmer lo cambie)
+- 2026-12-26 19:52 [en] [crecimiento]: Holiday debt math — $1,240 at ~22% paying the minimum lasts until 2034 ($2,462 total) vs $117/month for 12 months; ask for lower rate (84%) (publicado, privado hasta que Elmer lo cambie)
