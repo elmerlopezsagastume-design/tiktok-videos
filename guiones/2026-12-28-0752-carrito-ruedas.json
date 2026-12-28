@@ -1,0 +1,230 @@
+{
+ "idioma": "es",
+ "titulo": "Con una tabla y cuatro ruedas mueves 200 libras",
+ "caption": "Con una tabla y 4 ruedas mueves 200 libras sin cargar 💪 Guárdalo para cuando lo hagas y mándaselo a quien carga todo a mano. ¿Lo harías? Sí o no 👇 Serie Hazlo en casa #hazloentucasa #diy #carpinteria #trucosdecasa #latinosenusa #parati #fyp",
+ "portada": {
+  "etiqueta": "Hazlo en casa",
+  "texto": "Mueve 200 libras sin cargar",
+  "resalta": "200 libras",
+  "escena3d": {
+   "set": "obra",
+   "proyecto": "carrito",
+   "paso": "final",
+   "lugar": "patio",
+   "cielo": "atardecer",
+   "camara": "frente",
+   "letrero": "200 LB",
+   "efecto": "brillos"
+  }
+ },
+ "escenas": [
+  {
+   "titulo": "MUEVE 200 LIBRAS",
+   "texto": "Con una tabla y cuatro ruedas mueves 200 libras sin cargar.",
+   "voz": "Con una tabla y cuatro ruedas mueves doscientas libras sin cargar.",
+   "emoji": "🛒",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "carrito",
+    "paso": "final",
+    "lugar": "patio",
+    "camara": "acercar",
+    "letrero": "200 LB"
+   }
+  },
+  {
+   "titulo": "QUÉDATE AL FINAL",
+   "texto": "Al final te digo por qué casi todos se van chuecos.",
+   "voz": "Y al final te digo por qué casi todos se van chuecos.",
+   "emoji": "🤫",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "carrito",
+    "paso": "final",
+    "lugar": "patio",
+    "camara": "orbita",
+    "cielo": "atardecer",
+    "pose": "pensando",
+    "letrero": "AL FINAL"
+   }
+  },
+  {
+   "titulo": "LOS MATERIALES",
+   "texto": "Triplay de 3/4, cuatro ruedas de 3 pulgadas y una tabla de 1x6.",
+   "voz": "Necesitas triplay de tres cuartos, cuatro ruedas de tres pulgadas y una tabla de uno por seis.",
+   "emoji": "🪵",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "carrito",
+    "paso": 0,
+    "lugar": "patio",
+    "camara": "frente",
+    "letrero": "MATERIALES"
+   }
+  },
+  {
+   "titulo": "UNOS $60",
+   "texto": "Todo sale en unos $60. Usa guantes y lentes.",
+   "voz": "Todo sale en unos sesenta dólares. Usa guantes y lentes.",
+   "emoji": "💵",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "carrito",
+    "paso": 0,
+    "lugar": "patio",
+    "camara": "arriba",
+    "pose": "señalando",
+    "letrero": "$60"
+   }
+  },
+  {
+   "titulo": "PASO 1",
+   "texto": "Corta la base de dos por tres pies.",
+   "voz": "Paso uno: corta la base de dos por tres pies.",
+   "emoji": "1️⃣",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "carrito",
+    "paso": 1,
+    "lugar": "patio",
+    "camara": "orbita",
+    "letrero": "PASO 1"
+   }
+  },
+  {
+   "titulo": "PASO 2",
+   "texto": "Voltea la base y pon una rueda en cada esquina.",
+   "voz": "Paso dos: voltea la base y pon una rueda en cada esquina.",
+   "emoji": "2️⃣",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "carrito",
+    "paso": 2,
+    "lugar": "patio",
+    "camara": "frente",
+    "letrero": "PASO 2"
+   }
+  },
+  {
+   "titulo": "PERO MIRA ESTO",
+   "texto": "Casi todos usan tornillos cortos… y con peso las ruedas se arrancan.",
+   "voz": "Pero casi todos usan tornillos cortos, y con peso las ruedas se arrancan.",
+   "emoji": "⚠️",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "carrito",
+    "paso": "2",
+    "lugar": "patio",
+    "camara": "acercar",
+    "cielo": "atardecer",
+    "pose": "pensando",
+    "letrero": "OJO"
+   }
+  },
+  {
+   "titulo": "USA PERNOS",
+   "texto": "Usa pernos con tuerca: atraviesan la tabla y no se sueltan.",
+   "voz": "Usa pernos con tuerca: atraviesan la tabla y no se sueltan.",
+   "emoji": "🔩",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "carrito",
+    "paso": 2,
+    "lugar": "patio",
+    "camara": "paneo",
+    "pose": "trabajando",
+    "letrero": "PERNOS"
+   }
+  },
+  {
+   "titulo": "PASO 3",
+   "texto": "La agarradera: dos palos de 2x2 y un palo de escoba arriba.",
+   "voz": "Paso tres: la agarradera. Dos palos de dos por dos y un palo de escoba arriba.",
+   "emoji": "3️⃣",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "carrito",
+    "paso": 3,
+    "lugar": "patio",
+    "camara": "orbita",
+    "letrero": "PASO 3"
+   }
+  },
+  {
+   "titulo": "PASO 4",
+   "texto": "Corta la tabla de 1x6 en tres y ponla alrededor.",
+   "voz": "Paso cuatro: corta la tabla de uno por seis en tres y ponla alrededor.",
+   "emoji": "4️⃣",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "carrito",
+    "paso": 4,
+    "lugar": "patio",
+    "camara": "frente",
+    "cielo": "atardecer",
+    "letrero": "PASO 4"
+   }
+  },
+  {
+   "titulo": "LISTO",
+   "texto": "Súbele cajas o cubetas: lo empujas con una mano.",
+   "voz": "Listo: súbele cajas o cubetas, y lo empujas con una mano.",
+   "emoji": "✅",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "carrito",
+    "paso": 5,
+    "lugar": "patio",
+    "camara": "alejar",
+    "letrero": "LISTO"
+   }
+  },
+  {
+   "titulo": "¿POR QUÉ SE VA CHUECO?",
+   "texto": "Porque les ponen cuatro ruedas que giran.",
+   "voz": "¿Por qué se van chuecos? Porque les ponen cuatro ruedas que giran.",
+   "emoji": "🤔",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "carrito",
+    "paso": "final",
+    "lugar": "interior",
+    "camara": "orbita",
+    "pose": "pensando",
+    "letrero": "EL TRUCO"
+   }
+  },
+  {
+   "titulo": "DOS Y DOS",
+   "texto": "Dos que giran adelante y dos fijas atrás, como el carrito del súper.",
+   "voz": "El truco: dos que giran adelante y dos fijas atrás, como el carrito del súper.",
+   "emoji": "🛞",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "carrito",
+    "paso": "final",
+    "lugar": "interior",
+    "camara": "frente",
+    "efecto": "confeti",
+    "pose": "celebrando",
+    "letrero": "2 + 2"
+   }
+  },
+  {
+   "titulo": "¿LO HARÍAS?",
+   "texto": "Guárdalo y sígueme. ¿Lo harías? Sí o no. Con una tabla…",
+   "voz": "Guárdalo y mándaselo a quien carga todo a mano. ¿Lo harías? Sí o no. Sígueme. Porque con una tabla...",
+   "emoji": "💬",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "carrito",
+    "paso": "final",
+    "lugar": "patio",
+    "camara": "frente",
+    "cielo": "atardecer",
+    "pose": "señalando",
+    "letrero": "¿SÍ O NO?"
+   }
+  }
+ ]
+}
