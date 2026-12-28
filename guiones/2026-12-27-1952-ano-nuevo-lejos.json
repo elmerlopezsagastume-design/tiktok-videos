@@ -1,0 +1,212 @@
+{
+ "idioma": "es",
+ "titulo": "Si recibes el Año Nuevo lejos de casa, haz esto a las doce",
+ "caption": "Si este Año Nuevo lo recibes lejos de casa, haz esto a las doce 🫶 Guárdalo y mándaselo a quien vas a llamar a medianoche. ¿De qué país eres? 👇 #latinosenusa #hispanosenusa #añonuevo #lejosdecasa #latinos #parati #fyp",
+ "portada": {
+  "etiqueta": "Para el que está lejos",
+  "texto": "Año Nuevo lejos de casa",
+  "resalta": "lejos de casa",
+  "escena3d": {
+   "set": "casa",
+   "efecto": "confeti",
+   "cielo": "noche",
+   "pose": "celebrando",
+   "camara": "frente",
+   "letrero": "12:00"
+  }
+ },
+ "escenas": [
+  {
+   "titulo": "HAZ ESTO A LAS DOCE",
+   "texto": "Si recibes el Año Nuevo lejos de casa, haz esto a las doce.",
+   "voz": "Si este Año Nuevo lo recibes lejos de casa, haz esto a las doce.",
+   "emoji": "🕛",
+   "escena3d": {
+    "set": "ciudad",
+    "efecto": "brillos",
+    "cielo": "noche",
+    "pose": "pensando",
+    "camara": "acercar",
+    "letrero": "12:00"
+   }
+  },
+  {
+   "titulo": "QUÉDATE AL FINAL",
+   "texto": "Al final: la tradición que ningún país te puede quitar.",
+   "voz": "Quédate al final: te digo la tradición que ningún país te puede quitar.",
+   "emoji": "🤫",
+   "escena3d": {
+    "set": "mundo",
+    "efecto": "brillos",
+    "cielo": "noche",
+    "pose": "parado",
+    "camara": "orbita",
+    "letrero": "AL FINAL"
+   }
+  },
+  {
+   "titulo": "LAS DOCE UVAS",
+   "texto": "Doce uvas, una por cada campanada. Un deseo por cada mes.",
+   "voz": "Primero, las doce uvas. Una por campanada, un deseo por cada mes.",
+   "emoji": "🍇",
+   "escena3d": {
+    "set": "casa",
+    "cielo": "noche",
+    "pose": "celebrando",
+    "camara": "frente",
+    "letrero": "12 UVAS"
+   }
+  },
+  {
+   "titulo": "¿SABÍAS DE DÓNDE VIENE?",
+   "texto": "La historia más contada: España, 1909, una cosecha de uvas que sobró.",
+   "voz": "La historia más contada dice que viene de España, en mil novecientos nueve, cuando sobraron uvas.",
+   "emoji": "📜",
+   "escena3d": {
+    "set": "tienda",
+    "cielo": "dia",
+    "pose": "señalando",
+    "camara": "paneo",
+    "letrero": "1909"
+   }
+  },
+  {
+   "titulo": "LA MALETA",
+   "texto": "Muchos le dan la vuelta a la cuadra con una maleta, para viajar.",
+   "voz": "Muchos le dan la vuelta a la cuadra con una maleta, para que el año traiga viajes.",
+   "emoji": "🧳",
+   "escena3d": {
+    "set": "ciudad",
+    "cielo": "noche",
+    "pose": "caminando",
+    "camara": "paneo",
+    "letrero": "VIAJES"
+   }
+  },
+  {
+   "titulo": "ROPA AMARILLA",
+   "texto": "En México y otros países, ropa interior amarilla para el dinero.",
+   "voz": "En México y otros países, ropa interior amarilla, para que no falte el dinero.",
+   "emoji": "💛",
+   "escena3d": {
+    "set": "dinero",
+    "efecto": "monedas",
+    "cielo": "atardecer",
+    "pose": "celebrando",
+    "camara": "orbita",
+    "letrero": "AMARILLO"
+   }
+  },
+  {
+   "titulo": "QUEMAR EL AÑO VIEJO",
+   "texto": "En Colombia y Ecuador queman un muñeco: el año viejo.",
+   "voz": "En Colombia y Ecuador se quema un muñeco: el año viejo, con todo lo malo.",
+   "emoji": "🔥",
+   "escena3d": {
+    "set": "taller",
+    "efecto": "fuego",
+    "cielo": "noche",
+    "pose": "señalando",
+    "camara": "alejar",
+    "letrero": "AÑO VIEJO"
+   }
+  },
+  {
+   "titulo": "PERO MIRA ESTO",
+   "texto": "Aquí muchos lo reciben trabajando, o solos, mirando el teléfono.",
+   "voz": "Pero mira esto: aquí, muchos reciben el año trabajando, o solos, mirando el teléfono.",
+   "emoji": "📱",
+   "escena3d": {
+    "set": "fabrica",
+    "cielo": "noche",
+    "pose": "triste",
+    "camara": "acercar",
+    "letrero": "12:00"
+   }
+  },
+  {
+   "titulo": "LAS UVAS NO IMPORTAN",
+   "texto": "Y no es por las uvas. Es porque falta alguien en la mesa.",
+   "voz": "Y no es por las uvas. Es porque en la mesa de allá falta alguien. Tú.",
+   "emoji": "🪑",
+   "escena3d": {
+    "set": "casa",
+    "cielo": "atardecer",
+    "pose": "triste",
+    "camara": "arriba",
+    "letrero": "FALTAS TÚ"
+   }
+  },
+  {
+   "titulo": "LO QUE CONSTRUYES",
+   "texto": "Pero cada año lejos también es un año construyendo algo.",
+   "voz": "Pero cada año lejos también es un año construyendo algo, para ti y para ellos.",
+   "emoji": "🧱",
+   "escena3d": {
+    "set": "grafica",
+    "direccion": "sube",
+    "efecto": "brillos",
+    "cielo": "dia",
+    "pose": "trabajando",
+    "camara": "orbita",
+    "letrero": "2027"
+   }
+  },
+  {
+   "titulo": "LA TRADICIÓN QUE QUEDA",
+   "texto": "La tradición que nadie te quita: llamar a casa a las doce.",
+   "voz": "Y la tradición que ningún país te puede quitar, es llamar a casa a las doce.",
+   "emoji": "📞",
+   "escena3d": {
+    "set": "mundo",
+    "efecto": "brillos",
+    "cielo": "noche",
+    "pose": "señalando",
+    "camara": "alejar",
+    "letrero": "LLAMA"
+   }
+  },
+  {
+   "titulo": "AUNQUE SEA POR PANTALLA",
+   "texto": "Come tus uvas con ellos, aunque sea por videollamada.",
+   "voz": "Come tus doce uvas con ellos, aunque sea por videollamada.",
+   "emoji": "🥂",
+   "escena3d": {
+    "set": "escenario",
+    "efecto": "confeti",
+    "cielo": "noche",
+    "pose": "celebrando",
+    "camara": "frente",
+    "letrero": "FELIZ 2027"
+   }
+  },
+  {
+   "titulo": "MÁNDASELO",
+   "texto": "Guárdalo y mándaselo a quien vas a llamar a medianoche.",
+   "voz": "Guarda este video, y mándaselo a quien vas a llamar a medianoche.",
+   "emoji": "📤",
+   "escena3d": {
+    "set": "casa",
+    "efecto": "brillos",
+    "cielo": "noche",
+    "pose": "señalando",
+    "camara": "paneo",
+    "letrero": "TE EXTRAÑO"
+   }
+  },
+  {
+   "titulo": "¿DE QUÉ PAÍS ERES?",
+   "texto": "Comenta tu país y sígueme. Y si lo recibes lejos de casa…",
+   "voz": "Comenta de qué país eres, y sígueme. Y si este Año Nuevo lo recibes lejos de casa...",
+   "emoji": "💬",
+   "escena3d": {
+    "set": "ciudad",
+    "efecto": "confeti",
+    "cielo": "noche",
+    "pose": "celebrando",
+    "camara": "orbita",
+    "letrero": "¿TU PAÍS?"
+   }
+  }
+ ]
+}
