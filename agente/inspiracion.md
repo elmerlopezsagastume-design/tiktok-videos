@@ -64,3 +64,8 @@
 - Seguimos con el mismo nicho (inmigrantes hispanos en EE. UU., en español). Si en unas 2 semanas no mejora (promedio visto < 15 s, vistas completas < 10%, sin compartidos), se cambia de nicho. Opciones ya habladas: "¿Qué pasaría si...?" en 3D, curiosidades, historias animadas con giro, o detailing de autos (con clips de un generador de video con IA o grabados por Elmer).
 - Datos al 27-dic: todos los videos se quedan en ~240-270 vistas; el mejor promedio visto fue el del centavo (12.4 s, formato "¿cuál eliges?"). Repetir ese formato con temas de dinero para hispanos en EE. UU.
 - Elmer dice que en su configuración los videos aparecen en "Todo el mundo": el freno es la retención de los primeros segundos, no la privacidad.
+
+## Perfil y portadas (pedido de Elmer, 2026-12-27 tarde)
+- Perfil: 15.6 mil seguidores pero ~250 vistas por video: los seguidores vienen de otro contenido (reacciones). Se le recomendó a Elmer cambiar el nombre a "Lejos de Casa | Latinos en USA", la bio a "Historias, dinero y nostalgia para latinos en USA 🇺🇸 Video nuevo cada día. ¿De qué país eres? 👇", poner agente/perfil/foto-perfil-lejos-de-casa.png de foto y pasar a "Solo tú" los videos viejos con quetzales o en inglés.
+- Portadas: el perfil recorta la miniatura al centro y el contador de vistas tapaba el titular. render.py ahora pone el titular al centro (Y_TITULAR = 1080) con una banda oscura detrás.
+- La portada de 4 de 6 videos era la misma bolsa de dinero (set "dinero"). Desde ahora la escena3d de la portada no repite el set de la portada del video anterior, y "dinero" se usa como máximo 1 de cada 3 portadas.

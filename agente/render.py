@@ -346,6 +346,9 @@ def subtitulos(im, s, ts, ybase):
 
 # ---------- Portada (primer cuadro = miniatura de TikTok) ----------
 PORTADA_DUR = 0.5  # portada breve: la voz y la accion arrancan casi de inmediato
+# El perfil de TikTok recorta la miniatura al centro (3:4) y pone el contador de vistas abajo:
+# el titular va en el centro (no abajo) para que no lo tape el contador.
+Y_TITULAR = 1080
 
 
 def portada_img():
@@ -371,7 +374,8 @@ def portada_img():
         subprocess.run(["node", os.path.join(AQUI, "escenas3d", "render3d.js"), "--foto", json.dumps(o), "3", jpg], check=True)
         im = Image.open(jpg).convert("RGB").resize((W, H), Image.LANCZOS).convert("RGBA")
         yv = np.arange(H)[:, None]
-        a_ = np.clip(1 - yv / 520, 0, 1) * 120 + np.clip((yv - 900) / 600, 0, 1) * 215
+        # banda oscura detras del titular (centro de la miniatura) para que se lea sobre cualquier escena
+        a_ = np.clip(1 - yv / 520, 0, 1) * 120 + np.exp(-((yv - Y_TITULAR) / 430.0) ** 2) * 190
         im.alpha_composite(Image.fromarray(np.dstack([np.zeros((H, W, 3), np.uint8), np.repeat(a_, W, 1).astype(np.uint8)]), "RGBA"))
     d = ImageDraw.Draw(im)
     # etiqueta tipo cinta roja
@@ -393,7 +397,7 @@ def portada_img():
         ls = wrap(d, texto, ft, W - 110)
         if len(ls) <= 4: break
     lh = int(tam * 1.12)
-    y = (1330 if MODO3D else 1290) - (len(ls) - 1) * lh / 2
+    y = Y_TITULAR - (len(ls) - 1) * lh / 2
     esp = d.textlength(" ", font=ft)
     for ln in ls:
         ws = ln.split(); anchos = [d.textlength(w, font=ft) for w in ws]
