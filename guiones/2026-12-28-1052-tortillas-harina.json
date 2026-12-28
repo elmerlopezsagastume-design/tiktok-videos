@@ -1,0 +1,243 @@
+{
+ "idioma": "es",
+ "titulo": "Ocho tortillas de harina por menos de un dólar",
+ "caption": "Así se hacen 8 tortillas de harina por menos de $1 🫓 Guárdalo para cuando las hagas y mándaselo a quien extraña las tortillas de casa. ¿Las harías? Sí o no 👇 Serie ¿Cómo se hace? #comosehace #tortillas #hazloentucasa #diy #latinosenusa #parati #fyp",
+ "portada": {
+  "etiqueta": "¿Cómo se hace?",
+  "texto": "8 tortillas por menos de $1",
+  "resalta": "8 $1",
+  "escena3d": {
+   "set": "obra",
+   "proyecto": "tortillas",
+   "paso": "final",
+   "lugar": "interior",
+   "camara": "frente",
+   "letrero": "MENOS DE $1",
+   "efecto": "brillos",
+   "pose": "celebrando"
+  }
+ },
+ "escenas": [
+  {
+   "titulo": "MENOS DE UN DÓLAR",
+   "texto": "Con dos tazas de harina haces ocho tortillas por menos de un dólar.",
+   "voz": "Con dos tazas de harina haces ocho tortillas por menos de un dólar.",
+   "emoji": "🫓",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "tortillas",
+    "paso": "final",
+    "lugar": "interior",
+    "camara": "acercar",
+    "letrero": "8 x $1"
+   }
+  },
+  {
+   "titulo": "QUÉDATE AL FINAL",
+   "texto": "Y al final te digo el truco para que queden suavecitas.",
+   "voz": "Y al final te digo el truco para que queden suavecitas.",
+   "emoji": "🤫",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "tortillas",
+    "paso": "final",
+    "lugar": "interior",
+    "camara": "orbita",
+    "pose": "pensando",
+    "letrero": "AL FINAL"
+   }
+  },
+  {
+   "titulo": "LOS INGREDIENTES",
+   "texto": "Harina, polvo de hornear, sal, manteca o aceite y agua tibia.",
+   "voz": "Necesitas harina, polvo de hornear, sal, manteca y agua tibia.",
+   "emoji": "🛒",
+   "escena3d": {
+    "set": "tienda",
+    "camara": "paneo",
+    "pose": "caminando",
+    "letrero": "5 COSAS"
+   }
+  },
+  {
+   "titulo": "UNOS CENTAVOS",
+   "texto": "La harina sale en unos 50 centavos la libra.",
+   "voz": "La harina sale en unos cincuenta centavos la libra.",
+   "emoji": "💵",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "tortillas",
+    "paso": 1,
+    "lugar": "interior",
+    "camara": "arriba",
+    "pose": "señalando",
+    "letrero": "$0.50 LB"
+   }
+  },
+  {
+   "titulo": "PASO 1",
+   "texto": "Mezcla dos tazas de harina, una cucharadita de polvo y media de sal.",
+   "voz": "Paso uno: mezcla dos tazas de harina, una cucharadita de polvo y media de sal.",
+   "emoji": "1️⃣",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "tortillas",
+    "paso": 2,
+    "lugar": "interior",
+    "camara": "orbita",
+    "pose": "trabajando",
+    "letrero": "PASO 1"
+   }
+  },
+  {
+   "titulo": "PASO 2",
+   "texto": "Deshaz un cuarto de taza de manteca con los dedos.",
+   "voz": "Paso dos: deshaz un cuarto de taza de manteca con los dedos.",
+   "emoji": "2️⃣",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "tortillas",
+    "paso": "2",
+    "lugar": "interior",
+    "camara": "frente",
+    "pose": "trabajando",
+    "letrero": "PASO 2"
+   }
+  },
+  {
+   "titulo": "PASO 3",
+   "texto": "Casi una taza de agua tibia, y amasa hasta que esté lisa.",
+   "voz": "Paso tres: casi una taza de agua tibia, y amasa hasta que esté lisa.",
+   "emoji": "3️⃣",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "tortillas",
+    "paso": 2,
+    "lugar": "interior",
+    "camara": "acercar",
+    "pose": "trabajando",
+    "letrero": "PASO 3"
+   }
+  },
+  {
+   "titulo": "PASO 4",
+   "texto": "Haz ocho bolitas del mismo tamaño.",
+   "voz": "Paso cuatro: haz ocho bolitas del mismo tamaño.",
+   "emoji": "4️⃣",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "tortillas",
+    "paso": 3,
+    "lugar": "interior",
+    "camara": "orbita",
+    "letrero": "PASO 4"
+   }
+  },
+  {
+   "titulo": "PERO MIRA ESTO",
+   "texto": "Aquí casi todos se equivocan: las estiran de una vez.",
+   "voz": "Pero aquí casi todos se equivocan: las estiran de una vez.",
+   "emoji": "⚠️",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "tortillas",
+    "paso": 3,
+    "lugar": "interior",
+    "camara": "acercar",
+    "pose": "pensando",
+    "letrero": "OJO"
+   }
+  },
+  {
+   "titulo": "MEDIA HORA TAPADAS",
+   "texto": "Tápalas media hora: la harina absorbe el agua y se estiran fácil.",
+   "voz": "Tápalas media hora: la harina absorbe el agua y se estiran fácil.",
+   "emoji": "⏰",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "tortillas",
+    "paso": 3,
+    "lugar": "interior",
+    "camara": "paneo",
+    "pose": "señalando",
+    "letrero": "30 MIN"
+   }
+  },
+  {
+   "titulo": "PASO 5",
+   "texto": "Comal sin aceite a fuego medio alto. Cuidado, quema.",
+   "voz": "Paso cinco: comal sin aceite a fuego medio alto. Cuidado, quema.",
+   "emoji": "5️⃣",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "tortillas",
+    "paso": 4,
+    "lugar": "interior",
+    "camara": "frente",
+    "letrero": "PASO 5"
+   }
+  },
+  {
+   "titulo": "PASO 6",
+   "texto": "Estírala a 8 pulgadas, 30 segundos por lado.",
+   "voz": "Paso seis: estírala a ocho pulgadas, treinta segundos por lado.",
+   "emoji": "6️⃣",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "tortillas",
+    "paso": 5,
+    "lugar": "interior",
+    "camara": "acercar",
+    "pose": "trabajando",
+    "letrero": "PASO 6"
+   }
+  },
+  {
+   "titulo": "LISTAS",
+   "texto": "Con burbujas y pintitas doradas, voltéala. Repite con las ocho.",
+   "voz": "Con burbujas y pintitas doradas, voltéala. Repite con las ocho.",
+   "emoji": "✅",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "tortillas",
+    "paso": 6,
+    "lugar": "interior",
+    "camara": "alejar",
+    "pose": "celebrando",
+    "letrero": "LISTAS"
+   }
+  },
+  {
+   "titulo": "EL TRUCO",
+   "texto": "Envuélvelas en un trapo limpio apenas salen.",
+   "voz": "¿El truco para que queden suavecitas? Envuélvelas en un trapo apenas salen.",
+   "emoji": "🧺",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "tortillas",
+    "paso": "final",
+    "lugar": "interior",
+    "camara": "orbita",
+    "efecto": "brillos",
+    "pose": "señalando",
+    "letrero": "EL TRUCO"
+   }
+  },
+  {
+   "titulo": "¿LAS HARÍAS?",
+   "texto": "Guárdalo y sígueme. ¿Las harías? Sí o no. Con dos tazas…",
+   "voz": "Guárdalo y mándaselo a quien extraña las tortillas de casa. ¿Las harías? Sí o no. Sígueme. Porque con dos tazas...",
+   "emoji": "💬",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "tortillas",
+    "paso": "final",
+    "lugar": "interior",
+    "camara": "frente",
+    "efecto": "confeti",
+    "pose": "celebrando",
+    "letrero": "¿SÍ O NO?"
+   }
+  }
+ ]
+}
