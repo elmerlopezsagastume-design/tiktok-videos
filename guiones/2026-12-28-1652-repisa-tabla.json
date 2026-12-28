@@ -1,0 +1,229 @@
+{
+ "idioma": "es",
+ "titulo": "No compres repisa: con una tabla de $10 haces esta",
+ "caption": "No compres repisa: con una tabla de $10 haces esta 🪵 Guárdalo para cuando la hagas y mándaselo a quien le gusta arreglar la casa. ¿La harías? Sí o no 👇 Serie Hazlo en casa #hazloentucasa #diy #trucosdecasa #organizacion #latinosenusa #parati #fyp",
+ "portada": {
+  "etiqueta": "Hazlo en casa",
+  "texto": "No compres repisa: hazla tú",
+  "resalta": "hazla tú",
+  "escena3d": {
+   "set": "obra",
+   "proyecto": "repisa",
+   "lugar": "interior",
+   "paso": "final",
+   "camara": "frente",
+   "letrero": "$10",
+   "efecto": "brillos"
+  }
+ },
+ "escenas": [
+  {
+   "titulo": "REPISA DE $10",
+   "texto": "No compres repisa: con una tabla de $10 haces esta.",
+   "voz": "No compres repisa: con una tabla de diez dólares haces esta.",
+   "emoji": "🪵",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "repisa",
+    "lugar": "interior",
+    "paso": "final",
+    "camara": "acercar",
+    "letrero": "$10"
+   }
+  },
+  {
+   "titulo": "QUÉDATE AL FINAL",
+   "texto": "Al final te digo el truco para que nunca se caiga.",
+   "voz": "Y al final te digo el truco para que nunca se caiga.",
+   "emoji": "🤫",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "repisa",
+    "lugar": "interior",
+    "paso": "final",
+    "camara": "orbita",
+    "pose": "pensando",
+    "letrero": "AL FINAL"
+   }
+  },
+  {
+   "titulo": "LOS MATERIALES",
+   "texto": "Tabla de 1x8 de 4 pies, dos escuadras y tornillos: menos de $20.",
+   "voz": "Una tabla de uno por ocho de cuatro pies, dos escuadras y tornillos: todo por menos de veinte dólares.",
+   "emoji": "🔩",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "repisa",
+    "lugar": "interior",
+    "paso": 0,
+    "camara": "arriba",
+    "letrero": "MATERIALES",
+    "pose": "señalando"
+   }
+  },
+  {
+   "titulo": "PASO 1",
+   "texto": "Lija las orillas y dale una mano de barniz.",
+   "voz": "Paso uno: lija las orillas de la tabla y dale una mano de barniz o pintura.",
+   "emoji": "🖌️",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "repisa",
+    "lugar": "interior",
+    "paso": 0,
+    "camara": "paneo",
+    "pose": "trabajando",
+    "letrero": "PASO 1"
+   }
+  },
+  {
+   "titulo": "PERO OJO",
+   "texto": "Aquí casi todos se equivocan: atornillan solo a la tablaroca.",
+   "voz": "Pero aquí casi todos se equivocan: atornillan la escuadra solo a la tablaroca.",
+   "emoji": "⚠️",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "repisa",
+    "lugar": "interior",
+    "paso": 1,
+    "camara": "acercar",
+    "pose": "pensando",
+    "letrero": "ERROR"
+   }
+  },
+  {
+   "titulo": "BUSCA LA VIGA",
+   "texto": "Busca la viga de madera: suelen ir cada 16 pulgadas.",
+   "voz": "La tablaroca sola no aguanta peso. Busca la viga de madera: casi siempre van cada dieciséis pulgadas.",
+   "emoji": "📏",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "repisa",
+    "lugar": "interior",
+    "paso": 1,
+    "camara": "frente",
+    "pose": "señalando",
+    "letrero": "16\""
+   }
+  },
+  {
+   "titulo": "PASO 2",
+   "texto": "Primera escuadra, atornillada directo a la viga.",
+   "voz": "Paso dos: la primera escuadra va atornillada directo a la viga.",
+   "emoji": "🔧",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "repisa",
+    "lugar": "interior",
+    "paso": 1,
+    "camara": "orbita",
+    "letrero": "PASO 2"
+   }
+  },
+  {
+   "titulo": "PASO 3",
+   "texto": "La segunda en la siguiente viga, con nivel.",
+   "voz": "Paso tres: la segunda, en la siguiente viga. Usa un nivel para que queden parejas.",
+   "emoji": "📐",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "repisa",
+    "lugar": "interior",
+    "paso": 2,
+    "camara": "paneo",
+    "letrero": "PASO 3"
+   }
+  },
+  {
+   "titulo": "PASO 4",
+   "texto": "Pon la tabla encima y atorníllala por abajo.",
+   "voz": "Paso cuatro: pon la tabla encima y atorníllala por debajo con tornillos cortos.",
+   "emoji": "🪛",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "repisa",
+    "lugar": "interior",
+    "paso": 3,
+    "camara": "acercar",
+    "letrero": "PASO 4"
+   }
+  },
+  {
+   "titulo": "CON CUIDADO",
+   "texto": "Usa guantes y lentes, y taladra lejos de enchufes.",
+   "voz": "Usa guantes y lentes, y nunca taladres cerca de un enchufe o un apagador.",
+   "emoji": "🧤",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "repisa",
+    "lugar": "interior",
+    "paso": 3,
+    "camara": "frente",
+    "pose": "parado",
+    "letrero": "SEGURO"
+   }
+  },
+  {
+   "titulo": "YA QUEDÓ",
+   "texto": "Plantas, libros, lo que quieras.",
+   "voz": "Y ya quedó: plantas, libros, lo que tú quieras.",
+   "emoji": "🌿",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "repisa",
+    "lugar": "interior",
+    "paso": 5,
+    "camara": "alejar",
+    "pose": "celebrando",
+    "letrero": "LISTO",
+    "efecto": "brillos"
+   }
+  },
+  {
+   "titulo": "EL TRUCO",
+   "texto": "El lado largo de la escuadra va contra la pared.",
+   "voz": "El truco: el lado largo de la escuadra va contra la pared, no debajo de la tabla. Así aguanta más.",
+   "emoji": "💡",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "repisa",
+    "lugar": "interior",
+    "paso": "final",
+    "camara": "acercar",
+    "pose": "señalando",
+    "letrero": "TRUCO"
+   }
+  },
+  {
+   "titulo": "GUÁRDALO",
+   "texto": "Guárdalo y mándaselo a quien le gusta arreglar la casa.",
+   "voz": "Guárdalo para cuando la hagas y mándaselo a quien le gusta arreglar la casa.",
+   "emoji": "📌",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "repisa",
+    "lugar": "interior",
+    "paso": "final",
+    "camara": "orbita",
+    "pose": "celebrando",
+    "letrero": "GUÁRDALO",
+    "efecto": "confeti"
+   }
+  },
+  {
+   "titulo": "¿LO HARÍAS?",
+   "texto": "¿Lo harías? Sí o no. Y ya sabes: no compres repisa.",
+   "voz": "¿La harías? Sí o no. Sígueme, y ya sabes: no compres repisa.",
+   "emoji": "👇",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "repisa",
+    "lugar": "interior",
+    "paso": "final",
+    "camara": "frente",
+    "pose": "señalando",
+    "letrero": "¿SÍ O NO?"
+   }
+  }
+ ]
+}
