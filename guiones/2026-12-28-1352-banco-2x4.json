@@ -1,0 +1,231 @@
+{
+ "idioma": "es",
+ "titulo": "Con tres tablas de 2x4 haces este banco por unos $20",
+ "caption": "Con 3 tablas de 2x4 haces este banco por unos $20 🪵 Guárdalo para cuando lo hagas y mándaselo a quien le gusta arreglar la casa. ¿Lo harías? Sí o no 👇 Serie Hazlo en casa #hazloentucasa #diy #carpinteria #manualidades #latinosenusa #parati #fyp",
+ "portada": {
+  "etiqueta": "Hazlo en casa",
+  "texto": "Este banco cuesta solo $20",
+  "resalta": "$20",
+  "escena3d": {
+   "set": "obra",
+   "proyecto": "banco",
+   "paso": "final",
+   "lugar": "patio",
+   "camara": "frente",
+   "cielo": "dia",
+   "letrero": "$20",
+   "efecto": "brillos"
+  }
+ },
+ "escenas": [
+  {
+   "titulo": "BANCO DE $20",
+   "texto": "Con tres tablas de 2x4 haces este banco por unos $20.",
+   "voz": "Con tres tablas de dos por cuatro haces este banco por unos veinte dólares.",
+   "emoji": "🪵",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "banco",
+    "paso": "final",
+    "lugar": "patio",
+    "camara": "acercar",
+    "letrero": "$20"
+   }
+  },
+  {
+   "titulo": "QUÉDATE AL FINAL",
+   "texto": "Al final te digo el truco para que nunca cojee.",
+   "voz": "Y al final te digo el truco para que nunca cojee.",
+   "emoji": "🤫",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "banco",
+    "paso": "final",
+    "lugar": "patio",
+    "camara": "orbita",
+    "cielo": "atardecer",
+    "pose": "pensando",
+    "letrero": "AL FINAL"
+   }
+  },
+  {
+   "titulo": "LOS MATERIALES",
+   "texto": "Tres 2x4 de 8 pies, tornillos de 2 1/2 pulgadas y pegamento de madera.",
+   "voz": "Tres tablas de dos por cuatro de ocho pies, tornillos de dos y media pulgadas y pegamento de madera.",
+   "emoji": "🔩",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "banco",
+    "paso": 0,
+    "lugar": "patio",
+    "camara": "frente",
+    "letrero": "MATERIALES"
+   }
+  },
+  {
+   "titulo": "UNOS $20",
+   "texto": "Cada tabla cuesta unos $4. Usa guantes y lentes.",
+   "voz": "Cada tabla cuesta unos cuatro dólares. Usa guantes y lentes.",
+   "emoji": "💵",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "banco",
+    "paso": 0,
+    "lugar": "patio",
+    "camara": "arriba",
+    "pose": "señalando",
+    "letrero": "$4 C/U"
+   }
+  },
+  {
+   "titulo": "PASO 1",
+   "texto": "Tres pedazos de 36 pulgadas para el asiento.",
+   "voz": "Paso uno: tres pedazos de treinta y seis pulgadas para el asiento.",
+   "emoji": "1️⃣",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "banco",
+    "paso": 1,
+    "lugar": "patio",
+    "camara": "orbita",
+    "letrero": "PASO 1"
+   }
+  },
+  {
+   "titulo": "PASO 2",
+   "texto": "Corta cuatro patas de 16 1/2 pulgadas.",
+   "voz": "Paso dos: corta cuatro patas de dieciséis pulgadas y media.",
+   "emoji": "2️⃣",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "banco",
+    "paso": 2,
+    "lugar": "patio",
+    "camara": "frente",
+    "pose": "trabajando",
+    "letrero": "PASO 2"
+   }
+  },
+  {
+   "titulo": "PERO MIRA ESTO",
+   "texto": "Casi todos atornillan las patas y ya… y se tambalea.",
+   "voz": "Pero casi todos atornillan las patas y ya, y el banco se tambalea.",
+   "emoji": "⚠️",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "banco",
+    "paso": 2,
+    "lugar": "patio",
+    "camara": "acercar",
+    "cielo": "atardecer",
+    "pose": "pensando",
+    "letrero": "OJO"
+   }
+  },
+  {
+   "titulo": "PASO 3",
+   "texto": "Dos travesaños largos abajo, a la medida entre patas.",
+   "voz": "Paso tres: dos travesaños largos abajo, a la medida entre las patas.",
+   "emoji": "3️⃣",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "banco",
+    "paso": 3,
+    "lugar": "patio",
+    "camara": "paneo",
+    "letrero": "PASO 3"
+   }
+  },
+  {
+   "titulo": "PASO 4",
+   "texto": "Dos travesaños cortos a los lados: ahora es una caja firme.",
+   "voz": "Paso cuatro: dos travesaños cortos a los lados. Ahora es una caja firme.",
+   "emoji": "4️⃣",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "banco",
+    "paso": 4,
+    "lugar": "patio",
+    "camara": "orbita",
+    "cielo": "atardecer",
+    "letrero": "PASO 4"
+   }
+  },
+  {
+   "titulo": "PEGA Y ATORNILLA",
+   "texto": "Pegamento y dos tornillos por unión, con hoyito antes.",
+   "voz": "Pegamento y dos tornillos en cada unión, con un hoyito antes para que no se raje.",
+   "emoji": "🪛",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "banco",
+    "paso": 4,
+    "lugar": "patio",
+    "camara": "acercar",
+    "pose": "trabajando",
+    "letrero": "2 TORNILLOS"
+   }
+  },
+  {
+   "titulo": "LISTO",
+   "texto": "Lija las orillas y listo: para el patio o la entrada.",
+   "voz": "Lija las orillas y listo: un banco para el patio o la entrada.",
+   "emoji": "✅",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "banco",
+    "paso": "final",
+    "lugar": "patio",
+    "camara": "alejar",
+    "letrero": "LISTO"
+   }
+  },
+  {
+   "titulo": "¿POR QUÉ COJEAN?",
+   "texto": "Porque las patas casi nunca miden igual.",
+   "voz": "¿Por qué cojean casi todos los bancos? Porque las patas no miden igual.",
+   "emoji": "🤔",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "banco",
+    "paso": "final",
+    "lugar": "interior",
+    "camara": "orbita",
+    "pose": "pensando",
+    "letrero": "EL TRUCO"
+   }
+  },
+  {
+   "titulo": "CÓRTALAS JUNTAS",
+   "texto": "Junta las cuatro patas, marca una sola línea y córtalas iguales.",
+   "voz": "El truco: junta las cuatro patas con cinta, marca una sola línea y córtalas iguales.",
+   "emoji": "📏",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "banco",
+    "paso": "final",
+    "lugar": "interior",
+    "camara": "frente",
+    "efecto": "confeti",
+    "pose": "celebrando",
+    "letrero": "IGUALES"
+   }
+  },
+  {
+   "titulo": "¿LO HARÍAS?",
+   "texto": "Guárdalo y sígueme. ¿Lo harías? Sí o no. Con tres tablas…",
+   "voz": "Guárdalo y mándaselo a quien arregla la casa. ¿Lo harías? Sí o no. Sígueme. Porque con tres tablas...",
+   "emoji": "💬",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "banco",
+    "paso": "final",
+    "lugar": "patio",
+    "camara": "frente",
+    "cielo": "atardecer",
+    "pose": "señalando",
+    "letrero": "¿SÍ O NO?"
+   }
+  }
+ ]
+}
