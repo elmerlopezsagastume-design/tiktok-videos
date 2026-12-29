@@ -102,3 +102,66 @@ Cada episodio lleva una historia, un problema y una solución distintos, para no
 - Míralo con 3 a 5 niños de 4 a 6 años, con permiso de sus papás. Observa si contestan en las pausas, cuándo dejan de mirar y si imitan la respiración.
 - Revisa clip por clip que la IA no haya generado caras raras ni nada que asuste.
 - Comprueba en YouTube que el nombre esté libre.
+
+## 7. Plan para el mercado infantil
+
+**Datos encontrados**
+- La red El Reino Infantil reporta [8.800 millones de vistas](https://mercado.com.ar/noticias/el-reino-infantil-alcanzo-88-mil-millones-de-vistas-en-youtube-en-2026) en los primeros cinco meses de 2026. Es cifra de la propia empresa y suma más de 50 canales.
+- En EE. UU., los niños de 0 a 8 años pasan en promedio [28 minutos al día](https://www.commonsensemedia.org/sites/default/files/research/report/2025-common-sense-census-web-2.pdf) viendo videos largos en YouTube. No encontré la cifra exacta para 4 a 6 años.
+- YouTube revisa la [calidad del contenido infantil](https://support.google.com/youtube/answer/10774223?hl=en): lo confuso, sin historia clara o generado en masa puede quedarse sin anuncios.
+
+**Qué significa:** hay mucha audiencia, pero también un líder enorme. No conviene competir con las mismas canciones de granja. Entramos con canción original + adivinanza + cuento.
+
+| Formato | Duración | Para qué | Al mes |
+|---|---|---|---|
+| Canción | 1:30 a 2:00 | Que la pidan otra vez | 2 |
+| Cuento | 2:30 a 4:00 | Que quieran al personaje | 2 |
+| Short: "¿Quién está en la casita?" | 20 a 30 s | Que lo descubran | 6 a 8 |
+| Recopilación con escenas nuevas de unión | 10 a 15 min | Verla en la tele | 1, desde el mes 3 |
+
+La meta es que vuelvan porque les gusta, no retenerlos sin parar. Cada video termina de verdad, con despedida y sin suspenso.
+
+## 8. Canción original: "¡Din, don! ¿Quién será?"
+
+Duración: cerca de 1:40. Alegre, unas 110 pulsaciones por minuto, con palmas, ukelele y xilófono. El timbre "din, don" son siempre las mismas dos notas.
+
+**Coro**
+> ¡Din, don! ¡Din, don!
+> ¿Quién será? ¿Quién será?
+> En mi casita chiquita
+> ¡alguien quiere entrar!
+
+**Estrofa 1** [EN PANTALLA: orejas largas en la ventana]
+> Tiene orejas muy largas,
+> le gusta saltar.
+> Mueve la naricita…
+> ¿Quién será? *(pausa de 3 segundos)*
+> ¡Un conejo! ¡Pasa ya!
+
+**Coro**
+
+**Estrofa 2** [EN PANTALLA: manchas verdes en la ventana]
+> Es verde, verde, verde,
+> y sabe nadar.
+> En la noche hace "¡croac!"…
+> ¿Quién será? *(pausa de 3 segundos)*
+> ¡Una rana! ¡Pasa ya!
+
+**Coro**
+
+**Estrofa 3** [EN PANTALLA: una trompa sale por la chimenea]
+> Tiene trompa muy larga,
+> no puede pasar.
+> ¡Empujamos entre todos!
+> ¿Quién será? *(pausa de 3 segundos)*
+> ¡Un elefante! ¡Cabe ya!
+
+**Final, más lento** [EN PANTALLA: todos juntos en la casita]
+> Mi casita es chiquita,
+> pero vas a ver:
+> si llega otro amigo,
+> ¡cabe también!
+
+**Título:** ¡Din, don! ¿Quién será? | Canción de animales para niños
+**Lo que aprende:** reconocer animales por sus pistas y recibir a los demás.
+**Shorts:** cada estrofa se entiende sola y sirve como uno.

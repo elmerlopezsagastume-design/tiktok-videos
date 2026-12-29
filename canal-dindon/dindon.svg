@@ -9,7 +9,7 @@
 <!-- cuerpo -->
 <path d="M110 860Q180 800 300 790L560 790Q600 780 600 700L600 520Q600 400 710 400Q830 400 830 530L825 740Q820 868 690 868H140Q100 868 110 860Z" fill="url(#body)" stroke="#a8620c" stroke-width="10" stroke-linejoin="round"/>
 <!-- caparazon -->
-<path d="M448 218V130H502V260" fill="#ffd23f" stroke="#8c1f4c" stroke-width="10"/><rect x="434" y="112" width="82" height="34" rx="12" fill="#ff8b3d" stroke="#8c1f4c" stroke-width="10"/>
+<path d="M448 300V130H502V300" fill="#ffd23f" stroke="#8c1f4c" stroke-width="10"/><rect x="434" y="112" width="82" height="34" rx="12" fill="#ff8b3d" stroke="#8c1f4c" stroke-width="10"/>
 <circle cx="370" cy="540" r="285" fill="url(#sh)" stroke="#8c1f4c" stroke-width="12"/>
 <path d="M370 300A240 240 0 0 0 135 560A215 215 0 0 0 225 725" fill="none" stroke="#fff" stroke-width="24" stroke-linecap="round" opacity=".55"/>
 <g stroke="#8c1f4c" stroke-width="9"><circle cx="270" cy="440" r="58" fill="#bff1ff"/><path d="M270 382V498M212 440H328" stroke-width="8"/></g>
@@ -19,8 +19,8 @@
 <!-- ojos -->
 <g stroke="#a8620c" stroke-width="10"><path d="M650 425L625 285M770 425L800 285" stroke="#a8620c" stroke-width="52" stroke-linecap="round"/><path d="M650 435L625 285M770 435L800 285" stroke="#ffd557" stroke-width="34" stroke-linecap="round"/></g>
 <g fill="#fff" stroke="#533006" stroke-width="8"><circle cx="622" cy="258" r="72"/><circle cx="803" cy="258" r="72"/></g><g fill="#3a2412"><circle cx="634" cy="264" r="43"/><circle cx="791" cy="264" r="43"/></g><g fill="#fff"><circle cx="649" cy="246" r="17"/><circle cx="806" cy="246" r="17"/><circle cx="621" cy="281" r="8"/><circle cx="778" cy="281" r="8"/></g>
-<path d="M655 560Q715 670 780 560Q715 585 655 560Z" fill="#8d2038" stroke="#533006" stroke-width="9" stroke-linejoin="round"/><path d="M692 613Q718 594 743 612Q718 640 692 613Z" fill="#ff7f93"/>
-<g fill="#ff8f6b" opacity=".75"><ellipse cx="640" cy="535" rx="29" ry="20"/><ellipse cx="795" cy="535" rx="29" ry="20"/></g>
+<path d="M682 560Q738 665 798 560Q738 583 682 560Z" fill="#8d2038" stroke="#533006" stroke-width="9" stroke-linejoin="round"/><path d="M714 607Q739 590 765 607Q739 634 714 607Z" fill="#ff7f93"/>
+<g fill="#ff8f6b" opacity=".75"><ellipse cx="682" cy="525" rx="22" ry="17"/><ellipse cx="795" cy="525" rx="22" ry="17"/></g>
 <!-- flores -->
 <g transform="translate(900 850)"><path d="M0 0V80" stroke="#2f8a35" stroke-width="10"/><g fill="#fff"><circle cy="-26" r="20"/><circle cx="25" cy="-6" r="20"/><circle cx="15" cy="23" r="20"/><circle cx="-15" cy="23" r="20"/><circle cx="-25" cy="-6" r="20"/></g><circle r="15" fill="#ffd23f"/></g>
 </svg>
