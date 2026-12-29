@@ -1,0 +1,229 @@
+{
+ "idioma": "es",
+ "titulo": "3 detalles de mi país que aquí nadie entiende",
+ "caption": "3 detalles de mi país que aquí nadie entiende… y el tercero me rompe el corazón 🥹 Guárdalo y mándaselo a quien extraña su casa. ¿De qué país eres? 👇 Serie Mi país #mipais #cultura #latinosenusa #hispanosenusa #parati #fyp",
+ "portada": {
+  "etiqueta": "Mi país",
+  "texto": "Aquí nadie entiende esto",
+  "resalta": "nadie entiende",
+  "escena3d": {
+   "set": "tienda",
+   "efecto": "brillos",
+   "cielo": "atardecer",
+   "pose": "pensando",
+   "camara": "frente",
+   "letrero": "3 DETALLES",
+   "variante": 3
+  }
+ },
+ "escenas": [
+  {
+   "titulo": "3 DETALLES DE MI PAÍS",
+   "texto": "Tres detalles de mi país que aquí en Estados Unidos nadie entiende.",
+   "voz": "Tres detalles de mi país que aquí en Estados Unidos nadie entiende.",
+   "emoji": "🏡",
+   "escena3d": {
+    "set": "mundo",
+    "efecto": "brillos",
+    "cielo": "atardecer",
+    "pose": "señalando",
+    "camara": "acercar",
+    "letrero": "3 DETALLES"
+   }
+  },
+  {
+   "titulo": "EL TERCERO DUELE",
+   "texto": "El tercero me rompe el corazón. Lo dejo para el final.",
+   "voz": "Y el tercero me rompe el corazón. Lo dejo para el final.",
+   "emoji": "💔",
+   "escena3d": {
+    "set": "casa",
+    "cielo": "noche",
+    "pose": "triste",
+    "camara": "orbita",
+    "letrero": "AL FINAL"
+   }
+  },
+  {
+   "titulo": "DETALLE 1",
+   "texto": "La tienda de la esquina, a media cuadra de tu casa.",
+   "voz": "Detalle uno: la tienda de la esquina, a media cuadra de tu casa.",
+   "emoji": "🏪",
+   "escena3d": {
+    "set": "tienda",
+    "cielo": "dia",
+    "pose": "caminando",
+    "camara": "paneo",
+    "letrero": "DETALLE 1",
+    "variante": 1
+   }
+  },
+  {
+   "titulo": "COMPRAS POR POQUITO",
+   "texto": "Allá compras un huevo, una bolsita de café o un poquito de aceite.",
+   "voz": "Allá compras un huevo, una bolsita de café o un poquito de aceite.",
+   "emoji": "🥚",
+   "escena3d": {
+    "set": "tienda",
+    "cielo": "dia",
+    "pose": "señalando",
+    "camara": "acercar",
+    "letrero": "1 HUEVO",
+    "variante": 2
+   }
+  },
+  {
+   "titulo": "Y TE FÍAN",
+   "texto": "Y si no traes dinero, te dicen: me pagas el viernes.",
+   "voz": "Y si no traes dinero, la señora te dice: me pagas el viernes.",
+   "emoji": "📒",
+   "escena3d": {
+    "set": "tienda",
+    "cielo": "atardecer",
+    "pose": "celebrando",
+    "camara": "frente",
+    "letrero": "EL VIERNES",
+    "variante": 4
+   }
+  },
+  {
+   "titulo": "AQUÍ, EN CARRO",
+   "texto": "Aquí manejas al súper y todo viene en paquete gigante.",
+   "voz": "Aquí manejas al súper, y hasta los huevos vienen de a dieciocho.",
+   "emoji": "🚗",
+   "escena3d": {
+    "set": "ciudad",
+    "cielo": "dia",
+    "pose": "caminando",
+    "camara": "alejar",
+    "letrero": "18 HUEVOS"
+   }
+  },
+  {
+   "titulo": "DETALLE 2",
+   "texto": "El pan de la tarde, calientito, con un café.",
+   "voz": "Detalle dos: el pan de la tarde, calientito, con un cafecito.",
+   "emoji": "🥐",
+   "escena3d": {
+    "set": "casa",
+    "cielo": "atardecer",
+    "pose": "celebrando",
+    "camara": "acercar",
+    "letrero": "DETALLE 2",
+    "variante": 2
+   }
+  },
+  {
+   "titulo": "SE ACABA RÁPIDO",
+   "texto": "Si llegabas tarde a la panadería, ya no alcanzabas.",
+   "voz": "Y si llegabas tarde a la panadería, ya no alcanzabas el bueno.",
+   "emoji": "⏰",
+   "escena3d": {
+    "set": "tienda",
+    "cielo": "atardecer",
+    "pose": "pensando",
+    "camara": "orbita",
+    "letrero": "5:00 PM",
+    "variante": 5
+   }
+  },
+  {
+   "titulo": "AQUÍ DURA UNA SEMANA",
+   "texto": "Aquí el pan viene en bolsa y aguanta toda la semana.",
+   "voz": "Aquí el pan viene en bolsa y aguanta toda la semana.",
+   "emoji": "🍞",
+   "escena3d": {
+    "set": "fabrica",
+    "cielo": "dia",
+    "pose": "trabajando",
+    "camara": "paneo",
+    "letrero": "7 DÍAS"
+   }
+  },
+  {
+   "titulo": "PERO MIRA ESTO",
+   "texto": "Pero ninguno de esos dos es lo que más se extraña.",
+   "voz": "Pero mira esto: ni la tienda ni el pan son lo que más se extraña.",
+   "emoji": "👀",
+   "escena3d": {
+    "set": "ciudad",
+    "cielo": "noche",
+    "pose": "pensando",
+    "camara": "acercar",
+    "letrero": "PERO..."
+   }
+  },
+  {
+   "titulo": "DETALLE 3",
+   "texto": "Llegar a la casa y que tu mamá te pregunte...",
+   "voz": "Detalle tres: llegar a la casa, cansado, y que tu mamá te pregunte...",
+   "emoji": "🏠",
+   "escena3d": {
+    "set": "casa",
+    "cielo": "noche",
+    "pose": "caminando",
+    "camara": "frente",
+    "letrero": "DETALLE 3",
+    "variante": 3
+   }
+  },
+  {
+   "titulo": "¿YA COMISTE, MIJO?",
+   "texto": "¿Ya comiste? Siéntate, que te guardé tu plato.",
+   "voz": "¿Ya comiste? Siéntate, que te guardé tu plato.",
+   "emoji": "🍲",
+   "escena3d": {
+    "set": "casa",
+    "efecto": "brillos",
+    "cielo": "noche",
+    "pose": "celebrando",
+    "camara": "acercar",
+    "letrero": "¿YA COMISTE?",
+    "variante": 4
+   }
+  },
+  {
+   "titulo": "AQUÍ NADIE PREGUNTA",
+   "texto": "Aquí llegas del trabajo, abres la refri y nadie pregunta.",
+   "voz": "Aquí llegas del trabajo, abres la refri, y nadie te pregunta nada.",
+   "emoji": "🥹",
+   "escena3d": {
+    "set": "casa",
+    "cielo": "tormenta",
+    "efecto": "lluvia",
+    "pose": "triste",
+    "camara": "alejar",
+    "letrero": "11:00 PM",
+    "variante": 5
+   }
+  },
+  {
+   "titulo": "LLÁMALA HOY",
+   "texto": "Llámala hoy y deja que te pregunte si ya comiste.",
+   "voz": "Por eso llámala hoy, y deja que te pregunte si ya comiste.",
+   "emoji": "📞",
+   "escena3d": {
+    "set": "mundo",
+    "efecto": "brillos",
+    "cielo": "atardecer",
+    "pose": "celebrando",
+    "camara": "orbita",
+    "letrero": "LLÁMALA"
+   }
+  },
+  {
+   "titulo": "¿DE QUÉ PAÍS ERES?",
+   "texto": "Guárdalo y mándaselo a tu mamá. ¿De qué país eres?",
+   "voz": "Guárdalo, mándaselo a tu mamá y dime: ¿de qué país eres? Sígueme: tengo más detalles de mi país que aquí nadie entiende.",
+   "emoji": "💬",
+   "escena3d": {
+    "set": "ciudad",
+    "efecto": "confeti",
+    "cielo": "atardecer",
+    "pose": "señalando",
+    "camara": "frente",
+    "letrero": "¿TU PAÍS?"
+   }
+  }
+ ]
+}
