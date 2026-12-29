@@ -1,0 +1,246 @@
+{
+ "idioma": "es",
+ "titulo": "El pollo que los latinos suben al avión",
+ "caption": "Miles de latinos suben este pollo frito al avión… y su primera tienda aquí hizo filas de 8 horas 😮 Guárdalo y mándaselo a quien te traía pollo en la maleta. ¿De qué país eres? 👇 Serie Cómo Empezaron #latinosenusa #hispanosenusa #emprendimiento #historiasdeexito #comidalatina #parati #fyp",
+ "portada": {
+  "etiqueta": "Cómo empezó",
+  "texto": "El pollo que viaja en avión",
+  "resalta": "en avión",
+  "escena3d": {
+   "set": "tienda",
+   "efecto": "brillos",
+   "camara": "acercar",
+   "cielo": "atardecer",
+   "pose": "celebrando",
+   "letrero": "EN AVIÓN"
+  }
+ },
+ "escenas": [
+  {
+   "titulo": "¿POR QUÉ EN AVIÓN?",
+   "texto": "Miles de latinos suben este pollo frito al avión. ¿Por qué?",
+   "voz": "Miles de latinos suben este pollo frito al avión. ¿Por qué?",
+   "emoji": "✈️",
+   "escena3d": {
+    "set": "mundo",
+    "efecto": "brillos",
+    "camara": "orbita",
+    "cielo": "noche",
+    "pose": "señalando",
+    "letrero": "EN AVIÓN"
+   }
+  },
+  {
+   "titulo": "QUÉDATE AL FINAL",
+   "texto": "Al final te digo cuánto vendió su primera tienda aquí.",
+   "voz": "Y al final te digo cuánto vendió su primera tienda aquí en Estados Unidos.",
+   "emoji": "🤫",
+   "escena3d": {
+    "set": "tienda",
+    "efecto": "ninguno",
+    "camara": "paneo",
+    "cielo": "dia",
+    "pose": "pensando",
+    "letrero": "AL FINAL"
+   }
+  },
+  {
+   "titulo": "NACIÓ EN 1971",
+   "texto": "Se llama Pollo Campero y nació en Guatemala en 1971.",
+   "voz": "Se llama Pollo Campero, y nació en Guatemala en mil novecientos setenta y uno.",
+   "emoji": "🍗",
+   "escena3d": {
+    "set": "ciudad",
+    "efecto": "ninguno",
+    "camara": "alejar",
+    "cielo": "atardecer",
+    "pose": "caminando",
+    "letrero": "1971"
+   }
+  },
+  {
+   "titulo": "UNA FAMILIA",
+   "texto": "Salió del negocio de pollos de una familia, los Gutiérrez.",
+   "voz": "Salió del negocio de pollos de una familia, los Gutiérrez.",
+   "emoji": "🐔",
+   "escena3d": {
+    "set": "fabrica",
+    "efecto": "ninguno",
+    "camara": "frente",
+    "cielo": "dia",
+    "pose": "trabajando",
+    "letrero": "FAMILIA"
+   }
+  },
+  {
+   "titulo": "CIENTOS EN CENTROAMÉRICA",
+   "texto": "Allá creció hasta tener cientos de restaurantes en Centroamérica.",
+   "voz": "Allá creció hasta tener cientos de restaurantes en Centroamérica.",
+   "emoji": "🌎",
+   "escena3d": {
+    "set": "grafica",
+    "efecto": "ninguno",
+    "camara": "alejar",
+    "cielo": "dia",
+    "pose": "señalando",
+    "letrero": "CIENTOS",
+    "direccion": "sube"
+   }
+  },
+  {
+   "titulo": "LO EXTRAÑABAN",
+   "texto": "Pero muchos se vinieron a Estados Unidos, y aquí no había.",
+   "voz": "Pero muchos se vinieron a vivir a Estados Unidos, y aquí no había.",
+   "emoji": "🥺",
+   "escena3d": {
+    "set": "casa",
+    "efecto": "lluvia",
+    "camara": "acercar",
+    "cielo": "noche",
+    "pose": "triste",
+    "letrero": "LO EXTRAÑO"
+   }
+  },
+  {
+   "titulo": "EN EL AEROPUERTO",
+   "texto": "Entonces lo compraban en el aeropuerto, antes de volar.",
+   "voz": "Entonces pasó algo único: lo compraban en el aeropuerto, justo antes de volar.",
+   "emoji": "🛫",
+   "escena3d": {
+    "set": "tienda",
+    "efecto": "ninguno",
+    "camara": "orbita",
+    "cielo": "atardecer",
+    "pose": "caminando",
+    "letrero": "AEROPUERTO"
+   }
+  },
+  {
+   "titulo": "CAJAS DE 20 PIEZAS",
+   "texto": "Cajas de 12 y 20 piezas, para la familia que esperaba aquí.",
+   "voz": "Cajas de doce y de veinte piezas, para la familia que esperaba aquí.",
+   "emoji": "📦",
+   "escena3d": {
+    "set": "casa",
+    "efecto": "brillos",
+    "camara": "frente",
+    "cielo": "dia",
+    "pose": "celebrando",
+    "letrero": "20 PIEZAS"
+   }
+  },
+  {
+   "titulo": "EL AVIÓN OLÍA A POLLO",
+   "texto": "Hay vuelos donde todo el avión huele a pollo frito.",
+   "voz": "Hay vuelos donde todo el avión huele a pollo frito.",
+   "emoji": "😋",
+   "escena3d": {
+    "set": "mundo",
+    "efecto": "ninguno",
+    "camara": "acercar",
+    "cielo": "dia",
+    "pose": "celebrando",
+    "letrero": "¡QUÉ OLOR!"
+   }
+  },
+  {
+   "titulo": "PERO MIRA ESTO",
+   "texto": "En 2002 abrió su primera tienda en Los Ángeles.",
+   "voz": "Pero mira esto: en dos mil dos abrió su primera tienda en Los Ángeles.",
+   "emoji": "🏙️",
+   "escena3d": {
+    "set": "ciudad",
+    "efecto": "confeti",
+    "camara": "paneo",
+    "cielo": "dia",
+    "pose": "señalando",
+    "letrero": "2002"
+   }
+  },
+  {
+   "titulo": "900 PIDIERON TRABAJO",
+   "texto": "Más de 900 personas pidieron trabajo en esa sola tienda.",
+   "voz": "Más de novecientas personas pidieron trabajo en esa sola tienda.",
+   "emoji": "📝",
+   "escena3d": {
+    "set": "oficina",
+    "efecto": "ninguno",
+    "camara": "orbita",
+    "cielo": "dia",
+    "pose": "trabajando",
+    "letrero": "900"
+   }
+  },
+  {
+   "titulo": "FILAS DE 8 HORAS",
+   "texto": "Y la fila para comprar duraba de seis a ocho horas.",
+   "voz": "Y la fila para comprar pollo duraba de seis a ocho horas.",
+   "emoji": "⏳",
+   "escena3d": {
+    "set": "tienda",
+    "efecto": "ninguno",
+    "camara": "alejar",
+    "cielo": "noche",
+    "pose": "parado",
+    "letrero": "8 HORAS"
+   }
+  },
+  {
+   "titulo": "HOY EN 20 ESTADOS",
+   "texto": "Hoy tiene más de 130 restaurantes en 20 estados.",
+   "voz": "Hoy tiene más de ciento treinta restaurantes, en veinte estados.",
+   "emoji": "📈",
+   "escena3d": {
+    "set": "grafica",
+    "efecto": "brillos",
+    "camara": "orbita",
+    "cielo": "atardecer",
+    "pose": "celebrando",
+    "letrero": "130",
+    "direccion": "sube"
+   }
+  },
+  {
+   "titulo": "¿Y LA PRIMERA TIENDA?",
+   "texto": "Vendió un millón de dólares en pocas semanas.",
+   "voz": "¿Y la primera tienda? Vendió un millón de dólares en pocas semanas.",
+   "emoji": "💸",
+   "escena3d": {
+    "set": "dinero",
+    "efecto": "billetes",
+    "camara": "frente",
+    "cielo": "noche",
+    "pose": "celebrando",
+    "letrero": "$1 MILLÓN"
+   }
+  },
+  {
+   "titulo": "MÁNDASELO",
+   "texto": "Guárdalo y mándaselo a quien te traía pollo en la maleta.",
+   "voz": "Guarda este video y mándaselo a quien te traía pollo en la maleta.",
+   "emoji": "📤",
+   "escena3d": {
+    "set": "casa",
+    "efecto": "ninguno",
+    "camara": "paneo",
+    "cielo": "atardecer",
+    "pose": "señalando",
+    "letrero": "MÁNDALO"
+   }
+  },
+  {
+   "titulo": "¿DE QUÉ PAÍS ERES?",
+   "texto": "Comenta tu país y sígueme. Porque hay sabores que todavía viajan…",
+   "voz": "Comenta de qué país eres, y sígueme. Porque hay sabores que todavía viajan en avión.",
+   "emoji": "💬",
+   "escena3d": {
+    "set": "mundo",
+    "efecto": "brillos",
+    "camara": "alejar",
+    "cielo": "noche",
+    "pose": "celebrando",
+    "letrero": "¿TU PAÍS?"
+   }
+  }
+ ]
+}
