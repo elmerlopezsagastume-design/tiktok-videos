@@ -31,40 +31,40 @@ Datos visibles en la captura de @mecaniprosuspemedellin:
 - **Frase de salida:** "Yo siempre lo dije."
 - **El Narrador:** voz tranquila que explica y nunca se burla del público. La necia es la Tuerca, no quien mira.
 
-## 3. Guion del episodio 1: "El freno delantero NO te tumba"
+## 3. Guion del episodio 1 (versión 2): "El freno delantero NO te tumba"
 
-Duración: unos 65 segundos, vertical 9:16.
+Duración: unos 50 segundos, vertical 9:16. Corregido después de la simulación (`simulacion.md`).
 
 **1. Gancho (0:00–0:04)**
-- [EN PANTALLA] La Tuerca bloquea con el cuerpo la palanca del freno. Texto: **"El freno delantero NO te tumba"**
-- [TUERCA] ¡El freno de adelante te tumba! ¡Nunca lo toques!
+- [EN PANTALLA] La moto patina directo hacia un gato sentado en la calle, con la Tuerca encima. La imagen se congela a un metro. Texto: **"El freno delantero NO te tumba"**
+- [TUERCA] ¡El freno de adelante te tumba! ¡Yo solo uso el de atrás!
 
-**2. La prueba (0:04–0:12)**
-- [EN PANTALLA] Moto de lado. La Tuerca pisa solo el freno trasero. La llanta se bloquea, patina y la moto sigue de largo.
-- [NARRADOR] Frenemos a su manera: solo con el de atrás.
-- [TUERCA, alejándose] ¡Ya casi paraaaa!
+**2. La prueba (0:04–0:09)**
+- [EN PANTALLA] Se descongela. El gato da un paso al lado, aburrido. La moto sigue de largo y se oye un choque de cajas.
+- [NARRADOR] Y por eso no paró a tiempo.
 
-**3. Lo que pasa de verdad (0:12–0:26)**
-- [EN PANTALLA] Vista de rayos X. Una masa azul, el peso, se desplaza hacia adelante. La horquilla se hunde. La llanta trasera se pone gris y la delantera se ilumina en verde.
-- [NARRADOR] Al frenar, el peso se va hacia adelante. La llanta de atrás queda liviana y agarra poco. La de adelante se aplasta contra el piso. Ahí está tu mayor agarre.
+**3. Lo que pasa de verdad (0:09–0:20)**
+- [EN PANTALLA] Rayos X: el peso azul rueda hacia adelante y arrastra a la Tuerca, que queda aplastada contra el manubrio. Llanta trasera gris, delantera verde.
+- [NARRADOR] Al frenar, el peso se va hacia adelante.
+- [TUERCA, aplastada] ¡No siento nadaaa!
+- [NARRADOR] La llanta de atrás casi no agarra. La de adelante, sí.
 
-**4. Comparación (0:26–0:34)**
-- [EN PANTALLA] Pantalla dividida: misma moto, misma velocidad. "SOLO ATRÁS" sigue de largo. "LOS DOS" se detiene antes.
-- [NARRADOR] Misma moto, misma velocidad. Con los dos frenos, paras mucho antes.
+**4. Comparación (0:20–0:26)**
+- [EN PANTALLA] Pantalla dividida: "SOLO ATRÁS" sigue de largo. "LOS DOS" se detiene antes. El gato mira de un lado a otro.
+- [NARRADOR] Misma moto, misma velocidad. Con los dos, paras antes.
 
-**5. El giro (0:34–0:44)**
+**5. El giro (0:26–0:34)**
 - [TUERCA] ¡Pero mi primo se cayó por usar el de adelante!
-- [EN PANTALLA] Repetición lenta: palanca apretada de golpe, llanta delantera bloqueada.
-- [NARRADOR] No fue por usarlo. Fue por apretarlo de golpe: la llanta se bloqueó antes de que le llegara el peso.
+- [NARRADOR] No por usarlo. Por apretarlo de golpe.
+- [EN PANTALLA] Un tornillo con yeso saluda desde una camilla.
 
-**6. Cómo se hace (0:44–0:58)**
-- [EN PANTALLA] Tres iconos: moto derecha, dos frenos, presión que sube poco a poco.
-- [NARRADOR] Moto derecha. Los dos frenos. Y el de adelante, progresivo: como exprimir una naranja, no como matar una mosca. En curva, arena o piso mojado, mucho más suave.
+**6. Cómo se hace (0:34–0:44)**
+- [EN PANTALLA] La Tuerca repite la prueba y va directo al gato. Se ve la presión subir poco a poco.
+- [NARRADOR] Moto derecha, los dos frenos y el de adelante, poco a poco. Como exprimir una naranja, no como matar una mosca. En curva, arena o piso mojado, más suave.
 
-**7. Cierre (0:58–1:05)**
-- [EN PANTALLA] La Tuerca frena bien y se detiene justo frente a un gato, que ni se mueve.
+**7. Cierre (0:44–0:50)**
+- [EN PANTALLA] La moto se detiene justo frente al gato. El gato le pone una pata encima.
 - [TUERCA] Yo siempre lo dije.
-- [NARRADOR] ¿Qué mito le quitamos mañana?
 
 **Nota de seguridad para la descripción:** "Practica en un lugar cerrado, a baja velocidad y con equipo de protección."
 
