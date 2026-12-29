@@ -1,0 +1,223 @@
+{
+ "idioma": "es",
+ "titulo": "Lo despidieron y creó esta salsa",
+ "caption": "Esa salsa roja de tu mesa nació porque despidieron a su creador 😮🌶️ Y casi le quitan el nombre. Guárdalo y mándaselo a quien le pone salsa a todo. ¿Tú le pones salsa a todo? Sí o no 👇 Serie Cómo Empezaron #latinosenusa #hispanosenusa #emprendimiento #historiasdeexito #comidalatina #parati #fyp",
+ "portada": {
+  "etiqueta": "Cómo empezó",
+  "texto": "Lo despidieron y creó esta salsa",
+  "resalta": "despidieron",
+  "escena3d": {
+   "set": "fabrica",
+   "efecto": "fuego",
+   "camara": "acercar",
+   "cielo": "atardecer",
+   "pose": "señalando",
+   "letrero": "DESPEDIDO"
+  }
+ },
+ "escenas": [
+  {
+   "titulo": "LA SALSA DE TU MESA",
+   "texto": "Esa salsa roja de tu mesa nació porque despidieron a su creador.",
+   "voz": "Esa salsa roja de tu mesa nació porque despidieron a su creador.",
+   "emoji": "🌶️",
+   "escena3d": {
+    "set": "fabrica",
+    "efecto": "fuego",
+    "camara": "acercar",
+    "cielo": "atardecer",
+    "pose": "triste",
+    "letrero": "DESPEDIDO"
+   }
+  },
+  {
+   "titulo": "QUÉDATE AL FINAL",
+   "texto": "Al final te digo por qué se llama así.",
+   "voz": "Al final te digo por qué se llama así.",
+   "emoji": "🤫",
+   "escena3d": {
+    "set": "ciudad",
+    "camara": "paneo",
+    "cielo": "noche",
+    "pose": "señalando",
+    "letrero": "AL FINAL"
+   }
+  },
+  {
+   "titulo": "DE CIUDAD DE MÉXICO",
+   "texto": "José Luis Saavedra nació en Ciudad de México y llegó a Chicago.",
+   "voz": "José Luis Saavedra nació en Ciudad de México y llegó a Chicago.",
+   "emoji": "✈️",
+   "escena3d": {
+    "set": "mundo",
+    "camara": "orbita",
+    "cielo": "dia",
+    "pose": "caminando",
+    "letrero": "CHICAGO"
+   }
+  },
+  {
+   "titulo": "PIEZAS DE AVIÓN",
+   "texto": "En Los Ángeles trabajó en una fábrica de piezas de avión.",
+   "voz": "En Los Ángeles trabajó en una fábrica de piezas para aviones.",
+   "emoji": "🏭",
+   "escena3d": {
+    "set": "fabrica",
+    "camara": "paneo",
+    "cielo": "dia",
+    "pose": "trabajando",
+    "letrero": "TURNO"
+   }
+  },
+  {
+   "titulo": "SU SALSA CASERA",
+   "texto": "Llevaba su salsa casera al trabajo y a todos les encantaba.",
+   "voz": "Llevaba su salsa casera al trabajo, y a todos les encantaba.",
+   "emoji": "😋",
+   "escena3d": {
+    "set": "taller",
+    "efecto": "brillos",
+    "camara": "frente",
+    "cielo": "dia",
+    "pose": "celebrando",
+    "letrero": "SALSA"
+   }
+  },
+  {
+   "titulo": "LO DESPIDIERON",
+   "texto": "A finales de los sesenta lo despidieron. Y hablaba poco inglés.",
+   "voz": "A finales de los sesenta lo despidieron. Y hablaba poco inglés.",
+   "emoji": "😔",
+   "escena3d": {
+    "set": "oficina",
+    "efecto": "lluvia",
+    "camara": "alejar",
+    "cielo": "tormenta",
+    "pose": "triste",
+    "letrero": "SIN TRABAJO"
+   }
+  },
+  {
+   "titulo": "EMPEZÓ EN SU CASA",
+   "texto": "En 1971, con más de 40 años, abrió un tallercito en California.",
+   "voz": "En mil novecientos setenta y uno, con más de cuarenta años, abrió un tallercito en California.",
+   "emoji": "🏠",
+   "escena3d": {
+    "set": "casa",
+    "camara": "orbita",
+    "cielo": "atardecer",
+    "pose": "trabajando",
+    "letrero": "1971"
+   }
+  },
+  {
+   "titulo": "TIENDA POR TIENDA",
+   "texto": "Con su hijo, dejaba botellas en las tienditas de Los Ángeles.",
+   "voz": "Con su hijo, dejaba botellas en las tienditas de Los Ángeles.",
+   "emoji": "🚐",
+   "escena3d": {
+    "set": "tienda",
+    "camara": "paneo",
+    "cielo": "dia",
+    "pose": "caminando",
+    "letrero": "TIENDA X TIENDA"
+   }
+  },
+  {
+   "titulo": "TODA LA FAMILIA",
+   "texto": "Sus hijos etiquetaban botellas después de la tarea.",
+   "voz": "Sus hijos etiquetaban botellas después de la tarea.",
+   "emoji": "👨‍👩‍👧‍👦",
+   "escena3d": {
+    "set": "casa",
+    "camara": "acercar",
+    "cielo": "noche",
+    "pose": "pensando",
+    "letrero": "EN FAMILIA"
+   }
+  },
+  {
+   "titulo": "PERO MIRA ESTO",
+   "texto": "Pero mira esto: se llamaba Cuervo. Y una tequilera lo demandó.",
+   "voz": "Pero mira esto: se llamaba Cuervo, el apellido de su esposa. Y una tequilera lo demandó.",
+   "emoji": "⚖️",
+   "escena3d": {
+    "set": "banco",
+    "efecto": "lluvia",
+    "camara": "arriba",
+    "cielo": "tormenta",
+    "pose": "triste",
+    "letrero": "DEMANDA"
+   }
+  },
+  {
+   "titulo": "SE QUEDÓ SIN NOMBRE",
+   "texto": "Tuvo que dejar el nombre. Pero no se rindió.",
+   "voz": "Tuvo que dejar el nombre. Pero no se rindió.",
+   "emoji": "🔥",
+   "escena3d": {
+    "set": "grafica",
+    "direccion": "baja",
+    "camara": "acercar",
+    "cielo": "atardecer",
+    "pose": "pensando",
+    "letrero": "SIN NOMBRE"
+   }
+  },
+  {
+   "titulo": "HOY",
+   "texto": "Hoy hacen unas 200,000 botellas al día para unos 30 países.",
+   "voz": "Hoy hacen unas doscientas mil botellas al día, para unos treinta países.",
+   "emoji": "🌎",
+   "escena3d": {
+    "set": "mundo",
+    "efecto": "confeti",
+    "camara": "alejar",
+    "cielo": "dia",
+    "pose": "celebrando",
+    "letrero": "30 PAÍSES"
+   }
+  },
+  {
+   "titulo": "POR QUÉ SE LLAMA ASÍ",
+   "texto": "Tapatío: así le dicen a la gente de Guadalajara.",
+   "voz": "¿Y el nombre? Tapatío, como le dicen a la gente de Guadalajara, donde nacieron sus hijos.",
+   "emoji": "❤️",
+   "escena3d": {
+    "set": "escenario",
+    "efecto": "brillos",
+    "camara": "orbita",
+    "cielo": "noche",
+    "pose": "celebrando",
+    "letrero": "GUADALAJARA"
+   }
+  },
+  {
+   "titulo": "MÁNDASELO",
+   "texto": "Guárdalo y mándaselo a quien le pone salsa a todo.",
+   "voz": "Guárdalo y mándaselo a quien le pone salsa a todo.",
+   "emoji": "📤",
+   "escena3d": {
+    "set": "tienda",
+    "efecto": "confeti",
+    "camara": "frente",
+    "cielo": "atardecer",
+    "pose": "señalando",
+    "letrero": "GUÁRDALO"
+   }
+  },
+  {
+   "titulo": "¿SALSA A TODO?",
+   "texto": "¿Tú le pones salsa a todo? Sí o no. Y sígueme.",
+   "voz": "¿Tú le pones salsa a todo? Sí o no. Sígueme, y cuando veas esa salsa roja en tu mesa, acuérdate de él.",
+   "emoji": "💬",
+   "escena3d": {
+    "set": "ciudad",
+    "camara": "alejar",
+    "cielo": "atardecer",
+    "pose": "señalando",
+    "letrero": "¿SÍ O NO?"
+   }
+  }
+ ]
+}
