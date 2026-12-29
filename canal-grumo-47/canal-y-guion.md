@@ -36,16 +36,16 @@ Fuente: estudio de AIR Media-Tech y MilX con 300 canales monetizados, mayo 2025 
 
 ## 3. Guion del episodio 1: "¿Y si no durmieras durante 11 días?"
 
-Horizontal 16:9, entre 6 y 7 minutos con las pausas y los chistes visuales.
+Horizontal 16:9, unos 5 minutos: cerca de 4 de voz (520 palabras) y 1 de pausas y chistes visuales.
 
-### Gancho (0:00–0:25)
+### Gancho (0:00–0:20)
 [EN PANTALLA: contador gigante: 264:00:00. Grumo, derretido sobre una silla, sostiene un ojo abierto con los dedos.]
 **VERA:** En diciembre de 1963, un estudiante de 17 años decidió no dormir. No una noche. Once días. Doscientas sesenta y cuatro horas.
 **GRUMO:** ¿Esto lo probó alguien antes?
 **VERA:** Sí, 47. Te lo acabo de decir.
 **VERA:** Hoy vamos a ver qué le pasa al cerebro hora por hora. Y por qué el libro de los récords ya no quiere saber nada de esto.
 
-### Hora 17: parece que estás bien (0:25–1:25)
+### Hora 17: parece que estás bien (0:20–1:00)
 [EN PANTALLA: el contador corre hasta 17:00. Grumo, muy confiado, apila tazas.]
 **VERA:** Te levantaste a las seis de la mañana. Son las once de la noche. Llevas 17 horas despierto. Un día normal.
 **GRUMO:** Me siento perfecto.
@@ -56,7 +56,7 @@ Horizontal 16:9, entre 6 y 7 minutos con las pausas y los chistes visuales.
 **GRUMO:** O sea que una noche sin dormir…
 **VERA:** …y tu cerebro conduce como si hubiera ido a una fiesta. Sin la fiesta.
 
-### La cuenta que siempre se cobra (1:25–2:35)
+### La cuenta que siempre se cobra (1:00–1:55)
 [EN PANTALLA: entramos en la cabeza de Grumo. Una ciudad iluminada. Con cada luz caen bolitas azules que se acumulan.]
 **VERA:** ¿Por qué da sueño? Cuando tu cerebro gasta energía, entre las células se va acumulando una sustancia: la adenosina. Mientras más tiempo pasas despierto, más se junta. Es como una cuenta de restaurante que no para de crecer.
 **GRUMO:** ¿Y si pago con café?
@@ -65,7 +65,7 @@ Horizontal 16:9, entre 6 y 7 minutos con las pausas y los chistes visuales.
 [Los granos de café se levantan. Las bolitas se sientan todas a la vez. Grumo cae de cara.]
 **VERA:** El café no paga la cuenta. Solo esconde el recibo.
 
-### Día 3: el cuerpo aguanta, la mente no (2:35–3:45)
+### Día 3: el cuerpo aguanta, la mente no (1:55–2:45)
 [EN PANTALLA: contador 72:00. Grumo guarda sus zapatos en el refrigerador.]
 **VERA:** El estudiante se llamaba Randy Gardner. Dos amigos se turnaban para mantenerlo despierto. Después se sumaron un investigador del sueño, William Dement, y un médico de la Marina, John Ross.
 **VERA:** Alrededor del tercer día llegaron las náuseas y los fallos de memoria.
@@ -75,13 +75,13 @@ Horizontal 16:9, entre 6 y 7 minutos con las pausas y los chistes visuales.
 **GRUMO:** ¡Yo NO estoy irritable!
 **VERA:** Anotado, 47.
 
-### Día 11: despierto, pero no del todo (3:45–4:45)
+### Día 11: despierto, pero no del todo (2:45–3:30)
 [EN PANTALLA: contador de 72 a 264. El laboratorio se ondula y los colores se apagan. Grumo es un charco con visor.]
 **VERA:** Hora 264. Once días. Randy seguía despierto, pero los investigadores describieron que su mente apenas funcionaba. Años después, él comparó sus fallos de memoria con un principio de alzhéimer.
 **VERA:** Aquí está lo importante. Estar despierto no es un botón de encendido y apagado. Puedes tener los ojos abiertos y, aun así, no estar pensando bien.
 **GRUMO:** Eso explica las reuniones del lunes.
 
-### ¿Cuánto durmió después? (4:45–5:35)
+### ¿Cuánto durmió después? (3:30–4:05)
 [EN PANTALLA: tres puertas: "14 HORAS", "3 DÍAS", "11 DÍAS".]
 **VERA:** Después de once días sin dormir, ¿cuánto crees que durmió? ¿Catorce horas? ¿Tres días? ¿Once?
 **GRUMO:** ¡Once! ¡Yo pagaría la cuenta completa!
@@ -89,12 +89,12 @@ Horizontal 16:9, entre 6 y 7 minutos con las pausas y los chistes visuales.
 **VERA:** Poco más de catorce horas. Al despertar, dijo que se sentía aturdido, pero no más que cualquier persona normal.
 **GRUMO:** ¿Entonces no pasa nada?
 
-### El giro (5:35–6:20)
+### El giro (4:05–4:40)
 [EN PANTALLA: la luz baja. Calendario que avanza varias décadas.]
 **VERA:** Eso parecía. Pero décadas más tarde, Randy sufrió un insomnio severo. Él estaba convencido de que fue por el experimento. La ciencia no puede confirmarlo: es un solo caso, y mucha gente tiene insomnio sin haber hecho nada parecido.
 **VERA:** Y el libro Guinness dejó de seguir este récord por los riesgos para la salud. Así que no lo intentes. Ni siquiera hay premio.
 
-### Cierre (6:20–6:50)
+### Cierre (4:40–5:00)
 [EN PANTALLA: Grumo apaga la luz y se mete en un frasco con almohada.]
 **VERA:** Cada noche que duermes, pagas la cuenta. No es tiempo perdido. Es mantenimiento.
 **GRUMO:** Doctora… ¿el becario 46 también probó esto?
@@ -107,7 +107,7 @@ Horizontal 16:9, entre 6 y 7 minutos con las pausas y los chistes visuales.
 - **Título:** ¿Y si no durmieras durante 11 días?
 - **Miniatura:** Grumo derritiéndose, con un ojo sostenido por los dedos. Texto: **"HORA 264"**
 - **Descripción:** Un estudiante pasó 264 horas despierto en 1963. Esto es lo que le pasa a tu cerebro cuando no duermes, explicado por la Doctora Vera y su becario 47. Contenido educativo; no sustituye el consejo médico. No intentes este experimento.
-- **Capítulos:** 00:00 Once días sin dormir · 00:25 Hora 17 · 01:25 El truco del café · 02:35 Día 3 · 03:45 Día 11 · 04:45 ¿Cuánto durmió? · 05:35 El giro (ajustar al montaje final)
+- **Capítulos:** 00:00 Once días sin dormir · 00:20 Hora 17 · 01:00 El truco del café · 01:55 Día 3 · 02:45 Día 11 · 03:30 ¿Cuánto durmió? · 04:05 El giro (ajustar al montaje final)
 
 **Shorts que salen de este episodio**
 1. "El café no te quita el sueño, solo esconde el recibo."
