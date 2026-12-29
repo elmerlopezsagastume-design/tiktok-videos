@@ -87,3 +87,7 @@
 - Hashtags: #mipais (143 mil publicaciones) y #cultura (3 millones) + los de comunidad (#latinosenusa #hispanosenusa #parati #fyp). #vidadiaria sirve si el video es de un día completo.
 - NO usar el sonido sugerido por TikTok ("original sound - reencuentrotv", es de otra cuenta), ni marchas, banderas o política, que salen en algunos ejemplos de la tendencia. Duración de 61 a 75 s, nunca 15 s.
 - En los días de COMUNIDAD que siguen, el video de las 21:52 también es de esta serie; el de las 19:52 sigue siendo emocional. Si retiene bien, se hace más.
+
+## Aprendido 2026-12-28 (corrida 21:52, primer día explicativo)
+- Explicativos de hoy (datos con ~2 h de retraso): huerto 245 vistas/4.4 s, carrito 244/3.2 s, tortillas 154/2.8 s (el peor: el gancho de receta no detiene), banco 90/6.4 s (mejor promedio y 1% completas), repisa 58/4.0 s. Cero compartidos. Comunidad de ayer: Año Nuevo lejos 249/5.8 s con 2.3% completas (la mejor tasa completa de la semana), lejos de casa 258/7.3 s.
+- Lectura: lo emocional de comunidad sigue reteniendo más que "Hazlo en casa"; dentro de lo explicativo, el banco (proyecto con medida exacta y "que no cojee") retuvo mejor que receta o carrito. "Mi país" de las 19:52 aún sin datos. Mañana (comunidad): ganchos de situación que se vive HOY y fechas (Año Nuevo), y en el 21:52 "Mi país" con detalles por hora del día (formato "domingo en mi país").

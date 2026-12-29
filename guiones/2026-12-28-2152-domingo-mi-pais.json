@@ -1,0 +1,230 @@
+{
+ "idioma": "es",
+ "titulo": "Un domingo en mi país: 3 detalles",
+ "caption": "Un domingo en mi país tiene 3 detalles que aquí nadie entiende… el tercero duele 🥹 Guárdalo y mándaselo a tu familia. ¿De qué país eres? 👇 Serie Mi país #mipais #cultura #vidadiaria #latinosenusa #hispanosenusa #parati #fyp",
+ "portada": {
+  "etiqueta": "Mi país",
+  "texto": "Un domingo en mi país",
+  "resalta": "domingo",
+  "escena3d": {
+   "set": "casa",
+   "efecto": "brillos",
+   "cielo": "atardecer",
+   "pose": "celebrando",
+   "camara": "frente",
+   "letrero": "DOMINGO",
+   "variante": 4
+  }
+ },
+ "escenas": [
+  {
+   "titulo": "UN DOMINGO EN MI PAÍS",
+   "texto": "Un domingo en mi país tiene 3 detalles que aquí nadie entiende.",
+   "voz": "Un domingo en mi país tiene tres detalles que aquí nadie entiende.",
+   "emoji": "☀️",
+   "escena3d": {
+    "set": "ciudad",
+    "efecto": "brillos",
+    "cielo": "dia",
+    "pose": "señalando",
+    "camara": "acercar",
+    "letrero": "DOMINGO"
+   }
+  },
+  {
+   "titulo": "EL TERCERO DUELE",
+   "texto": "El tercero llega a la hora del almuerzo. Y duele.",
+   "voz": "El tercero llega a la hora del almuerzo, y duele.",
+   "emoji": "💔",
+   "escena3d": {
+    "set": "casa",
+    "cielo": "noche",
+    "pose": "triste",
+    "camara": "orbita",
+    "letrero": "AL FINAL",
+    "variante": 1
+   }
+  },
+  {
+   "titulo": "DETALLE 1",
+   "texto": "Siete de la mañana: el vecino ya puso música a todo volumen.",
+   "voz": "Detalle uno. Siete de la mañana, y el vecino ya puso música a todo volumen.",
+   "emoji": "🎶",
+   "escena3d": {
+    "set": "casa",
+    "cielo": "dia",
+    "pose": "caminando",
+    "camara": "paneo",
+    "letrero": "7:00 AM",
+    "variante": 2
+   }
+  },
+  {
+   "titulo": "Y NADIE SE QUEJA",
+   "texto": "Y nadie se queja: medio barrio termina cantando.",
+   "voz": "Y nadie se queja: medio barrio termina cantando.",
+   "emoji": "🎤",
+   "escena3d": {
+    "set": "escenario",
+    "efecto": "confeti",
+    "cielo": "dia",
+    "pose": "celebrando",
+    "camara": "frente",
+    "letrero": "MÚSICA"
+   }
+  },
+  {
+   "titulo": "AQUÍ, SILENCIO",
+   "texto": "Aquí subes un poquito el volumen y el vecino ya tocó la puerta.",
+   "voz": "Aquí subes un poquito el volumen y el vecino ya tocó la puerta.",
+   "emoji": "🤫",
+   "escena3d": {
+    "set": "casa",
+    "cielo": "noche",
+    "pose": "pensando",
+    "camara": "acercar",
+    "letrero": "SHHH",
+    "variante": 3
+   }
+  },
+  {
+   "titulo": "DETALLE 2",
+   "texto": "Diez de la mañana: pasa el señor gritando por la calle.",
+   "voz": "Detalle dos. Diez de la mañana: pasa el señor gritando por la calle.",
+   "emoji": "📣",
+   "escena3d": {
+    "set": "ciudad",
+    "cielo": "dia",
+    "pose": "caminando",
+    "camara": "alejar",
+    "letrero": "10:00 AM"
+   }
+  },
+  {
+   "titulo": "¡TAMALES! ¡ELOTES!",
+   "texto": "Tamales, elotes, helados. Y tú sales corriendo con las monedas.",
+   "voz": "¡Tamales, elotes, helados! Y sales corriendo con las monedas.",
+   "emoji": "🌽",
+   "escena3d": {
+    "set": "tienda",
+    "efecto": "monedas",
+    "cielo": "dia",
+    "pose": "señalando",
+    "camara": "orbita",
+    "letrero": "¡TAMALES!",
+    "variante": 2
+   }
+  },
+  {
+   "titulo": "AQUÍ, EN EL CELULAR",
+   "texto": "Aquí pides comida en el celular y la dejan en la puerta.",
+   "voz": "Aquí pides comida en el celular y te la dejan en la puerta.",
+   "emoji": "📱",
+   "escena3d": {
+    "set": "ciudad",
+    "cielo": "noche",
+    "pose": "parado",
+    "camara": "frente",
+    "letrero": "PEDIDO"
+   }
+  },
+  {
+   "titulo": "PERO MIRA ESTO",
+   "texto": "Pero ni la música ni los tamales son lo que más duele.",
+   "voz": "Pero mira esto: ni la música ni los tamales son lo que más duele.",
+   "emoji": "👀",
+   "escena3d": {
+    "set": "mundo",
+    "cielo": "noche",
+    "pose": "pensando",
+    "camara": "acercar",
+    "letrero": "PERO..."
+   }
+  },
+  {
+   "titulo": "DETALLE 3",
+   "texto": "Una de la tarde: el almuerzo del domingo con toda la familia.",
+   "voz": "Detalle tres. Una de la tarde: el almuerzo del domingo con toda la familia.",
+   "emoji": "🍲",
+   "escena3d": {
+    "set": "casa",
+    "cielo": "atardecer",
+    "pose": "celebrando",
+    "camara": "alejar",
+    "letrero": "1:00 PM",
+    "variante": 4
+   }
+  },
+  {
+   "titulo": "SILLAS PRESTADAS",
+   "texto": "Abuelos, tíos, primos, sillas prestadas y nadie se va temprano.",
+   "voz": "Abuelos, tíos, primos, sillas prestadas, y nadie se va temprano.",
+   "emoji": "🪑",
+   "escena3d": {
+    "set": "casa",
+    "efecto": "brillos",
+    "cielo": "atardecer",
+    "pose": "celebrando",
+    "camara": "orbita",
+    "letrero": "TODOS",
+    "variante": 5
+   }
+  },
+  {
+   "titulo": "AQUÍ, DOBLE TURNO",
+   "texto": "Aquí el domingo es para lavar ropa o trabajar doble turno.",
+   "voz": "Aquí el domingo es para lavar ropa o trabajar doble turno.",
+   "emoji": "🧺",
+   "escena3d": {
+    "set": "fabrica",
+    "cielo": "dia",
+    "pose": "trabajando",
+    "camara": "paneo",
+    "letrero": "DOBLE TURNO"
+   }
+  },
+  {
+   "titulo": "UN SOLO PLATO",
+   "texto": "Y almuerzas solo, viendo en el celular la foto de la mesa llena.",
+   "voz": "Y almuerzas solo, viendo en el celular la foto de la mesa llena.",
+   "emoji": "🥹",
+   "escena3d": {
+    "set": "casa",
+    "efecto": "lluvia",
+    "cielo": "tormenta",
+    "pose": "triste",
+    "camara": "acercar",
+    "letrero": "1 PLATO",
+    "variante": 1
+   }
+  },
+  {
+   "titulo": "ESTE DOMINGO, LLÁMALOS",
+   "texto": "Este domingo pon el celular en la mesa y almuerza con ellos.",
+   "voz": "Este domingo, pon el celular en la mesa y almuerza con ellos.",
+   "emoji": "📞",
+   "escena3d": {
+    "set": "mundo",
+    "efecto": "brillos",
+    "cielo": "atardecer",
+    "pose": "celebrando",
+    "camara": "orbita",
+    "letrero": "LLÁMALOS"
+   }
+  },
+  {
+   "titulo": "¿DE QUÉ PAÍS ERES?",
+   "texto": "Guárdalo y mándaselo a tu familia. ¿De qué país eres?",
+   "voz": "Guárdalo, mándaselo a tu familia y dime: ¿de qué país eres? Sígueme, porque un domingo en mi país tiene detalles que aquí nadie entiende.",
+   "emoji": "💬",
+   "escena3d": {
+    "set": "ciudad",
+    "efecto": "confeti",
+    "cielo": "atardecer",
+    "pose": "señalando",
+    "camara": "frente",
+    "letrero": "¿TU PAÍS?"
+   }
+  }
+ ]
+}
