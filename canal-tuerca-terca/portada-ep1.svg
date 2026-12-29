@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" width="1080" height="1920" font-family="DejaVu Sans" font-weight="bold" text-anchor="middle">
+<defs><radialGradient id="b" cx=".5" cy=".62" r=".7"><stop offset="0" stop-color="#26406e"/><stop offset="1" stop-color="#090f20"/></radialGradient>
+<linearGradient id="m" x2="1" y2="1"><stop offset="0" stop-color="#ffd169"/><stop offset=".5" stop-color="#f29a1f"/><stop offset="1" stop-color="#b85c08"/></linearGradient></defs>
+<rect width="1080" height="1920" fill="url(#b)"/>
+<text x="540" y="290" font-size="72" fill="#fff">El freno delantero</text>
+<text x="540" y="500" font-size="230" fill="#ff3b30">NO</text>
+<text x="540" y="620" font-size="84" fill="#fff">te tumba</text>
+<ellipse cx="540" cy="1585" rx="330" ry="38" fill="#000" opacity=".45"/>
+<g stroke="#17110a" stroke-linecap="round" fill="none"><g stroke-width="38"><path d="M445 1430v135h-50M635 1430v135h50M265 1150L160 1270L245 1345M815 1150L925 1070L905 930"/></g></g>
+<path d="M540 760L840 933V1280L540 1453L240 1280V933Z" fill="url(#m)" stroke="#17110a" stroke-width="18" stroke-linejoin="round"/>
+<path d="M540 800L805 953V1035L540 882L275 1035V953Z" fill="#fff" opacity=".28"/>
+<circle cx="540" cy="1080" r="168" fill="#8a4306" stroke="#17110a" stroke-width="14"/><circle cx="540" cy="1080" r="140" fill="#fff"/>
+<circle cx="540" cy="1095" r="76" fill="#1f9d74"/><circle cx="540" cy="1095" r="42" fill="#07130f"/><circle cx="565" cy="1067" r="19" fill="#fff"/>
+<path d="M392 1010A168 168 0 0 1 688 1010Z" fill="#e08a17" stroke="#17110a" stroke-width="13" stroke-linejoin="round"/>
+<path d="M365 925L540 985L715 925" stroke="#17110a" stroke-width="38" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M425 1335Q540 1265 655 1335" stroke="#17110a" stroke-width="22" fill="none" stroke-linecap="round"/>
+<g fill="#f2f2f2" stroke="#17110a" stroke-width="12"><circle cx="250" cy="1350" r="46"/><circle cx="903" cy="915" r="50"/><rect x="884" y="780" width="38" height="112" rx="19"/></g>
+<rect x="190" y="1650" width="700" height="150" rx="24" fill="#ffd21f"/><text font-size="50" fill="#111"><tspan x="540" y="1712">esto es lo que</tspan><tspan x="540" y="1772">hace de verdad</tspan></text>
+</svg>
