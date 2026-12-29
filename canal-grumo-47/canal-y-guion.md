@@ -32,7 +32,11 @@ Fuente: estudio de AIR Media-Tech y MilX con 300 canales monetizados, mayo 2025 
 
 **Misterio de fondo:** ¿dónde están los otros 46? *Respuesta, para la temporada 2: todos son Grumo. Cada vez que se recompone, pierde la memoria y le dan un gafete nuevo.* Se da una pista pequeña en cada episodio.
 
-**Público:** jóvenes y adultos. No es contenido para niños.
+**Público:** hispanohablantes de 18 a 34 años, con el guion pensado para alguien de 25 a 34 que trabaja, duerme poco y mira YouTube para entretenerse aprendiendo. Prioridad: hispanos en EE. UU. y México. No es contenido para niños.
+
+- **Por qué esa edad:** estimaciones de terceros ponen entre 65% y 75% del público de Kurzgesagt (ciencia animada) en 18 a 34 años. No son datos oficiales de YouTube.
+- **Cómo se nota en el guion:** ejemplos de trabajo, café, cuentas y manejo; humor seco; nada de tono escolar.
+- **Cuándo ajustarlo:** tras 5 videos, mirar en YouTube Studio la edad y el país reales.
 
 ## 3. Guion del episodio 1: "¿Y si no durmieras durante 11 días?"
 
