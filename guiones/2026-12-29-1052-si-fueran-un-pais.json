@@ -1,0 +1,211 @@
+{
+ "idioma": "es",
+ "titulo": "Si los latinos en USA fueran un país",
+ "caption": "Si los latinos en USA fueran un país, ¿en qué lugar del mundo quedarían? 🌎 El dato final casi nadie lo sabe. Guárdalo y mándaselo a ese latino que trabaja duro. ¿De qué país eres? 👇 Serie ¿Sabías que...? #latinosenusa #hispanosenusa #latinos #sabiasque #orgullolatino #parati #fyp",
+ "portada": {
+  "etiqueta": "¿Sabías que...?",
+  "texto": "Si los latinos fueran un país",
+  "resalta": "un país",
+  "escena3d": {
+   "set": "mundo",
+   "efecto": "brillos",
+   "camara": "orbita",
+   "cielo": "noche",
+   "pose": "señalando",
+   "letrero": "¿#?"
+  }
+ },
+ "escenas": [
+  {
+   "titulo": "SI FUERAN UN PAÍS",
+   "texto": "Si los latinos en USA fueran un país, ¿en qué lugar quedarían?",
+   "voz": "Si los latinos en Estados Unidos fueran un país, ¿en qué lugar del mundo quedarían?",
+   "emoji": "🌎",
+   "escena3d": {
+    "set": "mundo",
+    "efecto": "brillos",
+    "camara": "acercar",
+    "cielo": "noche",
+    "pose": "pensando",
+    "letrero": "¿#?"
+   }
+  },
+  {
+   "titulo": "QUÉDATE AL FINAL",
+   "texto": "Al final te digo el lugar. Casi nadie le atina.",
+   "voz": "Al final te digo el lugar. Casi nadie le atina.",
+   "emoji": "🤫",
+   "escena3d": {
+    "set": "ciudad",
+    "camara": "paneo",
+    "cielo": "noche",
+    "pose": "señalando",
+    "letrero": "AL FINAL"
+   }
+  },
+  {
+   "titulo": "68 MILLONES",
+   "texto": "68 millones de latinos: una de cada cinco personas del país.",
+   "voz": "Primero: en Estados Unidos viven sesenta y ocho millones de latinos. Una de cada cinco personas.",
+   "emoji": "👥",
+   "escena3d": {
+    "set": "ciudad",
+    "camara": "arriba",
+    "cielo": "dia",
+    "pose": "caminando",
+    "letrero": "68 MILLONES"
+   }
+  },
+  {
+   "titulo": "UNA COMUNIDAD JOVEN",
+   "texto": "La mitad de los latinos tiene 31 años o menos.",
+   "voz": "Y somos jóvenes: la mitad de los latinos tiene treinta y un años o menos.",
+   "emoji": "💪",
+   "escena3d": {
+    "set": "casa",
+    "camara": "frente",
+    "cielo": "atardecer",
+    "pose": "celebrando",
+    "letrero": "31 AÑOS"
+   }
+  },
+  {
+   "titulo": "35 MILLONES TRABAJANDO",
+   "texto": "Más de 35 millones de latinos trabajan o buscan trabajo.",
+   "voz": "Más de treinta y cinco millones de latinos trabajan o buscan trabajo.",
+   "emoji": "👷",
+   "escena3d": {
+    "set": "taller",
+    "camara": "acercar",
+    "cielo": "dia",
+    "pose": "trabajando",
+    "letrero": "35 MILLONES"
+   }
+  },
+  {
+   "titulo": "CASI 50% MÁS",
+   "texto": "Desde 2010, esa cifra creció casi 50%.",
+   "voz": "Y desde dos mil diez, esa cifra creció casi cincuenta por ciento.",
+   "emoji": "📈",
+   "escena3d": {
+    "set": "grafica",
+    "direccion": "sube",
+    "camara": "orbita",
+    "cielo": "dia",
+    "pose": "señalando",
+    "letrero": "+46%"
+   }
+  },
+  {
+   "titulo": "SALSA CONTRA KÉTCHUP",
+   "texto": "En los noventa, la salsa ya vendía más que el kétchup.",
+   "voz": "¿Y la comida? En los noventa, la salsa ya vendía más que el kétchup.",
+   "emoji": "🌶️",
+   "escena3d": {
+    "set": "tienda",
+    "efecto": "brillos",
+    "camara": "paneo",
+    "cielo": "atardecer",
+    "pose": "celebrando",
+    "letrero": "SALSA"
+   }
+  },
+  {
+   "titulo": "PERO MIRA ESTO",
+   "texto": "Lo que sorprende no es cuántos somos. Es lo que producimos.",
+   "voz": "Pero mira esto: lo sorprendente no es cuántos somos, sino lo que producimos.",
+   "emoji": "😮",
+   "escena3d": {
+    "set": "fabrica",
+    "camara": "arriba",
+    "cielo": "noche",
+    "pose": "pensando",
+    "letrero": "PERO..."
+   }
+  },
+  {
+   "titulo": "CRECE MÁS RÁPIDO",
+   "texto": "En 2024 la economía latina creció 6.4%. La del resto, 2.4%.",
+   "voz": "En dos mil veinticuatro, la economía latina creció seis punto cuatro por ciento. La del resto, dos punto cuatro.",
+   "emoji": "🚀",
+   "escena3d": {
+    "set": "grafica",
+    "direccion": "sube",
+    "efecto": "brillos",
+    "camara": "acercar",
+    "cielo": "atardecer",
+    "pose": "celebrando",
+    "letrero": "6.4%"
+   }
+  },
+  {
+   "titulo": "$4.4 BILLONES",
+   "texto": "En total: $4.4 billones al año. Millones de millones.",
+   "voz": "En total, los latinos producen cuatro punto cuatro billones de dólares al año. O sea, millones de millones.",
+   "emoji": "💵",
+   "escena3d": {
+    "set": "dinero",
+    "efecto": "billetes",
+    "camara": "alejar",
+    "cielo": "dia",
+    "pose": "celebrando",
+    "letrero": "$4.4 BILLONES"
+   }
+  },
+  {
+   "titulo": "EL LUGAR NÚMERO 4",
+   "texto": "Si fueran un país, serían la cuarta economía del mundo.",
+   "voz": "Si fueran un país, serían la cuarta economía más grande del mundo.",
+   "emoji": "🏆",
+   "escena3d": {
+    "set": "mundo",
+    "efecto": "confeti",
+    "camara": "orbita",
+    "cielo": "atardecer",
+    "pose": "celebrando",
+    "letrero": "#4"
+   }
+  },
+  {
+   "titulo": "MÁS QUE JAPÓN",
+   "texto": "Por encima de Japón, India y el Reino Unido.",
+   "voz": "Por encima de Japón, de India y del Reino Unido.",
+   "emoji": "🥇",
+   "escena3d": {
+    "set": "escenario",
+    "efecto": "confeti",
+    "camara": "frente",
+    "cielo": "noche",
+    "pose": "celebrando",
+    "letrero": "#4"
+   }
+  },
+  {
+   "titulo": "MÁNDASELO",
+   "texto": "Guárdalo y mándaselo a ese latino que trabaja duro.",
+   "voz": "Guárdalo y mándaselo a ese latino que trabaja duro.",
+   "emoji": "📤",
+   "escena3d": {
+    "set": "casa",
+    "efecto": "brillos",
+    "camara": "acercar",
+    "cielo": "noche",
+    "pose": "señalando",
+    "letrero": "GUÁRDALO"
+   }
+  },
+  {
+   "titulo": "¿DE QUÉ PAÍS ERES?",
+   "texto": "Si fuéramos un país, seríamos el número 4. ¿De dónde eres?",
+   "voz": "Ya sabes: si fuéramos un país, seríamos el número cuatro. ¿De qué país eres? Sígueme.",
+   "emoji": "💬",
+   "escena3d": {
+    "set": "mundo",
+    "camara": "alejar",
+    "cielo": "atardecer",
+    "pose": "señalando",
+    "letrero": "¿DE DÓNDE ERES?"
+   }
+  }
+ ]
+}
