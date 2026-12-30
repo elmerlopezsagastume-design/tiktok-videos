@@ -1,0 +1,310 @@
+{
+ "idioma": "es",
+ "voz_neural": "es-US-AlonsoNeural",
+ "velocidad": "+8%",
+ "titulo": "Cuando la fiesta empieza a las 8",
+ "caption": "La fiesta empieza a las 8… y tú llegaste a las 8 😅 Mándaselo al que siempre llega tarde y guárdalo para mañana. ¿Te ha pasado? Sí o no 👇 Serie Puro humor #humor #comedia #humorlatino #latinosenusa #añonuevo #parati #fyp",
+ "portada": {
+  "etiqueta": "Cuando...",
+  "texto": "La fiesta empieza a las 8",
+  "resalta": "las 8",
+  "escena3d": {
+   "set": "casa",
+   "cielo": "noche",
+   "efecto": "confeti",
+   "pose": "sorprendido",
+   "camara": "frente",
+   "letrero": "8:00 PM",
+   "persona": {
+    "ropa": 9323693,
+    "pant": 2042436,
+    "piel": 13010498,
+    "pelo": "pelo"
+   }
+  }
+ },
+ "escenas": [
+  {
+   "titulo": "EMPIEZA A LAS 8",
+   "texto": "La fiesta empieza a las 8. Llegaste a las 8. Error.",
+   "voz": "La fiesta empieza a las ocho. Llegaste a las ocho. Error.",
+   "emoji": "😅",
+   "escena3d": {
+    "set": "casa",
+    "cielo": "noche",
+    "pose": "sorprendido",
+    "camara": "acercar",
+    "letrero": "8:00 PM",
+    "personas": 1,
+    "persona": {
+     "ropa": 9323693,
+     "pant": 2042436,
+     "piel": 13010498,
+     "pelo": "pelo"
+    }
+   }
+  },
+  {
+   "titulo": "Y A LAS 12...",
+   "texto": "Y fíjate quién llega a las 12 en punto.",
+   "voz": "Y fíjate quién llega a las doce en punto.",
+   "emoji": "🕛",
+   "escena3d": {
+    "set": "ciudad",
+    "cielo": "noche",
+    "pose": "pensando",
+    "camara": "orbita",
+    "letrero": "12:00",
+    "persona": {
+     "ropa": 9323693,
+     "pant": 2042436,
+     "piel": 13010498,
+     "pelo": "pelo"
+    }
+   }
+  },
+  {
+   "titulo": "¿TAN TEMPRANO?",
+   "texto": "Te abre la tía en pantuflas: '¿Tan temprano, mijo?'",
+   "voz": "Te abre la tía en pantuflas: ¿Tan temprano, mijo?",
+   "emoji": "🥿",
+   "escena3d": {
+    "set": "casa",
+    "cielo": "atardecer",
+    "pose": "triste",
+    "camara": "frente",
+    "letrero": "8:05 PM",
+    "variante": 2,
+    "persona": {
+     "ropa": 9323693,
+     "pant": 2042436,
+     "piel": 13010498,
+     "pelo": "pelo"
+    }
+   }
+  },
+  {
+   "titulo": "DE INVITADO A EMPLEADO",
+   "texto": "Llegaste de invitado. A los 5 minutos ya eres empleado.",
+   "voz": "Llegaste de invitado. A los cinco minutos ya eres empleado.",
+   "emoji": "🪑",
+   "escena3d": {
+    "set": "casa",
+    "cielo": "noche",
+    "pose": "trabajando",
+    "camara": "paneo",
+    "letrero": "SILLAS",
+    "variante": 3,
+    "persona": {
+     "ropa": 9323693,
+     "pant": 2042436,
+     "piel": 13010498,
+     "pelo": "pelo"
+    }
+   }
+  },
+  {
+   "titulo": "¿Y LA NOVIA?",
+   "texto": "9:00. Llega el tío: '¿Y la novia?'",
+   "voz": "Nueve. Llega el tío y suelta: ¿Y la novia?",
+   "emoji": "🙄",
+   "escena3d": {
+    "set": "casa",
+    "cielo": "noche",
+    "pose": "pensando",
+    "camara": "frente",
+    "letrero": "9:00 PM",
+    "personas": 2,
+    "variante": 4,
+    "persona": {
+     "ropa": 9323693,
+     "pant": 2042436,
+     "piel": 13010498,
+     "pelo": "pelo"
+    }
+   }
+  },
+  {
+   "titulo": "TRES AÑOS PREGUNTANDO",
+   "texto": "Tú llevas 3 años soltero. Él, 3 años preguntando.",
+   "voz": "Tú llevas tres años soltero. Él, tres años preguntando.",
+   "emoji": "😐",
+   "escena3d": {
+    "set": "casa",
+    "cielo": "noche",
+    "pose": "triste",
+    "camara": "primerplano",
+    "letrero": "3 AÑOS",
+    "personas": 1,
+    "variante": 4,
+    "persona": {
+     "ropa": 9323693,
+     "pant": 2042436,
+     "piel": 13010498,
+     "pelo": "pelo"
+    }
+   }
+  },
+  {
+   "titulo": "YA MERO COMEMOS",
+   "texto": "Alguien grita: 'Ya mero comemos'. Traducción: dos horas más.",
+   "voz": "Alguien grita: ¡ya mero comemos! Traducción: dos horas más.",
+   "emoji": "⏳",
+   "escena3d": {
+    "set": "casa",
+    "cielo": "noche",
+    "pose": "hablando",
+    "camara": "orbita",
+    "letrero": "9:30 PM",
+    "variante": 5,
+    "persona": {
+     "ropa": 9323693,
+     "pant": 2042436,
+     "piel": 13010498,
+     "pelo": "pelo"
+    }
+   }
+  },
+  {
+   "titulo": "LLEGAN TODOS JUNTOS",
+   "texto": "Pero mira esto: a las 10:30 llegan todos. Juntos.",
+   "voz": "Pero mira esto: a las diez y media llegan todos. Juntos.",
+   "emoji": "🚗",
+   "escena3d": {
+    "set": "ciudad",
+    "cielo": "noche",
+    "pose": "sorprendido",
+    "camara": "alejar",
+    "letrero": "10:30 PM",
+    "efecto": "brillos",
+    "persona": {
+     "ropa": 9323693,
+     "pant": 2042436,
+     "piel": 13010498,
+     "pelo": "pelo"
+    }
+   }
+  },
+  {
+   "titulo": "¿Y TÚ TAN TEMPRANO?",
+   "texto": "Y todos te dicen: '¿Y tú por qué tan temprano?'",
+   "voz": "Y todos te dicen: ¿Y tú por qué tan temprano?",
+   "emoji": "🤦",
+   "escena3d": {
+    "set": "casa",
+    "cielo": "noche",
+    "pose": "señalando",
+    "camara": "arriba",
+    "letrero": "10:31 PM",
+    "variante": 6,
+    "persona": {
+     "ropa": 9323693,
+     "pant": 2042436,
+     "piel": 13010498,
+     "pelo": "pelo"
+    }
+   }
+  },
+  {
+   "titulo": "TAMALES PARA 30",
+   "texto": "Tamales para 30. Llegan 50. Y sobran. Nadie sabe cómo.",
+   "voz": "Tamales para treinta. Llegan cincuenta. Y sobran. Nadie sabe cómo.",
+   "emoji": "🫔",
+   "escena3d": {
+    "set": "casa",
+    "cielo": "noche",
+    "pose": "riendo",
+    "camara": "acercar",
+    "letrero": "11:00 PM",
+    "efecto": "brillos",
+    "variante": 7,
+    "persona": {
+     "ropa": 9323693,
+     "pant": 2042436,
+     "piel": 13010498,
+     "pelo": "pelo"
+    }
+   }
+  },
+  {
+   "titulo": "¿Y A LAS 12?",
+   "texto": "¿Y quién llega a las 12 en punto? El que traía el hielo.",
+   "voz": "¿Y quién llega a las doce en punto? El que traía el hielo.",
+   "emoji": "🧊",
+   "escena3d": {
+    "set": "ciudad",
+    "cielo": "noche",
+    "pose": "sorprendido",
+    "camara": "frente",
+    "letrero": "12:00",
+    "efecto": "confeti",
+    "persona": {
+     "ropa": 9323693,
+     "pant": 2042436,
+     "piel": 13010498,
+     "pelo": "pelo"
+    }
+   }
+  },
+  {
+   "titulo": "BRINDIS CON SODA TIBIA",
+   "texto": "Feliz año. Brindamos con soda tibia.",
+   "voz": "Feliz año. Brindamos con soda tibia.",
+   "emoji": "🥤",
+   "escena3d": {
+    "set": "casa",
+    "cielo": "noche",
+    "pose": "riendo",
+    "camara": "orbita",
+    "letrero": "FELIZ AÑO",
+    "efecto": "confeti",
+    "variante": 9,
+    "persona": {
+     "ropa": 9323693,
+     "pant": 2042436,
+     "piel": 13010498,
+     "pelo": "pelo"
+    }
+   }
+  },
+  {
+   "titulo": "¿TE HA PASADO?",
+   "texto": "¿Te ha pasado? Sí o no. Mándaselo al que siempre llega tarde.",
+   "voz": "¿Te ha pasado? Sí o no. Mándaselo al que siempre llega tarde.",
+   "emoji": "👇",
+   "escena3d": {
+    "set": "ciudad",
+    "cielo": "noche",
+    "pose": "señalando",
+    "camara": "acercar",
+    "letrero": "SÍ O NO",
+    "persona": {
+     "ropa": 9323693,
+     "pant": 2042436,
+     "piel": 13010498,
+     "pelo": "pelo"
+    }
+   }
+  },
+  {
+   "titulo": "¿Y EL OTRO AÑO?",
+   "texto": "Sígueme. ¿Y el próximo año a qué hora llegas? A las 8. Error.",
+   "voz": "Sígueme. ¿Y el próximo año, a qué hora llegas? A las ocho. Error.",
+   "emoji": "😅",
+   "escena3d": {
+    "set": "casa",
+    "cielo": "noche",
+    "pose": "sorprendido",
+    "camara": "alejar",
+    "letrero": "8:00 PM",
+    "personas": 1,
+    "persona": {
+     "ropa": 9323693,
+     "pant": 2042436,
+     "piel": 13010498,
+     "pelo": "pelo"
+    }
+   }
+  }
+ ]
+}
