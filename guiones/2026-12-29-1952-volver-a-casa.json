@@ -1,0 +1,228 @@
+{
+ "idioma": "es",
+ "titulo": "La primera vez que vuelves a casa",
+ "caption": "Si vas a volver a casa después de años, nadie te prepara para esto… el último momento duele 🥹 Guárdalo y mándaselo a quien está contando los días para volver. ¿De qué país eres? 👇 #latinosenusa #hispanosenusa #lejosdecasa #familia #latinos #parati #fyp",
+ "portada": {
+  "etiqueta": "Para el que está lejos",
+  "texto": "Volver a casa después de años",
+  "resalta": "Volver",
+  "escena3d": {
+   "set": "casa",
+   "efecto": "brillos",
+   "cielo": "atardecer",
+   "pose": "celebrando",
+   "camara": "frente",
+   "letrero": "BIENVENIDO",
+   "variante": 6
+  }
+ },
+ "escenas": [
+  {
+   "titulo": "VOLVER DESPUÉS DE AÑOS",
+   "texto": "Si vas a volver a casa después de años, nadie te prepara para esto.",
+   "voz": "Si vas a volver a casa después de años, nadie te prepara para esto.",
+   "emoji": "✈️",
+   "escena3d": {
+    "set": "mundo",
+    "efecto": "brillos",
+    "cielo": "dia",
+    "pose": "señalando",
+    "camara": "acercar",
+    "letrero": "DE VUELTA"
+   }
+  },
+  {
+   "titulo": "EL ÚLTIMO DUELE",
+   "texto": "Son cuatro momentos. El último te va a romper el corazón.",
+   "voz": "Son cuatro momentos. El último te va a romper el corazón.",
+   "emoji": "💔",
+   "escena3d": {
+    "set": "casa",
+    "cielo": "noche",
+    "pose": "triste",
+    "camara": "orbita",
+    "letrero": "AL FINAL",
+    "variante": 1
+   }
+  },
+  {
+   "titulo": "MOMENTO 1",
+   "texto": "El aeropuerto: sales, y toda la familia te está esperando.",
+   "voz": "Momento uno, el aeropuerto. Sales, y toda la familia te está esperando.",
+   "emoji": "🛬",
+   "escena3d": {
+    "set": "ciudad",
+    "cielo": "dia",
+    "pose": "caminando",
+    "camara": "paneo",
+    "letrero": "MOMENTO 1"
+   }
+  },
+  {
+   "titulo": "TODOS VINIERON",
+   "texto": "Hasta la tía que no veías desde niño llegó con un cartel.",
+   "voz": "Hasta la tía que no veías desde niño llegó con un cartel.",
+   "emoji": "🎉",
+   "escena3d": {
+    "set": "escenario",
+    "efecto": "confeti",
+    "cielo": "dia",
+    "pose": "celebrando",
+    "camara": "frente",
+    "letrero": "BIENVENIDO"
+   }
+  },
+  {
+   "titulo": "MOMENTO 2",
+   "texto": "Tu cuarto: igualito, como si te hubieras ido ayer.",
+   "voz": "Momento dos, tu cuarto: igualito, como si te hubieras ido ayer.",
+   "emoji": "🛏️",
+   "escena3d": {
+    "set": "casa",
+    "cielo": "dia",
+    "pose": "pensando",
+    "camara": "alejar",
+    "letrero": "MOMENTO 2",
+    "variante": 2
+   }
+  },
+  {
+   "titulo": "NO MOVIÓ NADA",
+   "texto": "Tu mamá no movió nada. Lo limpiaba cada semana, esperándote.",
+   "voz": "Tu mamá no movió nada. Lo limpiaba cada semana, esperándote.",
+   "emoji": "🧹",
+   "escena3d": {
+    "set": "casa",
+    "cielo": "atardecer",
+    "pose": "triste",
+    "camara": "acercar",
+    "letrero": "TU CUARTO",
+    "variante": 3
+   }
+  },
+  {
+   "titulo": "MOMENTO 3",
+   "texto": "La mesa: te cocinaron tu comida favorita sin que la pidieras.",
+   "voz": "Momento tres, la mesa. Te cocinaron tu comida favorita sin que la pidieras.",
+   "emoji": "🍲",
+   "escena3d": {
+    "set": "casa",
+    "efecto": "brillos",
+    "cielo": "dia",
+    "pose": "celebrando",
+    "camara": "orbita",
+    "letrero": "MOMENTO 3",
+    "variante": 4
+   }
+  },
+  {
+   "titulo": "TODO SE VE CHIQUITO",
+   "texto": "Sales a la calle y todo se ve más chiquito de lo que recordabas.",
+   "voz": "Sales a la calle, y todo se ve más chiquito de lo que recordabas.",
+   "emoji": "🏘️",
+   "escena3d": {
+    "set": "ciudad",
+    "cielo": "atardecer",
+    "pose": "caminando",
+    "camara": "arriba",
+    "letrero": "TU CALLE"
+   }
+  },
+  {
+   "titulo": "LO QUE NADIE CUENTA",
+   "texto": "Pero aquí viene lo que nadie te cuenta.",
+   "voz": "Pero aquí viene lo que nadie te cuenta.",
+   "emoji": "🤫",
+   "escena3d": {
+    "set": "mundo",
+    "cielo": "tormenta",
+    "pose": "pensando",
+    "camara": "orbita",
+    "letrero": "PERO..."
+   }
+  },
+  {
+   "titulo": "NI DE AQUÍ NI DE ALLÁ",
+   "texto": "Allá ya eres el que se fue. Y aquí, a veces, el de afuera.",
+   "voz": "Allá ya eres el que se fue. Y aquí, a veces, el de afuera.",
+   "emoji": "🌎",
+   "escena3d": {
+    "set": "ciudad",
+    "cielo": "noche",
+    "pose": "triste",
+    "camara": "frente",
+    "letrero": "¿DE DÓNDE?"
+   }
+  },
+  {
+   "titulo": "MOMENTO 4",
+   "texto": "El que duele: ves a tus papás de cerca.",
+   "voz": "Momento cuatro, el que duele: ves a tus papás de cerca.",
+   "emoji": "👵",
+   "escena3d": {
+    "set": "casa",
+    "cielo": "noche",
+    "pose": "parado",
+    "camara": "acercar",
+    "letrero": "MOMENTO 4",
+    "variante": 5
+   }
+  },
+  {
+   "titulo": "EL TIEMPO PASÓ",
+   "texto": "Más canas, pasos más lentos. El tiempo también pasó para ellos.",
+   "voz": "Más canas, pasos más lentos. El tiempo también pasó para ellos.",
+   "emoji": "⏳",
+   "escena3d": {
+    "set": "casa",
+    "cielo": "atardecer",
+    "pose": "pensando",
+    "camara": "paneo",
+    "letrero": "EL TIEMPO",
+    "variante": 7
+   }
+  },
+  {
+   "titulo": "YA ESTÁS EN CASA",
+   "texto": "Pero te abrazan y te dicen lo de siempre: ya estás en casa.",
+   "voz": "Pero te abrazan, y te dicen lo de siempre: ya estás en casa.",
+   "emoji": "🫂",
+   "escena3d": {
+    "set": "casa",
+    "efecto": "brillos",
+    "cielo": "dia",
+    "pose": "celebrando",
+    "camara": "frente",
+    "letrero": "YA LLEGASTE",
+    "variante": 8
+   }
+  },
+  {
+   "titulo": "ESO NO CAMBIA",
+   "texto": "Todo cambió, menos eso. Por ellos vale la pena cada año lejos.",
+   "voz": "Todo cambió, menos eso. Por ellos vale la pena cada año lejos.",
+   "emoji": "❤️",
+   "escena3d": {
+    "set": "mundo",
+    "efecto": "confeti",
+    "cielo": "atardecer",
+    "pose": "celebrando",
+    "camara": "alejar",
+    "letrero": "POR ELLOS"
+   }
+  },
+  {
+   "titulo": "¿DE QUÉ PAÍS ERES?",
+   "texto": "Mándaselo a quien cuenta los días para volver a casa. ¿De qué país eres?",
+   "voz": "Guárdalo y mándaselo a quien cuenta los días para volver a casa. ¿De qué país eres? Sígueme.",
+   "emoji": "📍",
+   "escena3d": {
+    "set": "mundo",
+    "cielo": "dia",
+    "pose": "señalando",
+    "camara": "paneo",
+    "letrero": "¿TU PAÍS?"
+   }
+  }
+ ]
+}
