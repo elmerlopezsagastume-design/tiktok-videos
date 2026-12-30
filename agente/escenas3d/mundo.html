@@ -662,7 +662,7 @@ function nieblaVolumetrica(c, fuerte, o_set, nivel = 1) {
   const interior = ['oficina', 'banco', 'escenario', 'dinero', 'grafica'].includes(o_set);
   S.fog = new THREE.FogExp2(c.fog, (fuerte ? 0.022 : 0.012) * (interior ? 0.5 : nivel));
   const g = grp(); const haces = [];
-  const n = nivel >= 1 && !interior ? (fuerte ? 4 : 3) : 0;
+  const n = nivel >= 1 && o_set === 'ciudad' ? (fuerte ? 4 : 3) : 0;
   for (let i = 0; i < n; i++) {
     const m = new THREE.Mesh(new THREE.ConeGeometry(4.5, 60, 24, 1, true), new THREE.MeshBasicMaterial({color: pick([0xdfe9ff, 0xfff1d0, 0xcfe0ff]), alphaMap: HAZ, transparent: true, opacity: 0.16, blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.DoubleSide, fog: false}));
     m.geometry.translate(0, -30, 0); m.position.set(-24 + i * (48 / (n - 1 || 1)) + (rnd() - 0.5) * 6, 0, -38 - rnd() * 8); m.userData = {f: rnd() * 6, a: 0.25 + rnd() * 0.15}; g.add(m); haces.push(m);
