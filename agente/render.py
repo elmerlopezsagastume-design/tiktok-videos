@@ -278,6 +278,9 @@ for i, s in enumerate(escenas):
 
 FCAP = ImageFont.truetype(FB, 84)
 FMARCA = ImageFont.truetype(FR, 36)
+FNUM = ImageFont.truetype(FB, 96); FNUMT = ImageFont.truetype(FB, 34); FCONT = ImageFont.truetype(FB, 40)
+# marcador que baja hasta el final (retención): "marcador": {"desde": 10, "hasta": 0, "texto": "para el final"}
+MARCADOR = g.get("marcador")
 
 
 SOMBRA = None
@@ -460,6 +463,15 @@ for fi in range(NF):
     d = ImageDraw.Draw(im)
     d.rectangle([0, 0, int(W * t / TOTAL), 12], fill=(255, 225, 40))
     d.text((W // 2, 1760), marca, font=FMARCA, fill=(230, 230, 230), anchor="mm")
+    cont = escenas[i]["e"].get("contador")  # p. ej. "3/8" arriba del título
+    if cont:
+        d.text((64, 62), cont, font=FCONT, fill=(255, 225, 40), stroke_width=4, stroke_fill=(0, 0, 0))
+    if MARCADOR:
+        a0, a1 = float(MARCADOR.get("desde", 10)), float(MARCADOR.get("hasta", 0))
+        k = min(1.0, max(0.0, (t - PORTADA_DUR) / max(0.1, TOTAL - PORTADA_DUR - 1.0)))
+        v = a0 + (a1 - a0) * k; num = f"{v:.0f}"
+        d.text((64, 1640), num, font=FNUM, fill=(255, 255, 255), anchor="ls", stroke_width=5, stroke_fill=(0, 0, 0))
+        d.text((64 + d.textlength(num, font=FNUM) + 16, 1636), MARCADOR.get("texto", ""), font=FNUMT, fill=(255, 255, 255), anchor="ls", stroke_width=3, stroke_fill=(0, 0, 0))
     ff.stdin.write(im.convert("RGB").tobytes())
 ff.stdin.close(); ff.wait()
 if lector: lector.kill()

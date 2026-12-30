@@ -100,3 +100,7 @@
 - Los 15.6 mil seguidores llegaron por reacciones a videos de Brincos Dieras (comedia): por eso lo explicativo y de comunidad no les llega. Elmer pidió tomar ese humor como BASE: stand-up latino de observación (mamá, suegra, pareja, compadres, fiestas, trabajo, primer invierno en USA), remate cada 5 a 8 s, 100% original (nunca sus chistes, frases, nombre, voz, imagen ni un payaso parecido).
 - Un seguidor le dijo a Elmer: "todos los videos parecen el mismo, no tienen diferencial". Desde ahora cada video cambia voz (render.py acepta "voz_neural" y "velocidad" en el guion), personaje ("persona" en escena3d), sets y estructura respecto al anterior.
 - Reparto nuevo: 7:52, 13:52 y 19:52 humor; 10:52 y 16:52 según el tipo de día; 21:52 "Mi país por horas".
+
+## Calidad de cine: las 8 técnicas (video de @ninodirector que mandó Elmer, 2026-12-30)
+- Ya están en mundo.html: 1) tela que ondea (capa/delantal/bufanda en "persona", telones, banderines, tendedero); 2) edificios procedurales (base, cornisas, repisas, marcos, toldos, tinacos); 3) personajes con esqueleto (hombro-codo, cadera-rodilla, respiración, parpadeo; poses nuevas hablando, riendo, sorprendido); 4) PBR con mapa de entorno; 5) emisivos con halo de noche; 6) niebla volumétrica y haces de luz; 7) lluvia de cine con gotas junto a la cámara y salpicadas; 8) reflejos planares en piso mojado.
+- Formato del mismo video: contador por escena ("contador": "3/8"), número que baja hasta el final ("marcador" en el guion) y cierre con palabra para comentar. Cámara nueva "primerplano" para el comediante.
