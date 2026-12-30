@@ -1,0 +1,266 @@
+{
+ "idioma": "es",
+ "titulo": "Sodas heladas en diez minutos con una cubeta y sal",
+ "caption": "Sodas heladas en 10 minutos con una cubeta y sal 🧊 Guárdalo para mañana y mándaselo a quien lleva las bebidas a la fiesta. ¿Lo harías? Sí o no 👇 Serie ¿Cómo se hace? #trucosdecasa #lifehacks #añonuevo #hazloentucasa #latinosenusa #parati #fyp",
+ "portada": {
+  "etiqueta": "Truco de casa",
+  "texto": "Sodas heladas en 10 minutos",
+  "resalta": "10 minutos",
+  "escena3d": {
+   "set": "obra",
+   "proyecto": "hielera",
+   "paso": "final",
+   "lugar": "patio",
+   "camara": "frente",
+   "letrero": "10 MIN",
+   "pose": "celebrando",
+   "efecto": "brillos"
+  }
+ },
+ "escenas": [
+  {
+   "titulo": "SODAS HELADAS EN 10 MIN",
+   "texto": "Sodas heladas en 10 minutos con una cubeta y sal.",
+   "voz": "Sodas heladas en diez minutos, con una cubeta y sal.",
+   "emoji": "🧊",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "hielera",
+    "paso": "final",
+    "lugar": "patio",
+    "camara": "acercar",
+    "letrero": "10 MIN",
+    "efecto": "brillos"
+   }
+  },
+  {
+   "titulo": "QUÉDATE AL FINAL",
+   "texto": "Al final te digo el truco para que sea todavía más rápido.",
+   "voz": "Y al final te digo el truco para que sea todavía más rápido.",
+   "emoji": "🤫",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "hielera",
+    "paso": "final",
+    "lugar": "patio",
+    "camara": "orbita",
+    "letrero": "AL FINAL",
+    "pose": "pensando",
+    "cielo": "atardecer"
+   }
+  },
+  {
+   "titulo": "EL REFRI YA NO CABE",
+   "texto": "Mañana es Año Nuevo y en el refri ya no cabe nada.",
+   "voz": "Mañana es Año Nuevo, y en el refri ya no cabe ni una lata.",
+   "emoji": "🎉",
+   "escena3d": {
+    "set": "casa",
+    "camara": "paneo",
+    "pose": "pensando",
+    "cielo": "noche",
+    "letrero": "31 DIC",
+    "efecto": "confeti"
+   }
+  },
+  {
+   "titulo": "SOLO 4 COSAS",
+   "texto": "Una cubeta, una bolsa de hielo, agua y sal de cocina.",
+   "voz": "Necesitas una cubeta, una bolsa de hielo, agua y sal de cocina.",
+   "emoji": "🪣",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "hielera",
+    "paso": 0,
+    "lugar": "patio",
+    "camara": "arriba",
+    "letrero": "4 COSAS",
+    "pose": "señalando"
+   }
+  },
+  {
+   "titulo": "UNOS $5",
+   "texto": "El hielo y la sal salen en unos 5 dólares.",
+   "voz": "El hielo y la sal te salen en unos cinco dólares.",
+   "emoji": "💵",
+   "escena3d": {
+    "set": "tienda",
+    "camara": "frente",
+    "pose": "caminando",
+    "letrero": "UNOS $5"
+   }
+  },
+  {
+   "titulo": "PASO 1",
+   "texto": "Llena la cubeta de hielo hasta la mitad.",
+   "voz": "Paso uno: llena la cubeta de hielo hasta la mitad.",
+   "emoji": "🧊",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "hielera",
+    "paso": 2,
+    "lugar": "patio",
+    "camara": "arriba",
+    "letrero": "PASO 1",
+    "pose": "trabajando"
+   }
+  },
+  {
+   "titulo": "CASI TODOS SE EQUIVOCAN",
+   "texto": "Pero aquí casi todos se equivocan: dejan solo el hielo.",
+   "voz": "Pero aquí casi todos se equivocan: dejan solo el hielo.",
+   "emoji": "❌",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "hielera",
+    "paso": 2,
+    "lugar": "patio",
+    "camara": "frente",
+    "letrero": "ERROR",
+    "pose": "señalando",
+    "cielo": "tormenta"
+   }
+  },
+  {
+   "titulo": "EL AIRE ENFRÍA LENTO",
+   "texto": "Entre el hielo queda aire, y el aire enfría lento.",
+   "voz": "Entre los cubos queda aire, y el aire enfría lento.",
+   "emoji": "💨",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "hielera",
+    "paso": 2,
+    "lugar": "patio",
+    "camara": "orbita",
+    "letrero": "AIRE",
+    "pose": "pensando"
+   }
+  },
+  {
+   "titulo": "PASO 2",
+   "texto": "Echa agua fría hasta tapar el hielo: toca toda la lata.",
+   "voz": "Paso dos: echa agua fría hasta tapar el hielo. El agua toca toda la lata.",
+   "emoji": "💧",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "hielera",
+    "paso": 3,
+    "lugar": "patio",
+    "camara": "acercar",
+    "letrero": "PASO 2",
+    "pose": "trabajando"
+   }
+  },
+  {
+   "titulo": "PASO 3",
+   "texto": "Echa media taza de sal y revuelve.",
+   "voz": "Paso tres: echa media taza de sal y revuelve.",
+   "emoji": "🧂",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "hielera",
+    "paso": 4,
+    "lugar": "patio",
+    "camara": "paneo",
+    "letrero": "PASO 3",
+    "pose": "trabajando"
+   }
+  },
+  {
+   "titulo": "MÁS FRÍA QUE EL HIELO",
+   "texto": "La sal deja que el agua se ponga más fría que el hielo solo.",
+   "voz": "La sal hace que el agua se ponga más fría que el hielo solo.",
+   "emoji": "🥶",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "hielera",
+    "paso": 4,
+    "lugar": "patio",
+    "camara": "arriba",
+    "letrero": "BAJO CERO",
+    "efecto": "brillos",
+    "cielo": "noche"
+   }
+  },
+  {
+   "titulo": "PASO 4",
+   "texto": "Mete las latas hasta el cuello.",
+   "voz": "Paso cuatro: mete las latas hasta el cuello.",
+   "emoji": "🥫",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "hielera",
+    "paso": 5,
+    "lugar": "patio",
+    "camara": "acercar",
+    "letrero": "PASO 4",
+    "pose": "trabajando"
+   }
+  },
+  {
+   "titulo": "NO AL CONGELADOR",
+   "texto": "Ojo: en el congelador, si se te olvidan, pueden reventar.",
+   "voz": "Y ojo: no las metas al congelador. Si se te olvidan, pueden reventar.",
+   "emoji": "⚠️",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "hielera",
+    "paso": 5,
+    "lugar": "patio",
+    "camara": "frente",
+    "letrero": "OJO",
+    "pose": "señalando",
+    "cielo": "atardecer"
+   }
+  },
+  {
+   "titulo": "EL TRUCO FINAL",
+   "texto": "El truco: gira cada lata dentro del agua helada.",
+   "voz": "El truco: gira cada lata dentro del agua, y se enfría todavía más rápido.",
+   "emoji": "🔄",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "hielera",
+    "paso": "final",
+    "lugar": "patio",
+    "camara": "orbita",
+    "letrero": "GÍRALA",
+    "pose": "celebrando",
+    "efecto": "brillos"
+   }
+  },
+  {
+   "titulo": "LISTO EN 10 MIN",
+   "texto": "Sácalas con una toalla: diez minutos y sodas heladas.",
+   "voz": "Sácalas con una toalla, porque el agua queda helada. Diez minutos, y sodas heladas.",
+   "emoji": "✅",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "hielera",
+    "paso": "final",
+    "lugar": "patio",
+    "camara": "frente",
+    "letrero": "LISTO",
+    "pose": "celebrando",
+    "efecto": "confeti"
+   }
+  },
+  {
+   "titulo": "GUÁRDALO PARA MAÑANA",
+   "texto": "Guárdalo y mándaselo a quien lleva las bebidas. ¿Lo harías?",
+   "voz": "Guárdalo para mañana y mándaselo a quien lleva las bebidas. ¿Lo harías? Sí o no. Sígueme.",
+   "emoji": "👇",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "hielera",
+    "paso": "final",
+    "lugar": "patio",
+    "camara": "alejar",
+    "letrero": "SÍGUEME",
+    "pose": "celebrando",
+    "efecto": "confeti",
+    "cielo": "noche"
+   }
+  }
+ ]
+}
