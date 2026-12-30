@@ -1,0 +1,369 @@
+{
+ "idioma": "es",
+ "voz_neural": "es-CO-GonzaloNeural",
+ "velocidad": "+14%",
+ "titulo": "Con 2 tablas se acaba el cerro de zapatos",
+ "caption": "Con 2 tablas se acaba el cerro de zapatos en la puerta 👟 Guárdalo para cuando la hagas y mándaselo a quien tiene la entrada llena de zapatos. ¿La harías? Sí o no 👇 Comenta ZAPATOS. Serie Hazlo en casa #hazloentucasa #diy #organizacion #carpinteria #latinosenusa #parati #fyp",
+ "portada": {
+  "etiqueta": "Hazlo en casa",
+  "texto": "Se acabó el cerro de zapatos",
+  "resalta": "zapatos",
+  "escena3d": {
+   "set": "obra",
+   "proyecto": "zapatera",
+   "paso": "final",
+   "lugar": "interior",
+   "persona": {
+    "ropa": 1483397,
+    "pant": 2899536,
+    "piel": 9262372,
+    "colorGorra": 12597547
+   },
+   "camara": "frente",
+   "efecto": "brillos",
+   "letrero": "12 PARES",
+   "pose": "señalando"
+  }
+ },
+ "escenas": [
+  {
+   "titulo": "40 ZAPATOS EN LA PUERTA",
+   "texto": "Llegan 20 a cenar y dejan 40 zapatos en la puerta.",
+   "voz": "Llegan veinte a cenar... y dejan cuarenta zapatos en la puerta.",
+   "emoji": "👟",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "zapatera",
+    "paso": "final",
+    "lugar": "interior",
+    "persona": {
+     "ropa": 1483397,
+     "pant": 2899536,
+     "piel": 9262372,
+     "colorGorra": 12597547
+    },
+    "camara": "acercar",
+    "letrero": "40 ZAPATOS",
+    "pose": "señalando"
+   }
+  },
+  {
+   "titulo": "CON DOS TABLAS",
+   "texto": "Con dos tablas armas esto en una tarde.",
+   "voz": "Con dos tablas, lo armas en una tarde.",
+   "emoji": "🪵",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "zapatera",
+    "paso": "final",
+    "lugar": "patio",
+    "persona": {
+     "ropa": 1483397,
+     "pant": 2899536,
+     "piel": 9262372,
+     "colorGorra": 12597547
+    },
+    "camara": "orbita",
+    "cielo": "atardecer",
+    "letrero": "2 TABLAS"
+   }
+  },
+  {
+   "titulo": "EL TRUCO, AL FINAL",
+   "texto": "Y al final, el truco de $3 que casi nadie hace.",
+   "voz": "Y al final, el truco de tres dólares que casi nadie hace.",
+   "emoji": "🤫",
+   "escena3d": {
+    "set": "ciudad",
+    "camara": "descenso",
+    "cielo": "noche",
+    "efecto": "lluvia",
+    "letrero": "$3",
+    "pose": "caminando",
+    "persona": {
+     "ropa": 1483397,
+     "pant": 2899536,
+     "piel": 9262372,
+     "colorGorra": 12597547
+    }
+   }
+  },
+  {
+   "titulo": "LOS MATERIALES",
+   "texto": "2 tablas de 1x12 de 8 pies, una tira de 1x2 y tornillos: unos $50.",
+   "voz": "Dos tablas de uno por doce, de ocho pies, una tira de uno por dos y tornillos: unos cincuenta dólares.",
+   "emoji": "🔩",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "zapatera",
+    "paso": 0,
+    "lugar": "patio",
+    "persona": {
+     "ropa": 1483397,
+     "pant": 2899536,
+     "piel": 9262372,
+     "colorGorra": 12597547
+    },
+    "camara": "frente",
+    "cielo": "atardecer",
+    "letrero": "$50"
+   }
+  },
+  {
+   "titulo": "LOS CORTES",
+   "texto": "Corta 2 laterales de 30\" y 3 repisas de 34½\". Guantes y lentes.",
+   "voz": "Corta dos laterales de treinta pulgadas y tres repisas de treinta y cuatro y media. Guantes y lentes.",
+   "emoji": "🪚",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "zapatera",
+    "paso": 0,
+    "lugar": "patio",
+    "persona": {
+     "ropa": 1483397,
+     "pant": 2899536,
+     "piel": 9262372,
+     "colorGorra": 12597547
+    },
+    "camara": "paneo",
+    "cielo": "noche",
+    "letrero": "CORTES",
+    "pose": "trabajando"
+   }
+  },
+  {
+   "titulo": "PASO 1",
+   "texto": "Para las dos laterales, una frente a la otra.",
+   "voz": "Paso uno: para las dos laterales, una frente a la otra.",
+   "emoji": "📏",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "zapatera",
+    "paso": 1,
+    "lugar": "patio",
+    "persona": {
+     "ropa": 1483397,
+     "pant": 2899536,
+     "piel": 9262372,
+     "colorGorra": 12597547
+    },
+    "camara": "orbita",
+    "cielo": "noche",
+    "letrero": "PASO 1"
+   }
+  },
+  {
+   "titulo": "AQUÍ TODOS FALLAN",
+   "texto": "Pero aquí casi todos se equivocan: marcan cada lado por separado.",
+   "voz": "Pero aquí casi todos se equivocan: marcan cada lado por separado.",
+   "emoji": "⚠️",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "zapatera",
+    "paso": 1,
+    "lugar": "patio",
+    "persona": {
+     "ropa": 1483397,
+     "pant": 2899536,
+     "piel": 9262372,
+     "colorGorra": 12597547
+    },
+    "camara": "primerplano",
+    "cielo": "tormenta",
+    "efecto": "lluvia",
+    "letrero": "¡OJO!",
+    "pose": "pensando"
+   }
+  },
+  {
+   "titulo": "MÁRCALAS JUNTAS",
+   "texto": "Y la repisa queda chueca. Junta las laterales y márcalas a la vez.",
+   "voz": "Y la repisa queda chueca. Junta las dos laterales y márcalas a la vez.",
+   "emoji": "📐",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "zapatera",
+    "paso": 1,
+    "lugar": "interior",
+    "persona": {
+     "ropa": 1483397,
+     "pant": 2899536,
+     "piel": 9262372,
+     "colorGorra": 12597547
+    },
+    "camara": "arriba",
+    "letrero": "JUNTAS"
+   }
+  },
+  {
+   "titulo": "PASO 2",
+   "texto": "La repisa de abajo, a 2 pulgadas del piso.",
+   "voz": "Paso dos: la repisa de abajo, a dos pulgadas del piso.",
+   "emoji": "🪵",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "zapatera",
+    "paso": 2,
+    "lugar": "patio",
+    "persona": {
+     "ropa": 1483397,
+     "pant": 2899536,
+     "piel": 9262372,
+     "colorGorra": 12597547
+    },
+    "camara": "acercar",
+    "cielo": "atardecer",
+    "letrero": "PASO 2"
+   }
+  },
+  {
+   "titulo": "HOYITO PRIMERO",
+   "texto": "Haz hoyito antes de atornillar: 3 tornillos por lado y pegamento.",
+   "voz": "Haz un hoyito antes, para que no se raje. Tres tornillos por lado y pegamento.",
+   "emoji": "🔩",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "zapatera",
+    "paso": 2,
+    "lugar": "interior",
+    "persona": {
+     "ropa": 1483397,
+     "pant": 2899536,
+     "piel": 9262372,
+     "colorGorra": 12597547
+    },
+    "camara": "frente",
+    "letrero": "3 + 3",
+    "pose": "trabajando"
+   }
+  },
+  {
+   "titulo": "PASO 3",
+   "texto": "La de en medio, a 15 pulgadas. Caben hasta botines.",
+   "voz": "Paso tres: la de en medio, a quince pulgadas. Caben hasta botines.",
+   "emoji": "👢",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "zapatera",
+    "paso": 3,
+    "lugar": "patio",
+    "persona": {
+     "ropa": 1483397,
+     "pant": 2899536,
+     "piel": 9262372,
+     "colorGorra": 12597547
+    },
+    "camara": "paneo",
+    "cielo": "noche",
+    "letrero": "PASO 3"
+   }
+  },
+  {
+   "titulo": "PASO 4",
+   "texto": "La de arriba cierra todo y también es repisa.",
+   "voz": "Paso cuatro: la de arriba cierra todo, y encima pones las llaves.",
+   "emoji": "🔑",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "zapatera",
+    "paso": 4,
+    "lugar": "patio",
+    "persona": {
+     "ropa": 1483397,
+     "pant": 2899536,
+     "piel": 9262372,
+     "colorGorra": 12597547
+    },
+    "camara": "orbita",
+    "cielo": "atardecer",
+    "letrero": "PASO 4"
+   }
+  },
+  {
+   "titulo": "EL TRUCO DE $3",
+   "texto": "Una tira de 1x2 atrás, arriba. Ya no se ladea.",
+   "voz": "El truco de tres dólares: una tira de uno por dos atrás, arriba. Ya no se ladea.",
+   "emoji": "💡",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "zapatera",
+    "paso": 5,
+    "lugar": "interior",
+    "persona": {
+     "ropa": 1483397,
+     "pant": 2899536,
+     "piel": 9262372,
+     "colorGorra": 12597547
+    },
+    "camara": "acercar",
+    "letrero": "$3",
+    "pose": "señalando"
+   }
+  },
+  {
+   "titulo": "12 PARES, CERO CERRO",
+   "texto": "12 pares ordenados y la alfombra limpia.",
+   "voz": "Doce pares ordenados en la puerta, y la alfombra limpia.",
+   "emoji": "✨",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "zapatera",
+    "paso": "final",
+    "lugar": "interior",
+    "persona": {
+     "ropa": 1483397,
+     "pant": 2899536,
+     "piel": 9262372,
+     "colorGorra": 12597547
+    },
+    "camara": "alejar",
+    "efecto": "confeti",
+    "letrero": "LISTO",
+    "pose": "celebrando"
+   }
+  },
+  {
+   "titulo": "GUÁRDALO",
+   "texto": "Guárdalo y mándaselo a quien tiene la puerta llena de zapatos.",
+   "voz": "Guárdalo y mándaselo a quien tiene la puerta llena de zapatos.",
+   "emoji": "📌",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "zapatera",
+    "paso": "final",
+    "lugar": "patio",
+    "persona": {
+     "ropa": 1483397,
+     "pant": 2899536,
+     "piel": 9262372,
+     "colorGorra": 12597547
+    },
+    "camara": "frente",
+    "cielo": "noche",
+    "efecto": "brillos",
+    "letrero": "GUÁRDALO"
+   }
+  },
+  {
+   "titulo": "¿LA HARÍAS?",
+   "texto": "¿La harías? Sí o no. Comenta ZAPATOS y sígueme.",
+   "voz": "¿La harías? Sí o no. Comenta zapatos y sígueme, que el otro año vuelven a llegar veinte.",
+   "emoji": "👇",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "zapatera",
+    "paso": "final",
+    "lugar": "interior",
+    "persona": {
+     "ropa": 1483397,
+     "pant": 2899536,
+     "piel": 9262372,
+     "colorGorra": 12597547
+    },
+    "camara": "orbita",
+    "letrero": "SÍ O NO",
+    "pose": "celebrando"
+   }
+  }
+ ]
+}
