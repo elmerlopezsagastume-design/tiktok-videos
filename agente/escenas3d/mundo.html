@@ -403,8 +403,8 @@ SETS.escenario = (o) => {
   if (o.letrero) letrero(o.letrero, 8, 1.6, 0, 9.5, -6.9, S, {bg: '#111122', fg: '#ffd23f'});
   const focos = [];
   for (const [x, c] of [[-6, 0xff3b6b], [0, 0xffffff], [6, 0x3bceac]]) {
-    const sp = new THREE.SpotLight(c, 260, 40, 0.38, 0.5, 1.2); sp.position.set(x, 14, 6); sp.target.position.set(0, 1, -2); sp.castShadow = true; S.add(sp); S.add(sp.target); focos.push(sp);
-    const haz = add(new THREE.ConeGeometry(3.4, 13, 24, 1, true), new THREE.MeshBasicMaterial({color: c, transparent: true, opacity: 0.08, depthWrite: false, side: THREE.DoubleSide}), x * 0.6, 7.5, 1); haz.castShadow = false; focos.push(haz);
+    const sp = new THREE.SpotLight(c, o.camara === 'primerplano' ? 120 : 260, 40, 0.38, 0.5, 1.2); sp.position.set(x, 14, 6); sp.target.position.set(0, 1, -2); sp.castShadow = true; S.add(sp); S.add(sp.target); focos.push(sp);
+    const haz = add(new THREE.ConeGeometry(3.4, 13, 24, 1, true), new THREE.MeshBasicMaterial({color: c, transparent: true, opacity: o.camara === 'primerplano' ? 0.025 : 0.08, depthWrite: false, side: THREE.DoubleSide}), x * 0.6, 7.5, 1); haz.castShadow = false; focos.push(haz);
   }
   personas(o, [[0, -2.5]], {pose: o.pose || 'celebrando', corbata: true, escala: 1.1, ry: 0}).forEach(p => p.position.y = 1.2);
   for (let fila = 0; fila < 4; fila++) for (let x = -9; x <= 9; x += 1.5) { const p = persona(x + (fila % 2) * 0.7, 5 + fila * 1.8, {pose: rnd() > 0.6 ? 'celebrando' : 'riendo', ry: Math.PI, escala: 0.75}); p.traverse(m => { m.castShadow = false; }); }
@@ -617,6 +617,11 @@ function personas(o, posiciones, base) {
     const opts = Object.assign({}, base, i === 0 && o.pose ? {pose: o.pose} : {});
     if (base.escalas) opts.escala = base.escalas[i];
     if (i === 0 && o.persona) Object.assign(opts, o.persona);
+    // 1) tela siempre visible: el protagonista lleva bufanda (o la capa/delantal que pida el guion); los demás, a veces delantal o bufanda
+    if (opts.capa === undefined && opts.delantal === undefined && opts.bufanda === undefined) {
+      if (i === 0) opts.bufanda = pick([0xd8432f, 0xf2c14e, 0x2f9e8f, 0xe67e22, 0x8e44ad]);
+      else { const r = rnd(); if (r < 0.3) opts.delantal = pick([0xf2efe6, 0xf6c6d0, 0xcde7f0]); else if (r < 0.55) opts.bufanda = pick([0x2f6fd8, 0xd8432f, 0x27ae60]); }
+    }
     res.push(persona(x, z, opts));
   }
   return res;
@@ -653,16 +658,17 @@ function halos(noche) {
   });
 }
 // 6) niebla volumétrica: niebla exponencial, haces de reflectores y bruma baja que se mueve
-function nieblaVolumetrica(c, fuerte, o_set) {
-  S.fog = new THREE.FogExp2(c.fog, fuerte ? 0.022 : 0.012);
+function nieblaVolumetrica(c, fuerte, o_set, nivel = 1) {
+  const interior = ['oficina', 'banco', 'escenario', 'dinero', 'grafica'].includes(o_set);
+  S.fog = new THREE.FogExp2(c.fog, (fuerte ? 0.022 : 0.012) * (interior ? 0.5 : nivel));
   const g = grp(); const haces = [];
-  const n = o_set === 'ciudad' ? (fuerte ? 4 : 3) : 0;
+  const n = nivel >= 1 && !interior ? (fuerte ? 4 : 3) : 0;
   for (let i = 0; i < n; i++) {
     const m = new THREE.Mesh(new THREE.ConeGeometry(4.5, 60, 24, 1, true), new THREE.MeshBasicMaterial({color: pick([0xdfe9ff, 0xfff1d0, 0xcfe0ff]), alphaMap: HAZ, transparent: true, opacity: 0.16, blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.DoubleSide, fog: false}));
     m.geometry.translate(0, -30, 0); m.position.set(-24 + i * (48 / (n - 1 || 1)) + (rnd() - 0.5) * 6, 0, -38 - rnd() * 8); m.userData = {f: rnd() * 6, a: 0.25 + rnd() * 0.15}; g.add(m); haces.push(m);
   }
   const bruma = []; const BR = texGrad([[0, 'rgba(255,255,255,0.55)'], [1, 'rgba(255,255,255,0)']], 0, 0, true);
-  for (let i = 0; i < 14; i++) { const sp = new THREE.Sprite(new THREE.SpriteMaterial({map: BR, color: c.fog, transparent: true, opacity: 0.22, depthWrite: false})); sp.scale.set(16, 4, 1); sp.userData = {x: (rnd() - 0.5) * 60, z: -2 - rnd() * 30, v: 0.4 + rnd() * 0.6}; g.add(sp); bruma.push(sp); }
+  for (let i = 0; i < 14; i++) { const sp = new THREE.Sprite(new THREE.SpriteMaterial({map: BR, color: c.fog, transparent: true, opacity: 0.22 * Math.max(0.5, nivel), depthWrite: false})); sp.scale.set(16, 4, 1); sp.userData = {x: (rnd() - 0.5) * 60, z: -2 - rnd() * 30, v: 0.4 + rnd() * 0.6}; g.add(sp); bruma.push(sp); }
   g.userData.anim = t => { haces.forEach(h => { const u = h.userData; h.rotation.z = Math.sin(t * 0.35 + u.f) * u.a + Math.PI; h.rotation.x = Math.sin(t * 0.27 + u.f) * 0.1; });
     bruma.forEach(b => { const u = b.userData; b.position.set(((u.x + t * u.v + 30) % 60 + 60) % 60 - 30, 0.8, u.z); }); };
   animables.push(g);
@@ -721,12 +727,13 @@ function cine(o, c) {
   const llueve = o.efecto === 'lluvia' || (tormenta && o.efecto !== 'ninguno' && !o.efecto);
   entornoPBR(); renderer.toneMappingExposure = noche ? 1.45 : tormenta ? 1.2 : 1.05;
   if (o.cine === false) return;
-  halos(noche || tormenta || o.set === 'escenario');
-  if (c && o.set !== 'mundo' && (noche || tormenta || o.niebla)) nieblaVolumetrica(c, tormenta || o.niebla === 'fuerte', o.set);
+  const atardecer = c === CIELOS.atardecer;
+  halos(noche || tormenta || atardecer || o.set === 'escenario');
+  if (c && !['mundo', 'escenario', 'dinero', 'grafica'].includes(o.set) && o.niebla !== false) nieblaVolumetrica(c, tormenta || o.niebla === 'fuerte', o.set, noche || tormenta ? 1 : atardecer ? 0.7 : 0.45);
   if (llueve) lluviaCine(new THREE.Vector3(...((info && info.fuego) || [0, 0, 0])));
   const exterior = !['mundo', 'escenario', 'oficina', 'banco', 'dinero', 'grafica'].includes(o.set) && !(o.set === 'obra' && o.lugar === 'interior');
-  if (o.reflejos !== false && exterior && (llueve || tormenta || (noche && o.set === 'ciudad') || o.reflejos)) crearReflejo(llueve || tormenta ? 0.6 : 0.4, true);
-  else if (o.set === 'escenario' && o.reflejos) crearReflejo(0.35, false);
+  if (o.reflejos !== false && exterior) { const fz = llueve || tormenta ? 0.6 : noche ? 0.42 : atardecer ? 0.3 : (o.set === 'ciudad' ? 0.16 : 0); if (fz > 0) crearReflejo(fz, true); }
+  else if (o.reflejos !== false && ['escenario', 'oficina', 'banco'].includes(o.set)) crearReflejo(o.set === 'escenario' ? 0.35 : 0.22, false);
 }
 
 // ---------- camara ----------
@@ -742,6 +749,7 @@ function moverCamara(t) {
     case 'paneo': ang = 0; lx = -6 + 12 * e; break;
     case 'arriba': ang = 0.3 - t * 0.03; h = alto + r * (0.9 - 0.6 * e); dist = r * 0.85; break;
     case 'primerplano': ang = Math.sin(t * 0.3) * 0.1; dist = r * (0.42 - 0.05 * e); h = alto * 0.35; break;
+    case 'descenso': ang = Math.sin(t * 0.2) * 0.05; dist = r * (0.95 - 0.35 * e); h = alto + r * (1.6 - 1.55 * e); break;
     case 'frente': default: ang = Math.sin(t * 0.25) * 0.12; dist = r * (1.05 - 0.08 * e); break;
   }
   cam.position.set(f.x + Math.sin(ang) * dist + lx, f.y + h, f.z + Math.cos(ang) * dist);
@@ -760,11 +768,46 @@ window.setShot = (o) => {
   cine(Object.assign({}, o, {efecto: ef}), cieloActual);
   return Object.keys(SETS);
 };
+// ---------- post de cine (sobre las 8 técnicas): profundidad de campo, brillo, gradación de color, viñeta y grano ----------
+const postRT = new THREE.WebGLRenderTarget(RW, RH, {type: THREE.HalfFloatType, samples: 4});
+const postCam = new THREE.OrthographicCamera(-1, 1, 1, -1, 0, 1), postS = new THREE.Scene();
+const postMat = new THREE.ShaderMaterial({depthTest: false, depthWrite: false,
+  uniforms: {tex: {value: postRT.texture}, res: {value: new THREE.Vector2(RW, RH)}, t: {value: 0}, foco: {value: 0.55}, calido: {value: 1}},
+  vertexShader: 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = vec4(position.xy, 0.0, 1.0); }',
+  fragmentShader: `uniform sampler2D tex; uniform vec2 res; uniform float t; uniform float foco; uniform float calido; varying vec2 vUv;
+    float h(vec2 p){ return fract(sin(dot(p, vec2(12.9898, 78.233)) + t * 7.13) * 43758.5453); }
+    void main(){
+      vec3 base = texture2D(tex, vUv).rgb;
+      // profundidad de campo: nítido en la franja del personaje, desenfocado arriba y abajo
+      float d = smoothstep(0.16, 0.5, abs(vUv.y - foco)); vec2 px = 1.0 / res;
+      vec3 acc = base; float w = 1.0; vec3 bl = vec3(0.0);
+      for (int i = 0; i < 12; i++) { float a = float(i) * 2.39996; float r = sqrt(float(i) + 0.5) / 3.5;
+        vec2 o = vec2(cos(a), sin(a)) * r;
+        vec3 s1 = texture2D(tex, vUv + o * px * 9.0 * d).rgb; acc += s1; w += 1.0;
+        vec3 s2 = texture2D(tex, vUv + o * px * 22.0).rgb; bl += max(s2 - 1.3, 0.0); }
+      vec3 col = acc / w + min(bl / 12.0 * 0.5, vec3(0.6));
+      // gradación: sombras frías, luces cálidas, un poco más de contraste y saturación
+      float l = dot(col, vec3(0.2126, 0.7152, 0.0722));
+      col = mix(col, col * vec3(0.92, 1.0, 1.1), (1.0 - smoothstep(0.0, 0.45, l)) * 0.35 * calido);
+      col = mix(col, col * vec3(1.08, 1.0, 0.9), smoothstep(0.45, 1.2, l) * 0.35 * calido);
+      col = mix(vec3(l), col, 1.12);
+      gl_FragColor = vec4(col, 1.0);
+      #include <tonemapping_fragment>
+      #include <colorspace_fragment>
+      // viñeta y grano de película (ya en sRGB)
+      vec2 q = vUv - 0.5; q.x *= res.x / res.y; float vig = smoothstep(0.85, 0.25, length(q));
+      gl_FragColor.rgb *= mix(0.62, 1.0, vig);
+      gl_FragColor.rgb += (h(vUv * res) - 0.5) * 0.035;
+    }`});
+postS.add(new THREE.Mesh(new THREE.PlaneGeometry(2, 2), postMat));
 window.renderAt = (t) => {
   animables.forEach(a => a.userData.anim && a.userData.anim(t));
   moverCamara(t);
   if (reflejo) reflejo.update();
-  renderer.render(S, cam);
+  if (window.__sinPost) { renderer.render(S, cam); return true; }
+  postMat.uniforms.t.value = t;
+  renderer.setRenderTarget(postRT); renderer.render(S, cam); renderer.setRenderTarget(null);
+  renderer.render(postS, postCam);
   return true;
 };
 window.SETS = Object.keys(SETS);

@@ -12,7 +12,7 @@ Guion: {"idioma":"es|en","titulo","caption","escenas":[{"titulo","texto","voz","
 MODO 3D: si las escenas traen "escena3d": {"set","efecto","camara","cielo","letrero","pose","direccion","variante"},
   el fondo de cada escena es un escenario 3D animado (agente/escenas3d/mundo.html, renderizado con render3d.js):
   sets: taller garaje oficina ciudad banco fabrica tienda escenario dinero grafica casa mundo
-  efectos: ninguno fuego lluvia confeti monedas billetes brillos | camaras: orbita acercar alejar paneo arriba frente
+  efectos: ninguno fuego lluvia confeti monedas billetes brillos | camaras: orbita acercar alejar paneo arriba frente primerplano descenso
   cielos: dia atardecer noche tormenta | poses: parado celebrando triste trabajando pensando señalando caminando
 PORTADA: el primer cuadro del video es la portada que TikTok muestra en el perfil y en el feed.
   Se dibuja una portada llamativa (etiqueta de serie, emoji gigante, titular enorme con palabras
