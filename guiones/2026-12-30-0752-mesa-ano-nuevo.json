@@ -1,0 +1,247 @@
+{
+ "idioma": "es",
+ "titulo": "¿No caben todos en Año Nuevo? Mesa para 6 por $75",
+ "caption": "¿No caben todos en Año Nuevo? Esta mesa para 6 cuesta unos $75 🪵 Guárdalo para cuando la hagas y mándaselo a quien va a recibir a toda la familia. ¿La harías? Sí o no 👇 Serie Hazlo en casa #hazloentucasa #diy #carpinteria #añonuevo #latinosenusa #parati #fyp",
+ "portada": {
+  "etiqueta": "Hazlo en casa",
+  "texto": "Mesa para 6 por $75",
+  "resalta": "$75",
+  "escena3d": {
+   "set": "obra",
+   "proyecto": "mesa",
+   "lugar": "patio",
+   "paso": "final",
+   "camara": "orbita",
+   "cielo": "atardecer",
+   "letrero": "$75",
+   "efecto": "brillos"
+  }
+ },
+ "escenas": [
+  {
+   "titulo": "MESA PARA 6",
+   "texto": "¿No caben todos en Año Nuevo? Esta mesa para 6 cuesta $75.",
+   "voz": "¿No caben todos en Año Nuevo? Esta mesa para seis cuesta unos setenta y cinco dólares.",
+   "emoji": "🪵",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "mesa",
+    "lugar": "patio",
+    "paso": "final",
+    "camara": "acercar",
+    "cielo": "atardecer",
+    "letrero": "$75"
+   }
+  },
+  {
+   "titulo": "QUÉDATE AL FINAL",
+   "texto": "Al final, el truco para que no quede chueca.",
+   "voz": "Y al final, el truco para que no quede chueca.",
+   "emoji": "🤫",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "mesa",
+    "lugar": "patio",
+    "paso": "final",
+    "camara": "orbita",
+    "cielo": "dia",
+    "letrero": "AL FINAL",
+    "pose": "pensando"
+   }
+  },
+  {
+   "titulo": "LOS MATERIALES",
+   "texto": "6 tablas de 2x6, 4 de 2x4 y tornillos: unos $75.",
+   "voz": "Seis tablas de dos por seis, cuatro de dos por cuatro y tornillos.",
+   "emoji": "🔩",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "mesa",
+    "lugar": "patio",
+    "paso": 0,
+    "camara": "arriba",
+    "cielo": "dia",
+    "letrero": "MATERIALES",
+    "pose": "señalando"
+   }
+  },
+  {
+   "titulo": "LOS CORTES",
+   "texto": "Las de 2x6, a 6 pies. Con guantes y lentes.",
+   "voz": "Corta las de dos por seis a seis pies. Usa guantes y lentes.",
+   "emoji": "🪚",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "mesa",
+    "lugar": "patio",
+    "paso": 0,
+    "camara": "paneo",
+    "cielo": "dia",
+    "letrero": "6 PIES",
+    "pose": "trabajando"
+   }
+  },
+  {
+   "titulo": "PASO 1",
+   "texto": "4 patas de 28 1/2 pulgadas.",
+   "voz": "Paso uno: cuatro patas de veintiocho pulgadas y media.",
+   "emoji": "📏",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "mesa",
+    "lugar": "patio",
+    "paso": 1,
+    "camara": "frente",
+    "cielo": "dia",
+    "letrero": "PASO 1",
+    "pose": "trabajando"
+   }
+  },
+  {
+   "titulo": "PASO 2",
+   "texto": "El marco: 2 de 66 y 2 de 27 pulgadas.",
+   "voz": "Paso dos: el marco, dos de sesenta y seis pulgadas y dos de veintisiete.",
+   "emoji": "🔧",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "mesa",
+    "lugar": "patio",
+    "paso": 2,
+    "camara": "orbita",
+    "cielo": "dia",
+    "letrero": "PASO 2"
+   }
+  },
+  {
+   "titulo": "PERO OJO",
+   "texto": "Casi todos olvidan revisar si el marco quedó derecho.",
+   "voz": "Pero aquí casi todos se equivocan: no revisan si el marco quedó derecho.",
+   "emoji": "⚠️",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "mesa",
+    "lugar": "patio",
+    "paso": 2,
+    "camara": "acercar",
+    "cielo": "tormenta",
+    "letrero": "ERROR",
+    "pose": "pensando"
+   }
+  },
+  {
+   "titulo": "PASO 3",
+   "texto": "Las 6 tablas encima, atornilladas al marco.",
+   "voz": "Paso tres: las seis tablas encima, atornilladas al marco.",
+   "emoji": "🪛",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "mesa",
+    "lugar": "patio",
+    "paso": 3,
+    "camara": "arriba",
+    "cielo": "dia",
+    "letrero": "PASO 3",
+    "pose": "trabajando"
+   }
+  },
+  {
+   "titulo": "UN ESPACIO",
+   "texto": "Deja el grueso de un clavo entre tablas.",
+   "voz": "Deja el grueso de un clavo entre tablas para que escurra la lluvia.",
+   "emoji": "💧",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "mesa",
+    "lugar": "patio",
+    "paso": 3,
+    "camara": "acercar",
+    "cielo": "dia",
+    "letrero": "ESPACIO",
+    "pose": "señalando"
+   }
+  },
+  {
+   "titulo": "PASO 4",
+   "texto": "Lija las orillas y dale sellador.",
+   "voz": "Paso cuatro: lija las orillas y dale sellador para exterior.",
+   "emoji": "🖌️",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "mesa",
+    "lugar": "patio",
+    "paso": 3,
+    "camara": "paneo",
+    "cielo": "atardecer",
+    "letrero": "PASO 4",
+    "pose": "trabajando"
+   }
+  },
+  {
+   "titulo": "YA QUEDÓ",
+   "texto": "Seis personas, los platos y la olla grande.",
+   "voz": "Y ya quedó: seis personas y la olla más grande de la casa.",
+   "emoji": "🎉",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "mesa",
+    "lugar": "patio",
+    "paso": "final",
+    "camara": "alejar",
+    "cielo": "atardecer",
+    "letrero": "LISTO",
+    "pose": "celebrando",
+    "efecto": "brillos"
+   }
+  },
+  {
+   "titulo": "EL TRUCO",
+   "texto": "Mide en cruz: si las dos medidas son iguales, quedó derecha.",
+   "voz": "El truco: mide el marco en cruz. Si las dos medidas son iguales, quedó derecho.",
+   "emoji": "💡",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "mesa",
+    "lugar": "patio",
+    "paso": 2,
+    "camara": "arriba",
+    "cielo": "atardecer",
+    "letrero": "TRUCO",
+    "pose": "señalando"
+   }
+  },
+  {
+   "titulo": "GUÁRDALO",
+   "texto": "Guárdalo y mándaselo a quien recibe a toda la familia.",
+   "voz": "Guárdalo y mándaselo a quien recibe a toda la familia.",
+   "emoji": "📌",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "mesa",
+    "lugar": "patio",
+    "paso": "final",
+    "camara": "orbita",
+    "cielo": "noche",
+    "letrero": "GUÁRDALO",
+    "pose": "celebrando",
+    "efecto": "confeti"
+   }
+  },
+  {
+   "titulo": "¿LA HARÍAS?",
+   "texto": "¿La harías? Sí o no. Este Año Nuevo, sí caben todos.",
+   "voz": "¿La harías? Sí o no. Sígueme, y este año, sí caben todos.",
+   "emoji": "👇",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "mesa",
+    "lugar": "patio",
+    "paso": "final",
+    "camara": "frente",
+    "cielo": "noche",
+    "letrero": "¿SÍ O NO?",
+    "pose": "señalando",
+    "efecto": "confeti"
+   }
+  }
+ ]
+}
