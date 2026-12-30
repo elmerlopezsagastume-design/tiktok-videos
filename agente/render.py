@@ -62,9 +62,11 @@ def leer_audio(f):
 
 def narrar(texto, base):
     neural, respaldo = VOCES[idioma]
+    neural = g.get("voz_neural") or neural  # p. ej. es-MX-DaliaNeural, es-US-AlonsoNeural
+    rate = g.get("velocidad", "+14%")
     mp3 = base + ".mp3"
     for _ in range(2):
-        r = subprocess.run([sys.executable, os.path.join(AQUI, "tts.py"), neural, texto, mp3], capture_output=True)
+        r = subprocess.run([sys.executable, os.path.join(AQUI, "tts.py"), neural, texto, mp3, rate], capture_output=True)
         if r.returncode == 0 and os.path.exists(mp3) and os.path.getsize(mp3) > 1000:
             words = json.load(open(mp3 + ".json")) if os.path.exists(mp3 + ".json") else []
             return mp3, words, "neural"

@@ -95,3 +95,8 @@
 ## Aprendido 2026-12-29 (corrida 21:52, día de comunidad)
 - Ganador de la semana: "Un domingo en mi país" (Mi país por horas del día): 257 vistas, 8.9 s promedio, 2.2% completas, 11 likes y 2 guardados; el "3 detalles" de contraste quedó en 5.8 s. Hoy (comunidad, datos con ~2 h de retraso): ahorro $20 o $200 250/6.3 s, si fueran un país 130/6.3 s, Pollo Campero 145/6.0 s, Tapatío 59/6.6 s y 1.6% completas. Comunidad retiene ~6 s, contra ~4 s de los explicativos de ayer. Cero compartidos en todo.
 - Patrón: "Mi país" por horas (7 AM, 10 AM, 1 PM...) con un "aquí" en contraste es el formato que más retiene: hacerlo serie (hoy "Un 31 de diciembre en mi país"). Ningún video pasa aún 15 s ni 10%: falta un gancho visual más fuerte en el segundo 0.
+
+## Cambio a humor y variedad (pedido de Elmer, 2026-12-30 11:20)
+- Los 15.6 mil seguidores llegaron por reacciones a videos de Brincos Dieras (comedia): por eso lo explicativo y de comunidad no les llega. Elmer pidió tomar ese humor como BASE: stand-up latino de observación (mamá, suegra, pareja, compadres, fiestas, trabajo, primer invierno en USA), remate cada 5 a 8 s, 100% original (nunca sus chistes, frases, nombre, voz, imagen ni un payaso parecido).
+- Un seguidor le dijo a Elmer: "todos los videos parecen el mismo, no tienen diferencial". Desde ahora cada video cambia voz (render.py acepta "voz_neural" y "velocidad" en el guion), personaje ("persona" en escena3d), sets y estructura respecto al anterior.
+- Reparto nuevo: 7:52, 13:52 y 19:52 humor; 10:52 y 16:52 según el tipo de día; 21:52 "Mi país por horas".
