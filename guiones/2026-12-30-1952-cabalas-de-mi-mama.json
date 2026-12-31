@@ -1,0 +1,332 @@
+{
+ "idioma": "es",
+ "voz_neural": "es-MX-JorgeNeural",
+ "velocidad": "+8%",
+ "titulo": "Las cábalas de mi mamá",
+ "caption": "Mi mamá no cree en cábalas… excepto el 31 de diciembre 😂 Mándaselo a tu mamá y guárdalo para mañana. ¿Tu mamá hace cábalas? Sí o no 👇 Serie Puro humor #humor #comedia #humorlatino #latinosenusa #añonuevo #parati #fyp",
+ "portada": {
+  "etiqueta": "Puro humor",
+  "texto": "Las cábalas de mi mamá",
+  "resalta": "mi mamá",
+  "escena3d": {
+   "set": "escenario",
+   "camara": "frente",
+   "pose": "riendo",
+   "efecto": "confeti",
+   "letrero": "31 DE DICIEMBRE",
+   "persona": {
+    "ropa": 6963104,
+    "pant": 2236962,
+    "piel": 11037509,
+    "pelo": "pelo",
+    "colorPelo": 1710618,
+    "lentes": true
+   }
+  }
+ },
+ "escenas": [
+  {
+   "titulo": "NO CREE EN NADA",
+   "texto": "Mi mamá no cree en cábalas. Excepto el 31 de diciembre.",
+   "voz": "Mi mamá no cree en cábalas. Excepto el treinta y uno de diciembre.",
+   "emoji": "😂",
+   "escena3d": {
+    "set": "escenario",
+    "camara": "descenso",
+    "pose": "hablando",
+    "letrero": "31 DE DICIEMBRE",
+    "persona": {
+     "ropa": 6963104,
+     "pant": 2236962,
+     "piel": 11037509,
+     "pelo": "pelo",
+     "colorPelo": 1710618,
+     "lentes": true
+    }
+   }
+  },
+  {
+   "titulo": "LA MALETA, AL FINAL",
+   "texto": "Y lo de la maleta... te lo cuento al final.",
+   "voz": "Y lo de la maleta... te lo cuento al final.",
+   "emoji": "🧳",
+   "escena3d": {
+    "set": "ciudad",
+    "cielo": "noche",
+    "efecto": "lluvia",
+    "camara": "paneo",
+    "pose": "caminando",
+    "letrero": "LA MALETA",
+    "persona": {
+     "ropa": 6963104,
+     "pant": 2236962,
+     "piel": 11037509,
+     "pelo": "pelo",
+     "colorPelo": 1710618,
+     "lentes": true
+    }
+   }
+  },
+  {
+   "titulo": "DOCE UVAS",
+   "texto": "Doce uvas, doce deseos. A la cuarta ya me estaba ahogando.",
+   "voz": "Doce uvas, doce deseos. A la cuarta uva ya me estaba ahogando.",
+   "emoji": "🍇",
+   "escena3d": {
+    "set": "escenario",
+    "camara": "primerplano",
+    "pose": "sorprendido",
+    "letrero": "12 UVAS",
+    "persona": {
+     "ropa": 6963104,
+     "pant": 2236962,
+     "piel": 11037509,
+     "pelo": "pelo",
+     "colorPelo": 1710618,
+     "lentes": true
+    }
+   },
+   "contador": "1/6"
+  },
+  {
+   "titulo": "DESEO NÚMERO CINCO",
+   "texto": "Deseo cinco: respirar. Deseo seis: agua.",
+   "voz": "Deseo cinco: respirar. Deseo seis: agua.",
+   "emoji": "💧",
+   "escena3d": {
+    "set": "casa",
+    "cielo": "noche",
+    "camara": "acercar",
+    "pose": "triste",
+    "letrero": "DESEO 5",
+    "variante": 3,
+    "persona": {
+     "ropa": 6963104,
+     "pant": 2236962,
+     "piel": 11037509,
+     "pelo": "pelo",
+     "colorPelo": 1710618,
+     "lentes": true
+    }
+   }
+  },
+  {
+   "titulo": "ROPA AMARILLA",
+   "texto": "Ropa amarilla para la suerte. Mi papá, todo amarillo. Parecía taxi.",
+   "voz": "Ropa amarilla para la suerte. Mi papá, todo amarillo. Parecía taxi.",
+   "emoji": "🚕",
+   "escena3d": {
+    "set": "ciudad",
+    "cielo": "noche",
+    "camara": "alejar",
+    "pose": "celebrando",
+    "letrero": "TAXI",
+    "persona": {
+     "ropa": 6963104,
+     "pant": 2236962,
+     "piel": 11037509,
+     "pelo": "pelo",
+     "colorPelo": 1710618,
+     "lentes": true
+    }
+   },
+   "contador": "2/6"
+  },
+  {
+   "titulo": "LENTEJAS EN LA BOLSA",
+   "texto": "Lentejas en la bolsa para el dinero. Abrí la cartera: puras lentejas.",
+   "voz": "Lentejas en la bolsa para el dinero. Abrí la cartera: puras lentejas.",
+   "emoji": "🫘",
+   "escena3d": {
+    "set": "escenario",
+    "camara": "frente",
+    "pose": "pensando",
+    "letrero": "LENTEJAS",
+    "persona": {
+     "ropa": 6963104,
+     "pant": 2236962,
+     "piel": 11037509,
+     "pelo": "pelo",
+     "colorPelo": 1710618,
+     "lentes": true
+    }
+   },
+   "contador": "3/6"
+  },
+  {
+   "titulo": "NO CREE, PERO...",
+   "texto": "Pero mira esto: ella dice 'yo no creo, lo hago por ustedes'.",
+   "voz": "Pero mira esto: ella dice, yo no creo, lo hago por ustedes.",
+   "emoji": "🤨",
+   "escena3d": {
+    "set": "casa",
+    "cielo": "atardecer",
+    "camara": "primerplano",
+    "pose": "señalando",
+    "letrero": "POR USTEDES",
+    "variante": 5,
+    "persona": {
+     "ropa": 6963104,
+     "pant": 2236962,
+     "piel": 11037509,
+     "pelo": "pelo",
+     "colorPelo": 1710618,
+     "lentes": true
+    }
+   }
+  },
+  {
+   "titulo": "COMO SARGENTO",
+   "texto": "Y a las 11:59 reparte uvas como sargento.",
+   "voz": "Y a las doce menos uno reparte uvas como sargento.",
+   "emoji": "🫡",
+   "escena3d": {
+    "set": "casa",
+    "cielo": "noche",
+    "camara": "arriba",
+    "pose": "señalando",
+    "letrero": "11:59",
+    "efecto": "brillos",
+    "variante": 6,
+    "personas": 3,
+    "persona": {
+     "ropa": 6963104,
+     "pant": 2236962,
+     "piel": 11037509,
+     "pelo": "pelo",
+     "colorPelo": 1710618,
+     "lentes": true
+    }
+   }
+  },
+  {
+   "titulo": "EL BALDE DE AGUA",
+   "texto": "Un balde de agua a la calle, para sacar las penas.",
+   "voz": "Un balde de agua a la calle, para sacar las penas.",
+   "emoji": "🪣",
+   "escena3d": {
+    "set": "ciudad",
+    "cielo": "tormenta",
+    "efecto": "lluvia",
+    "camara": "frente",
+    "pose": "trabajando",
+    "letrero": "FUERA PENAS",
+    "persona": {
+     "ropa": 6963104,
+     "pant": 2236962,
+     "piel": 11037509,
+     "pelo": "pelo",
+     "colorPelo": 1710618,
+     "lentes": true
+    }
+   },
+   "contador": "4/6"
+  },
+  {
+   "titulo": "LE CAYÓ AL VECINO",
+   "texto": "Le cayó al vecino. Ahora las penas son de él.",
+   "voz": "Le cayó al vecino. Ahora las penas son de él.",
+   "emoji": "😬",
+   "escena3d": {
+    "set": "escenario",
+    "camara": "orbita",
+    "pose": "riendo",
+    "letrero": "PENAS: VECINO",
+    "persona": {
+     "ropa": 6963104,
+     "pant": 2236962,
+     "piel": 11037509,
+     "pelo": "pelo",
+     "colorPelo": 1710618,
+     "lentes": true
+    }
+   },
+   "contador": "5/6"
+  },
+  {
+   "titulo": "DALE LA VUELTA",
+   "texto": "Y la maleta: una vuelta a la cuadra para viajar todo el año.",
+   "voz": "Y la maleta: una vuelta a la cuadra para viajar todo el año.",
+   "emoji": "🧳",
+   "escena3d": {
+    "set": "ciudad",
+    "cielo": "noche",
+    "efecto": "lluvia",
+    "camara": "paneo",
+    "pose": "caminando",
+    "letrero": "VUELTA",
+    "persona": {
+     "ropa": 6963104,
+     "pant": 2236962,
+     "piel": 11037509,
+     "pelo": "pelo",
+     "colorPelo": 1710618,
+     "lentes": true
+    }
+   },
+   "contador": "6/6"
+  },
+  {
+   "titulo": "¿Y SÍ VIAJÉ?",
+   "texto": "¿Y viajé? Sí. Al trabajo. Todos los días. Doble turno.",
+   "voz": "¿Y viajé? Sí. Al trabajo. Todos los días. Doble turno.",
+   "emoji": "🚌",
+   "escena3d": {
+    "set": "oficina",
+    "camara": "acercar",
+    "pose": "triste",
+    "letrero": "DOBLE TURNO",
+    "efecto": "confeti",
+    "persona": {
+     "ropa": 6963104,
+     "pant": 2236962,
+     "piel": 11037509,
+     "pelo": "pelo",
+     "colorPelo": 1710618,
+     "lentes": true
+    }
+   }
+  },
+  {
+   "titulo": "¿TU MAMÁ TAMBIÉN?",
+   "texto": "¿Tu mamá hace cábalas? Sí o no. Mándaselo a la tuya.",
+   "voz": "¿Tu mamá hace cábalas? Sí o no. Mándaselo a la tuya.",
+   "emoji": "👇",
+   "escena3d": {
+    "set": "escenario",
+    "camara": "frente",
+    "pose": "celebrando",
+    "letrero": "SÍ O NO",
+    "efecto": "confeti",
+    "persona": {
+     "ropa": 6963104,
+     "pant": 2236962,
+     "piel": 11037509,
+     "pelo": "pelo",
+     "colorPelo": 1710618,
+     "lentes": true
+    }
+   }
+  },
+  {
+   "titulo": "SÍGUEME",
+   "texto": "Sígueme. Tranquila, mamá: tú no crees... menos el 31.",
+   "voz": "Sígueme. Tranquila, mamá: tú no crees... menos el treinta y uno.",
+   "emoji": "😂",
+   "escena3d": {
+    "set": "escenario",
+    "camara": "alejar",
+    "pose": "riendo",
+    "letrero": "31 DE DICIEMBRE",
+    "persona": {
+     "ropa": 6963104,
+     "pant": 2236962,
+     "piel": 11037509,
+     "pelo": "pelo",
+     "colorPelo": 1710618,
+     "lentes": true
+    }
+   }
+  }
+ ]
+}
