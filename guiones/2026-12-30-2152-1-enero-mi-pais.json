@@ -1,0 +1,331 @@
+{
+ "idioma": "es",
+ "voz_neural": "es-GT-MartaNeural",
+ "velocidad": "+14%",
+ "titulo": "Un 1 de enero en mi país: 3 detalles",
+ "caption": "Un 1 de enero en mi país tiene 3 detalles que aquí nadie entiende… el tercero duele 🥹 Guárdalo y mándaselo a quien te esperaba en la banqueta. ¿De qué país eres? 👇 Serie Mi país #mipais #cultura #añonuevo #vidadiaria #latinosenusa #hispanosenusa #parati",
+ "marcador": {
+  "desde": 3,
+  "hasta": 1,
+  "texto": "detalles"
+ },
+ "portada": {
+  "etiqueta": "Mi país",
+  "texto": "Un 1 de enero allá",
+  "resalta": "1 de enero",
+  "escena3d": {
+   "set": "casa",
+   "cielo": "atardecer",
+   "camara": "descenso",
+   "pose": "celebrando",
+   "efecto": "brillos",
+   "letrero": "1 DE ENERO",
+   "persona": {
+    "ropa": 15233882,
+    "pant": 3426654,
+    "piel": 13010498,
+    "pelo": "pelo",
+    "colorPelo": 2825232
+   },
+   "variante": 4
+  }
+ },
+ "escenas": [
+  {
+   "titulo": "UN 1 DE ENERO ALLÁ",
+   "texto": "Un 1 de enero en mi país tiene 3 detalles que aquí nadie entiende.",
+   "voz": "Un primero de enero en mi país tiene tres detalles que aquí nadie entiende.",
+   "emoji": "🎉",
+   "escena3d": {
+    "set": "ciudad",
+    "cielo": "atardecer",
+    "camara": "descenso",
+    "pose": "señalando",
+    "efecto": "brillos",
+    "letrero": "1 DE ENERO",
+    "persona": {
+     "ropa": 15233882,
+     "pant": 3426654,
+     "piel": 13010498,
+     "pelo": "pelo",
+     "colorPelo": 2825232
+    }
+   }
+  },
+  {
+   "titulo": "EL TERCERO DUELE",
+   "texto": "El tercero pasa a las seis de la tarde. Y ese duele.",
+   "voz": "El tercero pasa a las seis de la tarde. Y ese duele.",
+   "emoji": "💔",
+   "escena3d": {
+    "set": "casa",
+    "cielo": "tormenta",
+    "efecto": "lluvia",
+    "camara": "orbita",
+    "pose": "triste",
+    "letrero": "6:00 PM",
+    "variante": 1,
+    "persona": {
+     "ropa": 15233882,
+     "pant": 3426654,
+     "piel": 13010498,
+     "pelo": "pelo",
+     "colorPelo": 2825232
+    }
+   }
+  },
+  {
+   "titulo": "DETALLE 1",
+   "texto": "Nueve de la mañana: nadie cocina. Toca el recalentado.",
+   "voz": "Detalle uno. Nueve de la mañana: nadie cocina. Toca el recalentado.",
+   "emoji": "🫓",
+   "escena3d": {
+    "set": "casa",
+    "cielo": "dia",
+    "camara": "paneo",
+    "pose": "caminando",
+    "letrero": "9:00 AM",
+    "variante": 2,
+    "persona": {
+     "ropa": 15233882,
+     "pant": 3426654,
+     "piel": 13010498,
+     "pelo": "pelo",
+     "colorPelo": 2825232
+    }
+   },
+   "contador": "1/3"
+  },
+  {
+   "titulo": "SABE MEJOR QUE ANOCHE",
+   "texto": "El tamal de ayer, recalentado, sabe mejor que en la cena.",
+   "voz": "El tamal de anoche, recalentado, sabe mejor que en la cena. Nadie sabe por qué.",
+   "emoji": "😋",
+   "escena3d": {
+    "set": "tienda",
+    "cielo": "dia",
+    "camara": "alejar",
+    "pose": "celebrando",
+    "efecto": "brillos",
+    "letrero": "RECALENTADO",
+    "persona": {
+     "ropa": 15233882,
+     "pant": 3426654,
+     "piel": 13010498,
+     "pelo": "pelo",
+     "colorPelo": 2825232
+    }
+   }
+  },
+  {
+   "titulo": "AQUÍ, CEREAL Y A TRABAJAR",
+   "texto": "Aquí el 1 de enero desayunas cereal parado y te vas al trabajo.",
+   "voz": "Aquí, el primero de enero desayunas cereal parado, y te vas al trabajo.",
+   "emoji": "🥣",
+   "escena3d": {
+    "set": "ciudad",
+    "cielo": "dia",
+    "efecto": "lluvia",
+    "camara": "frente",
+    "pose": "caminando",
+    "letrero": "TURNO",
+    "persona": {
+     "ropa": 15233882,
+     "pant": 3426654,
+     "piel": 13010498,
+     "pelo": "pelo",
+     "colorPelo": 2825232
+    }
+   }
+  },
+  {
+   "titulo": "DETALLE 2",
+   "texto": "Una de la tarde: la casa se llena de visitas sin avisar.",
+   "voz": "Detalle dos. Una de la tarde: la casa se llena de visitas, sin avisar.",
+   "emoji": "🚪",
+   "escena3d": {
+    "set": "casa",
+    "cielo": "dia",
+    "camara": "frente",
+    "pose": "señalando",
+    "letrero": "1:00 PM",
+    "variante": 3,
+    "persona": {
+     "ropa": 15233882,
+     "pant": 3426654,
+     "piel": 13010498,
+     "pelo": "pelo",
+     "colorPelo": 2825232
+    }
+   },
+   "contador": "2/3"
+  },
+  {
+   "titulo": "PASE ADELANTE",
+   "texto": "La tía llega con su plato y nadie pregunta si avisó.",
+   "voz": "La tía llega con su plato, y nadie le pregunta si avisó. Pase adelante.",
+   "emoji": "🍲",
+   "escena3d": {
+    "set": "casa",
+    "cielo": "atardecer",
+    "camara": "orbita",
+    "pose": "riendo",
+    "letrero": "PASE ADELANTE",
+    "variante": 5,
+    "persona": {
+     "ropa": 15233882,
+     "pant": 3426654,
+     "piel": 13010498,
+     "pelo": "pelo",
+     "colorPelo": 2825232
+    }
+   }
+  },
+  {
+   "titulo": "AQUÍ NADIE ABRE",
+   "texto": "Aquí, si tocan sin avisar, apagas la tele y te escondes.",
+   "voz": "Aquí, si tocan la puerta sin avisar, apagas la tele y te escondes.",
+   "emoji": "🙈",
+   "escena3d": {
+    "set": "oficina",
+    "cielo": "noche",
+    "camara": "primerplano",
+    "pose": "sorprendido",
+    "letrero": "¿QUIÉN ES?",
+    "persona": {
+     "ropa": 15233882,
+     "pant": 3426654,
+     "piel": 13010498,
+     "pelo": "pelo",
+     "colorPelo": 2825232
+    }
+   }
+  },
+  {
+   "titulo": "PERO MIRA ESTO",
+   "texto": "Pero ni el recalentado ni las visitas son lo que más duele.",
+   "voz": "Pero ni el recalentado ni las visitas son lo que más duele.",
+   "emoji": "🤔",
+   "escena3d": {
+    "set": "mundo",
+    "cielo": "noche",
+    "camara": "acercar",
+    "pose": "pensando",
+    "letrero": "PERO...",
+    "persona": {
+     "ropa": 15233882,
+     "pant": 3426654,
+     "piel": 13010498,
+     "pelo": "pelo",
+     "colorPelo": 2825232
+    }
+   }
+  },
+  {
+   "titulo": "DETALLE 3",
+   "texto": "Seis de la tarde: sacas las sillas a la banqueta con tu mamá.",
+   "voz": "Detalle tres. Seis de la tarde: sacas las sillas a la banqueta con tu mamá.",
+   "emoji": "🪑",
+   "escena3d": {
+    "set": "ciudad",
+    "cielo": "atardecer",
+    "camara": "paneo",
+    "pose": "parado",
+    "letrero": "6:00 PM",
+    "persona": {
+     "ropa": 15233882,
+     "pant": 3426654,
+     "piel": 13010498,
+     "pelo": "pelo",
+     "colorPelo": 2825232
+    }
+   },
+   "contador": "3/3"
+  },
+  {
+   "titulo": "ESTE AÑO SÍ",
+   "texto": "Ven pasar a la gente y te dice: este año sí te quedas más.",
+   "voz": "Ven pasar a la gente, y ella te dice: este año sí te quedas más días.",
+   "emoji": "🥹",
+   "escena3d": {
+    "set": "casa",
+    "cielo": "atardecer",
+    "camara": "frente",
+    "pose": "hablando",
+    "letrero": "ESTE AÑO SÍ",
+    "variante": 6,
+    "persona": {
+     "ropa": 15233882,
+     "pant": 3426654,
+     "piel": 13010498,
+     "pelo": "pelo",
+     "colorPelo": 2825232
+    }
+   }
+  },
+  {
+   "titulo": "AQUÍ, UNA LLAMADA",
+   "texto": "Aquí esa banqueta es una videollamada. Y le prometes: este año sí voy.",
+   "voz": "Aquí, esa banqueta es una videollamada. Y le prometes: este año sí voy.",
+   "emoji": "📱",
+   "escena3d": {
+    "set": "ciudad",
+    "cielo": "noche",
+    "efecto": "lluvia",
+    "camara": "acercar",
+    "pose": "triste",
+    "letrero": "LLAMADA",
+    "persona": {
+     "ropa": 15233882,
+     "pant": 3426654,
+     "piel": 13010498,
+     "pelo": "pelo",
+     "colorPelo": 2825232
+    }
+   }
+  },
+  {
+   "titulo": "MÁNDASELO HOY",
+   "texto": "Mándaselo a quien te esperaba en la banqueta. Y guárdalo.",
+   "voz": "Mándaselo a quien te esperaba en la banqueta. Y guárdalo para el primero.",
+   "emoji": "❤️",
+   "escena3d": {
+    "set": "casa",
+    "cielo": "noche",
+    "efecto": "brillos",
+    "camara": "alejar",
+    "pose": "señalando",
+    "letrero": "MÁNDASELO",
+    "variante": 7,
+    "persona": {
+     "ropa": 15233882,
+     "pant": 3426654,
+     "piel": 13010498,
+     "pelo": "pelo",
+     "colorPelo": 2825232
+    }
+   }
+  },
+  {
+   "titulo": "¿DE QUÉ PAÍS ERES?",
+   "texto": "Comenta tu país y sígueme. Porque un 1 de enero en mi país...",
+   "voz": "¿De qué país eres? Comenta tu país y sígueme. Porque un primero de enero en mi país...",
+   "emoji": "🌎",
+   "escena3d": {
+    "set": "mundo",
+    "cielo": "atardecer",
+    "efecto": "confeti",
+    "camara": "orbita",
+    "pose": "celebrando",
+    "letrero": "TU PAÍS",
+    "persona": {
+     "ropa": 15233882,
+     "pant": 3426654,
+     "piel": 13010498,
+     "pelo": "pelo",
+     "colorPelo": 2825232
+    }
+   }
+  }
+ ]
+}
