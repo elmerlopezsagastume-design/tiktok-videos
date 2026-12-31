@@ -1,0 +1,297 @@
+{
+ "idioma": "es",
+ "voz_neural": "es-GT-AndresNeural",
+ "velocidad": "+8%",
+ "titulo": "Mis propósitos duran 3 días",
+ "caption": "Mis propósitos de Año Nuevo duran menos que las 12 uvas 😂 Guárdalo para el 2 de enero y mándaselo a quien ya hizo su lista. ¿Te ha pasado? Sí o no 👇 Comenta LISTA. Serie Puro humor #humor #comedia #humorlatino #latinosenusa #añonuevo #parati #fyp",
+ "portada": {
+  "etiqueta": "Puro humor",
+  "texto": "Mis propósitos duran 3 días",
+  "resalta": "3 días",
+  "escena3d": {
+   "set": "ciudad",
+   "cielo": "noche",
+   "efecto": "lluvia",
+   "camara": "descenso",
+   "pose": "riendo",
+   "letrero": "PROPÓSITOS 2027",
+   "persona": {
+    "ropa": 14262811,
+    "pant": 2373199,
+    "piel": 12157786,
+    "pelo": "sombrero",
+    "colorPelo": 3810324
+   }
+  }
+ },
+ "escenas": [
+  {
+   "titulo": "MI LISTA DE PROPÓSITOS",
+   "texto": "Mis propósitos de Año Nuevo duran menos que las doce uvas.",
+   "voz": "Mis propósitos de Año Nuevo duran menos que las doce uvas.",
+   "emoji": "📝",
+   "escena3d": {
+    "set": "escenario",
+    "camara": "descenso",
+    "pose": "hablando",
+    "letrero": "PROPÓSITOS",
+    "persona": {
+     "ropa": 14262811,
+     "pant": 2373199,
+     "piel": 12157786,
+     "pelo": "sombrero",
+     "colorPelo": 3810324
+    }
+   }
+  },
+  {
+   "titulo": "EL ÚLTIMO, AL FINAL",
+   "texto": "Seis propósitos. Y el último... ese sí lo cumplí. Al final te digo.",
+   "voz": "Seis propósitos. Uno sí lo cumplí. Al final te digo cuál.",
+   "emoji": "🤫",
+   "escena3d": {
+    "set": "ciudad",
+    "cielo": "noche",
+    "efecto": "lluvia",
+    "camara": "paneo",
+    "pose": "caminando",
+    "letrero": "6 PROPÓSITOS",
+    "persona": {
+     "ropa": 14262811,
+     "pant": 2373199,
+     "piel": 12157786,
+     "pelo": "sombrero",
+     "colorPelo": 3810324
+    }
+   }
+  },
+  {
+   "titulo": "UNO: AHORRAR",
+   "texto": "Ahorrar. Compré una alcancía. El dos de enero ya le debía a la alcancía.",
+   "voz": "Uno: ahorrar. El dos de enero ya le debía a la alcancía.",
+   "emoji": "🐷",
+   "escena3d": {
+    "set": "escenario",
+    "camara": "primerplano",
+    "pose": "pensando",
+    "letrero": "AHORRAR",
+    "persona": {
+     "ropa": 14262811,
+     "pant": 2373199,
+     "piel": 12157786,
+     "pelo": "sombrero",
+     "colorPelo": 3810324
+    }
+   },
+   "contador": "1/6"
+  },
+  {
+   "titulo": "DOS: MADRUGAR",
+   "texto": "Alarma a las cinco. A las cinco y un minuto ya la apagué... con el pie.",
+   "voz": "Dos: alarma a las cinco. A las cinco y uno ya la apagué... con el pie.",
+   "emoji": "⏰",
+   "escena3d": {
+    "set": "casa",
+    "cielo": "noche",
+    "camara": "acercar",
+    "pose": "triste",
+    "letrero": "5:00 AM",
+    "variante": 2,
+    "persona": {
+     "ropa": 14262811,
+     "pant": 2373199,
+     "piel": 12157786,
+     "pelo": "sombrero",
+     "colorPelo": 3810324
+    }
+   },
+   "contador": "2/6"
+  },
+  {
+   "titulo": "TRES: INGLÉS",
+   "texto": "Bajé una aplicación de inglés. Ahora me escribe más que mi mamá.",
+   "voz": "Tres: inglés. Bajé una aplicación. Ahora me escribe más que mi mamá.",
+   "emoji": "📱",
+   "escena3d": {
+    "set": "oficina",
+    "camara": "frente",
+    "pose": "sorprendido",
+    "letrero": "ENGLISH",
+    "persona": {
+     "ropa": 14262811,
+     "pant": 2373199,
+     "piel": 12157786,
+     "pelo": "sombrero",
+     "colorPelo": 3810324
+    }
+   },
+   "contador": "3/6"
+  },
+  {
+   "titulo": "CUATRO: SOLTAR EL CELULAR",
+   "texto": "Soltar el celular. Lo solté... para agarrar la tablet.",
+   "voz": "Cuatro: soltar el celular. Lo solté... para agarrar la tablet.",
+   "emoji": "🔌",
+   "escena3d": {
+    "set": "casa",
+    "cielo": "atardecer",
+    "camara": "orbita",
+    "pose": "parado",
+    "letrero": "0% CELULAR",
+    "variante": 4,
+    "persona": {
+     "ropa": 14262811,
+     "pant": 2373199,
+     "piel": 12157786,
+     "pelo": "sombrero",
+     "colorPelo": 3810324
+    }
+   },
+   "contador": "4/6"
+  },
+  {
+   "titulo": "CINCO: CERO COMPRAS",
+   "texto": "Cero compras por internet. Hasta que llegó el paquete 'por si acaso'.",
+   "voz": "Cinco: cero compras por internet. Hasta que llegó el paquete por si acaso.",
+   "emoji": "📦",
+   "escena3d": {
+    "set": "ciudad",
+    "cielo": "tormenta",
+    "efecto": "lluvia",
+    "camara": "frente",
+    "pose": "señalando",
+    "letrero": "POR SI ACASO",
+    "persona": {
+     "ropa": 14262811,
+     "pant": 2373199,
+     "piel": 12157786,
+     "pelo": "sombrero",
+     "colorPelo": 3810324
+    }
+   },
+   "contador": "5/6"
+  },
+  {
+   "titulo": "PERO MIRA ESTO",
+   "texto": "Pero mira esto: mi mamá también hace propósitos. Y ella sí los cumple.",
+   "voz": "Pero mira esto: mi mamá también hace propósitos. Y los cumple.",
+   "emoji": "😳",
+   "escena3d": {
+    "set": "escenario",
+    "camara": "primerplano",
+    "pose": "sorprendido",
+    "letrero": "MI MAMÁ",
+    "persona": {
+     "ropa": 14262811,
+     "pant": 2373199,
+     "piel": 12157786,
+     "pelo": "sombrero",
+     "colorPelo": 3810324
+    }
+   }
+  },
+  {
+   "titulo": "SU PROPÓSITO: YO",
+   "texto": "Su propósito: que yo cumpla los míos. Me llama a las cinco.",
+   "voz": "Su propósito: que yo cumpla los míos. A las cinco: ¿ya te levantaste?",
+   "emoji": "☎️",
+   "escena3d": {
+    "set": "casa",
+    "cielo": "noche",
+    "camara": "arriba",
+    "pose": "señalando",
+    "letrero": "5:01 AM",
+    "variante": 6,
+    "personas": 2,
+    "persona": {
+     "ropa": 14262811,
+     "pant": 2373199,
+     "piel": 12157786,
+     "pelo": "sombrero",
+     "colorPelo": 3810324
+    }
+   }
+  },
+  {
+   "titulo": "SABE MÁS QUE EL BANCO",
+   "texto": "Y sabe más de mis ahorros que el banco.",
+   "voz": "Y sabe más de mis ahorros que el banco.",
+   "emoji": "🏦",
+   "escena3d": {
+    "set": "banco",
+    "camara": "alejar",
+    "pose": "pensando",
+    "letrero": "SALDO: MAMÁ",
+    "persona": {
+     "ropa": 14262811,
+     "pant": 2373199,
+     "piel": 12157786,
+     "pelo": "sombrero",
+     "colorPelo": 3810324
+    }
+   }
+  },
+  {
+   "titulo": "SEIS: LEER MÁS",
+   "texto": "Leer más. Y leí muchísimo... los mensajes del grupo de la familia.",
+   "voz": "Seis: leer más. Y leí muchísimo... el chat de la familia.",
+   "emoji": "📖",
+   "escena3d": {
+    "set": "tienda",
+    "cielo": "atardecer",
+    "camara": "paneo",
+    "pose": "riendo",
+    "letrero": "300 MENSAJES",
+    "persona": {
+     "ropa": 14262811,
+     "pant": 2373199,
+     "piel": 12157786,
+     "pelo": "sombrero",
+     "colorPelo": 3810324
+    }
+   },
+   "contador": "6/6"
+  },
+  {
+   "titulo": "EL QUE SÍ CUMPLÍ",
+   "texto": "¿El que cumplí? No hacer propósitos. Desde el primer día.",
+   "voz": "¿Y el que sí cumplí? Este año no hago propósitos. Cumplido desde el primer día. Mándaselo a quien ya hizo su lista.",
+   "emoji": "🏆",
+   "escena3d": {
+    "set": "escenario",
+    "camara": "acercar",
+    "pose": "celebrando",
+    "letrero": "CUMPLIDO",
+    "efecto": "confeti",
+    "persona": {
+     "ropa": 14262811,
+     "pant": 2373199,
+     "piel": 12157786,
+     "pelo": "sombrero",
+     "colorPelo": 3810324
+    }
+   }
+  },
+  {
+   "titulo": "¿TE HA PASADO?",
+   "texto": "¿Te ha pasado? Sí o no. Comenta LISTA y sígueme.",
+   "voz": "¿Te ha pasado? Sí o no. Comenta lista y sígueme. Mis propósitos duran menos que las doce uvas.",
+   "emoji": "😂",
+   "escena3d": {
+    "set": "ciudad",
+    "cielo": "noche",
+    "efecto": "brillos",
+    "camara": "alejar",
+    "pose": "riendo",
+    "letrero": "LISTA",
+    "persona": {
+     "ropa": 14262811,
+     "pant": 2373199,
+     "piel": 12157786,
+     "pelo": "sombrero",
+     "colorPelo": 3810324
+    }
+   }
+  }
+ ]
+}
