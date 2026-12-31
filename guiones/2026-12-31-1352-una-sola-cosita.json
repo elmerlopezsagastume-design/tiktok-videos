@@ -1,0 +1,319 @@
+{
+ "idioma": "es",
+ "voz_neural": "es-MX-DaliaNeural",
+ "velocidad": "+8%",
+ "titulo": "Cuando tu mamá te manda por una sola cosita",
+ "caption": "El 31 tu mamá te manda por “una sola cosita”… y regresas con todo menos eso 😂 Guárdalo y mándaselo a quien siempre mandan a la tienda. ¿Te ha pasado? Sí o no 👇 Comenta COSITA. Serie Puro humor #humor #comedia #humorlatino #latinosenusa #añonuevo #parati #fyp",
+ "portada": {
+  "etiqueta": "Cuando...",
+  "texto": "Tu mamá: trae una sola cosita",
+  "resalta": "una sola cosita",
+  "escena3d": {
+   "set": "ciudad",
+   "cielo": "noche",
+   "efecto": "lluvia",
+   "camara": "descenso",
+   "pose": "sorprendido",
+   "letrero": "1 COSITA",
+   "persona": {
+    "ropa": 1744527,
+    "pant": 2829124,
+    "piel": 14263415,
+    "pelo": "pelo",
+    "colorPelo": 3810322
+   }
+  }
+ },
+ "escenas": [
+  {
+   "titulo": "UNA SOLA COSITA",
+   "texto": "El 31 tu mamá te manda por una sola cosita.",
+   "voz": "El treinta y uno tu mamá te manda por una sola cosita.",
+   "emoji": "🛒",
+   "escena3d": {
+    "set": "casa",
+    "cielo": "atardecer",
+    "camara": "descenso",
+    "pose": "hablando",
+    "letrero": "1 COSITA",
+    "persona": {
+     "ropa": 1744527,
+     "pant": 2829124,
+     "piel": 14263415,
+     "pelo": "pelo",
+     "colorPelo": 3810322
+    }
+   }
+  },
+  {
+   "titulo": "NO LA VAS A TRAER",
+   "texto": "Spoiler: esa cosita no la vas a traer. Al final verás por qué.",
+   "voz": "Spoiler: esa cosita no la vas a traer. Al final verás por qué.",
+   "emoji": "🤫",
+   "escena3d": {
+    "set": "ciudad",
+    "cielo": "noche",
+    "efecto": "lluvia",
+    "camara": "paneo",
+    "pose": "caminando",
+    "letrero": "6:00 PM",
+    "persona": {
+     "ropa": 1744527,
+     "pant": 2829124,
+     "piel": 14263415,
+     "pelo": "pelo",
+     "colorPelo": 3810322
+    }
+   }
+  },
+  {
+   "titulo": "EL CAMBIO COMPLETO",
+   "texto": "Te da veinte dólares: 'Y me traes el cambio completo, ¿eh?'",
+   "voz": "Te da veinte dólares: y me traes el cambio completo, ¿eh?",
+   "emoji": "💵",
+   "escena3d": {
+    "set": "casa",
+    "cielo": "noche",
+    "camara": "frente",
+    "pose": "parado",
+    "letrero": "$20",
+    "variante": 2,
+    "persona": {
+     "ropa": 1744527,
+     "pant": 2829124,
+     "piel": 14263415,
+     "pelo": "pelo",
+     "colorPelo": 3810322
+    }
+   }
+  },
+  {
+   "titulo": "DE PASO...",
+   "texto": "Ya en la puerta: 'Ah, y de paso trae tomates.' Van dos.",
+   "voz": "Ya en la puerta: ah, y de paso trae tomates. Van dos.",
+   "emoji": "🍅",
+   "escena3d": {
+    "set": "ciudad",
+    "cielo": "atardecer",
+    "camara": "acercar",
+    "pose": "sorprendido",
+    "letrero": "2 COSAS",
+    "persona": {
+     "ropa": 1744527,
+     "pant": 2829124,
+     "piel": 14263415,
+     "pelo": "pelo",
+     "colorPelo": 3810322
+    }
+   }
+  },
+  {
+   "titulo": "¡PERO DE LA BUENA!",
+   "texto": "A media cuadra te grita: '¡Y crema, pero de la buena!'",
+   "voz": "A media cuadra te grita: ¡Y crema, pero de la buena!",
+   "emoji": "📢",
+   "escena3d": {
+    "set": "ciudad",
+    "cielo": "noche",
+    "camara": "orbita",
+    "pose": "señalando",
+    "letrero": "3 COSAS",
+    "variante": 2,
+    "persona": {
+     "ropa": 1744527,
+     "pant": 2829124,
+     "piel": 14263415,
+     "pelo": "pelo",
+     "colorPelo": 3810322
+    }
+   }
+  },
+  {
+   "titulo": "¿CUÁL ES LA BUENA?",
+   "texto": "'¿Cuál es la buena?' 'La que siempre compro.' Nunca has visto cuál compra.",
+   "voz": "¿Cuál es la buena? La que siempre compro. Nunca has visto cuál compra.",
+   "emoji": "🤔",
+   "escena3d": {
+    "set": "ciudad",
+    "cielo": "tormenta",
+    "efecto": "lluvia",
+    "camara": "primerplano",
+    "pose": "pensando",
+    "letrero": "¿CUÁL?",
+    "persona": {
+     "ropa": 1744527,
+     "pant": 2829124,
+     "piel": 14263415,
+     "pelo": "pelo",
+     "colorPelo": 3810322
+    }
+   }
+  },
+  {
+   "titulo": "SUENA EL TELÉFONO",
+   "texto": "Pero mira esto: suena el teléfono. Es ella. Y cambió de opinión.",
+   "voz": "Pero mira esto: suena el teléfono. Es ella. Y cambió de opinión.",
+   "emoji": "📱",
+   "escena3d": {
+    "set": "tienda",
+    "cielo": "noche",
+    "camara": "acercar",
+    "pose": "sorprendido",
+    "letrero": "LLAMADA",
+    "variante": 2,
+    "persona": {
+     "ropa": 1744527,
+     "pant": 2829124,
+     "piel": 14263415,
+     "pelo": "pelo",
+     "colorPelo": 3810322
+    },
+    "personas": 3
+   }
+  },
+  {
+   "titulo": "¿QUESO O CREMA?",
+   "texto": "'Ya no traigas crema, trae queso. Y si no hay queso, trae crema.'",
+   "voz": "Ya no traigas crema, trae queso. Y si no hay queso... trae crema.",
+   "emoji": "🧀",
+   "escena3d": {
+    "set": "tienda",
+    "cielo": "atardecer",
+    "camara": "paneo",
+    "pose": "pensando",
+    "letrero": "¿QUESO?",
+    "persona": {
+     "ropa": 1744527,
+     "pant": 2829124,
+     "piel": 14263415,
+     "pelo": "pelo",
+     "colorPelo": 3810322
+    }
+   }
+  },
+  {
+   "titulo": "EN LA CAJA",
+   "texto": "En la caja: veintitrés dólares. Traes veinte.",
+   "voz": "En la caja: veintitrés dólares. Traes veinte.",
+   "emoji": "🧾",
+   "escena3d": {
+    "set": "dinero",
+    "cielo": "noche",
+    "efecto": "billetes",
+    "camara": "frente",
+    "pose": "triste",
+    "letrero": "$23",
+    "persona": {
+     "ropa": 1744527,
+     "pant": 2829124,
+     "piel": 14263415,
+     "pelo": "pelo",
+     "colorPelo": 3810322
+    }
+   }
+  },
+  {
+   "titulo": "LA DE LA MALA",
+   "texto": "Adivina qué regresas: la crema de la buena.",
+   "voz": "Adivina qué regresas: la crema de la buena.",
+   "emoji": "🥲",
+   "escena3d": {
+    "set": "tienda",
+    "cielo": "noche",
+    "camara": "arriba",
+    "pose": "triste",
+    "letrero": "LA MALA",
+    "persona": {
+     "ropa": 1744527,
+     "pant": 2829124,
+     "piel": 14263415,
+     "pelo": "pelo",
+     "colorPelo": 3810322
+    }
+   }
+  },
+  {
+   "titulo": "CUENTA EL CAMBIO",
+   "texto": "Llegas con tomates, queso y crema de la mala. Ella cuenta el cambio enfrente de ti.",
+   "voz": "Llegas con tomates, queso y crema de la mala. Ella cuenta el cambio enfrente de ti.",
+   "emoji": "🪙",
+   "escena3d": {
+    "set": "ciudad",
+    "cielo": "noche",
+    "efecto": "lluvia",
+    "camara": "descenso",
+    "pose": "caminando",
+    "letrero": "7:30 PM",
+    "persona": {
+     "ropa": 1744527,
+     "pant": 2829124,
+     "piel": 14263415,
+     "pelo": "pelo",
+     "colorPelo": 3810322
+    }
+   }
+  },
+  {
+   "titulo": "¿Y LA COSITA?",
+   "texto": "Y te pregunta: '¿Y la cosita?' Lo peor: ella tampoco se acuerda.",
+   "voz": "Y te pregunta: ¿y la cosita? Lo peor: ella tampoco se acuerda.",
+   "emoji": "😂",
+   "escena3d": {
+    "set": "casa",
+    "cielo": "noche",
+    "camara": "primerplano",
+    "pose": "riendo",
+    "letrero": "¿Y LA COSITA?",
+    "persona": {
+     "ropa": 1744527,
+     "pant": 2829124,
+     "piel": 14263415,
+     "pelo": "pelo",
+     "colorPelo": 3810322
+    }
+   }
+  },
+  {
+   "titulo": "¿TE HA PASADO?",
+   "texto": "¿Te ha pasado? Mándaselo a quien siempre mandan a la tienda. Sígueme.",
+   "voz": "¿Te ha pasado? Sí o no. Mándaselo a quien siempre mandan a la tienda, y sígueme.",
+   "emoji": "👇",
+   "escena3d": {
+    "set": "casa",
+    "cielo": "noche",
+    "efecto": "confeti",
+    "camara": "alejar",
+    "pose": "celebrando",
+    "letrero": "SÍ O NO",
+    "variante": 2,
+    "persona": {
+     "ropa": 1744527,
+     "pant": 2829124,
+     "piel": 14263415,
+     "pelo": "pelo",
+     "colorPelo": 3810322
+    }
+   }
+  },
+  {
+   "titulo": "7:45 PM",
+   "texto": "Tranquilo: en quince minutos te vuelve a mandar... por una sola cosita.",
+   "voz": "Tranquilo: en quince minutos te vuelve a mandar... por una sola cosita.",
+   "emoji": "🔁",
+   "escena3d": {
+    "set": "casa",
+    "cielo": "atardecer",
+    "camara": "orbita",
+    "pose": "hablando",
+    "letrero": "7:45 PM",
+    "persona": {
+     "ropa": 1744527,
+     "pant": 2829124,
+     "piel": 14263415,
+     "pelo": "pelo",
+     "colorPelo": 3810322
+    }
+   }
+  }
+ ]
+}
