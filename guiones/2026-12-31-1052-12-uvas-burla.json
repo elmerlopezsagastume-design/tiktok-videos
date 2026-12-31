@@ -1,0 +1,320 @@
+{
+ "idioma": "es",
+ "voz_neural": "es-US-PalomaNeural",
+ "velocidad": "+14%",
+ "titulo": "Las 12 uvas nacieron de una burla",
+ "caption": "Las 12 uvas que te comes hoy nacieron de una burla 🍇 Y la uva de esta noche crece escondida. Guárdalo y mándaselo a quien siempre se atraganta. ¿Te comes las 12? Sí o no 👇 Comenta UVAS. Serie ¿Sabías que...? #sabiasque #añonuevo #latinosenusa #hispanosenusa #latinos #parati #fyp",
+ "marcador": {
+  "desde": 12,
+  "hasta": 0,
+  "texto": "uvas para el secreto"
+ },
+ "portada": {
+  "etiqueta": "¿Sabías que...?",
+  "texto": "Las 12 uvas nacieron de una burla",
+  "resalta": "burla",
+  "escena3d": {
+   "set": "tienda",
+   "cielo": "atardecer",
+   "efecto": "brillos",
+   "camara": "acercar",
+   "pose": "riendo",
+   "letrero": "12 UVAS",
+   "persona": {
+    "ropa": 2050698,
+    "pant": 2829114,
+    "piel": 11040079,
+    "pelo": "pelo",
+    "colorPelo": 1710618
+   }
+  }
+ },
+ "escenas": [
+  {
+   "titulo": "NACIERON DE UNA BURLA",
+   "texto": "Las doce uvas que te comes hoy nacieron de una burla.",
+   "voz": "Las doce uvas que te comes hoy nacieron de una burla.",
+   "emoji": "🍇",
+   "escena3d": {
+    "set": "ciudad",
+    "cielo": "noche",
+    "efecto": "lluvia",
+    "camara": "descenso",
+    "pose": "señalando",
+    "letrero": "12 UVAS",
+    "persona": {
+     "ropa": 2050698,
+     "pant": 2829114,
+     "piel": 11040079,
+     "pelo": "pelo",
+     "colorPelo": 1710618
+    }
+   }
+  },
+  {
+   "titulo": "Y UN SECRETO",
+   "texto": "Y la uva de esta noche crece escondida. Al final te digo dónde.",
+   "voz": "Y la uva de esta noche crece escondida. Al final te digo dónde.",
+   "emoji": "🤫",
+   "escena3d": {
+    "set": "tienda",
+    "cielo": "dia",
+    "camara": "acercar",
+    "pose": "pensando",
+    "letrero": "¿DÓNDE?",
+    "persona": {
+     "ropa": 2050698,
+     "pant": 2829114,
+     "piel": 11040079,
+     "pelo": "pelo",
+     "colorPelo": 1710618
+    }
+   }
+  },
+  {
+   "titulo": "MADRID, HACE 140 AÑOS",
+   "texto": "Los ricos de Madrid despedían el año a la francesa: champán y uvas.",
+   "voz": "Hace más de cien años, los ricos de Madrid despedían el año a la francesa: con champán y uvas.",
+   "emoji": "🥂",
+   "escena3d": {
+    "set": "casa",
+    "cielo": "noche",
+    "camara": "paneo",
+    "pose": "parado",
+    "letrero": "1880",
+    "variante": 3,
+    "persona": {
+     "ropa": 2050698,
+     "pant": 2829114,
+     "piel": 11040079,
+     "pelo": "pelo",
+     "colorPelo": 1710618
+    }
+   }
+  },
+  {
+   "titulo": "1882: EL COBRO",
+   "texto": "En 1882, el alcalde le puso un cobro a la fiesta en la calle.",
+   "voz": "En mil ochocientos ochenta y dos, el alcalde de Madrid le puso un cobro a la fiesta en la calle.",
+   "emoji": "📜",
+   "escena3d": {
+    "set": "oficina",
+    "camara": "orbita",
+    "pose": "triste",
+    "letrero": "1882",
+    "persona": {
+     "ropa": 2050698,
+     "pant": 2829114,
+     "piel": 11040079,
+     "pelo": "pelo",
+     "colorPelo": 1710618
+    }
+   }
+  },
+  {
+   "titulo": "LA BURLA",
+   "texto": "Unos vecinos fueron a comer uvas con las campanadas, imitando a los ricos.",
+   "voz": "Y unos vecinos se fueron a la plaza a comer uvas con las campanadas, imitando a los ricos para burlarse.",
+   "emoji": "🔔",
+   "escena3d": {
+    "set": "ciudad",
+    "cielo": "noche",
+    "efecto": "confeti",
+    "camara": "arriba",
+    "pose": "celebrando",
+    "letrero": "12 CAMPANADAS",
+    "persona": {
+     "ropa": 2050698,
+     "pant": 2829114,
+     "piel": 11040079,
+     "pelo": "pelo",
+     "colorPelo": 1710618
+    }
+   }
+  },
+  {
+   "titulo": "LA BURLA PEGÓ",
+   "texto": "En 1894 un periódico ya la llamaba costumbre.",
+   "voz": "La burla pegó: en mil ochocientos noventa y cuatro, un periódico ya la llamaba costumbre.",
+   "emoji": "📰",
+   "escena3d": {
+    "set": "ciudad",
+    "cielo": "atardecer",
+    "camara": "alejar",
+    "pose": "caminando",
+    "letrero": "1894",
+    "persona": {
+     "ropa": 2050698,
+     "pant": 2829114,
+     "piel": 11040079,
+     "pelo": "pelo",
+     "colorPelo": 1710618
+    }
+   }
+  },
+  {
+   "titulo": "PERO MIRA ESTO",
+   "texto": "Otra versión: en 1909 a Alicante le sobró uva.",
+   "voz": "Pero mira esto: otra versión dice que en mil novecientos nueve, a Alicante le sobró uva.",
+   "emoji": "🍇",
+   "escena3d": {
+    "set": "fabrica",
+    "cielo": "dia",
+    "camara": "paneo",
+    "pose": "trabajando",
+    "letrero": "1909",
+    "persona": {
+     "ropa": 2050698,
+     "pant": 2829114,
+     "piel": 11040079,
+     "pelo": "pelo",
+     "colorPelo": 1710618
+    }
+   }
+  },
+  {
+   "titulo": "UVAS DE LA SUERTE",
+   "texto": "Y la vendieron como uvas de la suerte. ¿Burla o negocio?",
+   "voz": "Y la vendieron como uvas de la suerte. ¿Burla o negocio? Todavía se discute.",
+   "emoji": "🍀",
+   "escena3d": {
+    "set": "tienda",
+    "cielo": "atardecer",
+    "efecto": "brillos",
+    "camara": "orbita",
+    "pose": "señalando",
+    "letrero": "SUERTE",
+    "persona": {
+     "ropa": 2050698,
+     "pant": 2829114,
+     "piel": 11040079,
+     "pelo": "pelo",
+     "colorPelo": 1710618
+    }
+   }
+  },
+  {
+   "titulo": "HOY, MEDIO MUNDO",
+   "texto": "Hoy las comen en España, Latinoamérica y muchas casas latinas aquí.",
+   "voz": "Hoy las comen en España, en Latinoamérica y en muchas casas latinas aquí.",
+   "emoji": "🌎",
+   "escena3d": {
+    "set": "mundo",
+    "camara": "orbita",
+    "pose": "celebrando",
+    "letrero": "12 DESEOS",
+    "persona": {
+     "ropa": 2050698,
+     "pant": 2829114,
+     "piel": 11040079,
+     "pelo": "pelo",
+     "colorPelo": 1710618
+    }
+   }
+  },
+  {
+   "titulo": "¿UVAS EN DICIEMBRE?",
+   "texto": "Si la cosecha termina en noviembre, ¿cómo hay uvas en diciembre?",
+   "voz": "Ahora, el secreto. Si la cosecha termina en noviembre, ¿cómo hay uvas en diciembre?",
+   "emoji": "❓",
+   "escena3d": {
+    "set": "ciudad",
+    "cielo": "tormenta",
+    "efecto": "lluvia",
+    "camara": "acercar",
+    "pose": "sorprendido",
+    "letrero": "¿CÓMO?",
+    "persona": {
+     "ropa": 2050698,
+     "pant": 2829114,
+     "piel": 11040079,
+     "pelo": "pelo",
+     "colorPelo": 1710618
+    }
+   }
+  },
+  {
+   "titulo": "EN UNA BOLSA DE PAPEL",
+   "texto": "Un agricultor de Alicante tapó cada racimo con una bolsa de papel.",
+   "voz": "Hace más de cien años, un agricultor de Alicante tapó cada racimo con una bolsa de papel.",
+   "emoji": "🛍️",
+   "escena3d": {
+    "set": "tienda",
+    "cielo": "dia",
+    "camara": "frente",
+    "pose": "trabajando",
+    "letrero": "BOLSA DE PAPEL",
+    "variante": 2,
+    "persona": {
+     "ropa": 2050698,
+     "pant": 2829114,
+     "piel": 11040079,
+     "pelo": "pelo",
+     "colorPelo": 1710618
+    }
+   }
+  },
+  {
+   "titulo": "AGUANTA HASTA ENERO",
+   "texto": "La bolsa la protege de insectos y pájaros, y aguanta hasta enero.",
+   "voz": "La bolsa la protege de insectos y pájaros, y la uva aguanta hasta enero.",
+   "emoji": "🗓️",
+   "escena3d": {
+    "set": "casa",
+    "cielo": "noche",
+    "efecto": "brillos",
+    "camara": "orbita",
+    "pose": "celebrando",
+    "letrero": "ENERO",
+    "variante": 4,
+    "persona": {
+     "ropa": 2050698,
+     "pant": 2829114,
+     "piel": 11040079,
+     "pelo": "pelo",
+     "colorPelo": 1710618
+    }
+   }
+  },
+  {
+   "titulo": "¿TE COMES LAS 12?",
+   "texto": "Mándaselo a quien se atraganta. ¿Te comes las doce? Sí o no.",
+   "voz": "Mándaselo a quien siempre se atraganta. ¿Te comes las doce? Comenta UVAS y sígueme.",
+   "emoji": "👇",
+   "escena3d": {
+    "set": "escenario",
+    "camara": "primerplano",
+    "pose": "hablando",
+    "letrero": "COMENTA UVAS",
+    "persona": {
+     "ropa": 2050698,
+     "pant": 2829114,
+     "piel": 11040079,
+     "pelo": "pelo",
+     "colorPelo": 1710618
+    }
+   }
+  },
+  {
+   "titulo": "EMPEZÓ COMO BURLA",
+   "texto": "Esta noche, con la primera uva, acuérdate: empezó como una burla.",
+   "voz": "Y esta noche, con la primera uva, acuérdate: empezó como una burla.",
+   "emoji": "🍇",
+   "escena3d": {
+    "set": "ciudad",
+    "cielo": "noche",
+    "efecto": "lluvia",
+    "camara": "descenso",
+    "pose": "celebrando",
+    "letrero": "2027",
+    "persona": {
+     "ropa": 2050698,
+     "pant": 2829114,
+     "piel": 11040079,
+     "pelo": "pelo",
+     "colorPelo": 1710618
+    }
+   }
+  }
+ ]
+}
