@@ -1,0 +1,356 @@
+{
+ "idioma": "es",
+ "voz_neural": "es-CO-GonzaloNeural",
+ "velocidad": "+14%",
+ "titulo": "Se quemó su taller y hoy tiene 40 súper",
+ "caption": "Se le quemó su taller de zapatos… y hoy tiene más de 40 supermercados 😮🛒 Y el nombre esconde un secreto. Guárdalo y mándaselo a quien empezó con poco. ¿De qué país eres? 👇 Comenta PUERTA. Serie Cómo Empezaron #latinosenusa #hispanosenusa #emprendimiento #historiasdeexito #latinos #parati #fyp",
+ "portada": {
+  "etiqueta": "Cómo empezó",
+  "texto": "Se quemó su taller: hoy 40 súper",
+  "resalta": "40 súper",
+  "escena3d": {
+   "set": "tienda",
+   "cielo": "atardecer",
+   "camara": "descenso",
+   "pose": "celebrando",
+   "letrero": "40+ TIENDAS",
+   "efecto": "brillos",
+   "persona": {
+    "ropa": 15261904,
+    "pant": 5981746,
+    "piel": 13012574,
+    "pelo": "pelo",
+    "colorPelo": 7829367,
+    "bigote": true
+   }
+  }
+ },
+ "escenas": [
+  {
+   "titulo": "SE QUEMÓ SU TALLER",
+   "texto": "Se le quemó su taller de zapatos y hoy tiene cuarenta supermercados.",
+   "voz": "Se le quemó su taller de zapatos... y hoy tiene más de cuarenta supermercados.",
+   "emoji": "🔥",
+   "escena3d": {
+    "set": "taller",
+    "efecto": "fuego",
+    "cielo": "noche",
+    "camara": "descenso",
+    "pose": "triste",
+    "letrero": "40+",
+    "persona": {
+     "ropa": 15261904,
+     "pant": 5981746,
+     "piel": 13012574,
+     "pelo": "pelo",
+     "colorPelo": 7829367,
+     "bigote": true
+    }
+   }
+  },
+  {
+   "titulo": "EL SECRETO DEL NOMBRE",
+   "texto": "Y el nombre de su tienda esconde un secreto. Al final te lo digo.",
+   "voz": "Y el nombre de su primera tienda esconde un secreto. Al final te lo digo.",
+   "emoji": "🤫",
+   "escena3d": {
+    "set": "ciudad",
+    "cielo": "noche",
+    "efecto": "lluvia",
+    "camara": "paneo",
+    "pose": "señalando",
+    "letrero": "¿NORTHGATE?",
+    "persona": {
+     "ropa": 15261904,
+     "pant": 5981746,
+     "piel": 13012574,
+     "pelo": "pelo",
+     "colorPelo": 7829367,
+     "bigote": true
+    }
+   }
+  },
+  {
+   "titulo": "JALOSTOTITLÁN, JALISCO",
+   "texto": "Don Miguel González hacía zapatos en Jalostotitlán, Jalisco.",
+   "voz": "Don Miguel González hacía zapatos en Jalostotitlán, Jalisco, México.",
+   "emoji": "👞",
+   "escena3d": {
+    "set": "taller",
+    "cielo": "dia",
+    "camara": "frente",
+    "pose": "trabajando",
+    "letrero": "ZAPATOS",
+    "persona": {
+     "ropa": 15261904,
+     "pant": 5981746,
+     "piel": 13012574,
+     "pelo": "pelo",
+     "colorPelo": 7829367,
+     "bigote": true
+    }
+   }
+  },
+  {
+   "titulo": "TRECE HIJOS",
+   "texto": "Cuando el taller se quemó, tenía trece hijos que mantener.",
+   "voz": "Cuando su taller se quemó, tenía trece hijos que mantener. Y se fue al norte a trabajar.",
+   "emoji": "👨‍👩‍👧‍👦",
+   "escena3d": {
+    "set": "casa",
+    "cielo": "atardecer",
+    "camara": "alejar",
+    "pose": "pensando",
+    "letrero": "13 HIJOS",
+    "personas": 3,
+    "persona": {
+     "ropa": 15261904,
+     "pant": 5981746,
+     "piel": 13012574,
+     "pelo": "pelo",
+     "colorPelo": 7829367,
+     "bigote": true
+    }
+   }
+  },
+  {
+   "titulo": "1976: TODOS JUNTOS",
+   "texto": "En mil novecientos setenta y seis trajo a toda la familia a California.",
+   "voz": "En mil novecientos setenta y seis, trajo a toda la familia a California.",
+   "emoji": "✈️",
+   "escena3d": {
+    "set": "mundo",
+    "cielo": "dia",
+    "camara": "orbita",
+    "pose": "caminando",
+    "letrero": "1976",
+    "persona": {
+     "ropa": 15261904,
+     "pant": 5981746,
+     "piel": 13012574,
+     "pelo": "pelo",
+     "colorPelo": 7829367,
+     "bigote": true
+    }
+   }
+  },
+  {
+   "titulo": "CUALQUIER TRABAJO",
+   "texto": "Soldador, costurera, lavaplatos, chofer de camión: todos trabajaban.",
+   "voz": "Soldador, costurera, lavaplatos, chofer de camión. Todos trabajaban, y todos juntaban.",
+   "emoji": "🛠️",
+   "escena3d": {
+    "set": "fabrica",
+    "cielo": "noche",
+    "camara": "paneo",
+    "pose": "trabajando",
+    "letrero": "TURNO DOBLE",
+    "persona": {
+     "ropa": 15261904,
+     "pant": 5981746,
+     "piel": 13012574,
+     "pelo": "pelo",
+     "colorPelo": 7829367,
+     "bigote": true
+    }
+   }
+  },
+  {
+   "titulo": "PERO MIRA ESTO",
+   "texto": "Para comprar la primera tienda, uno de sus hijos vendió su casa.",
+   "voz": "Pero mira esto: para comprar la primera tienda, uno de sus hijos vendió su propia casa.",
+   "emoji": "🏠",
+   "escena3d": {
+    "set": "casa",
+    "cielo": "tormenta",
+    "efecto": "lluvia",
+    "camara": "primerplano",
+    "pose": "sorprendido",
+    "letrero": "SE VENDE",
+    "persona": {
+     "ropa": 15261904,
+     "pant": 5981746,
+     "piel": 13012574,
+     "pelo": "pelo",
+     "colorPelo": 7829367,
+     "bigote": true
+    }
+   }
+  },
+  {
+   "titulo": "UNA LICORERÍA",
+   "texto": "Era una licorería chiquita en Anaheim. Abrió el 2 de enero de 1980.",
+   "voz": "Era una licorería chiquita en Anaheim, y abrió el dos de enero de mil novecientos ochenta.",
+   "emoji": "🏪",
+   "escena3d": {
+    "set": "tienda",
+    "cielo": "atardecer",
+    "camara": "acercar",
+    "pose": "parado",
+    "letrero": "2 ENE 1980",
+    "persona": {
+     "ropa": 15261904,
+     "pant": 5981746,
+     "piel": 13012574,
+     "pelo": "pelo",
+     "colorPelo": 7829367,
+     "bigote": true
+    }
+   }
+  },
+  {
+   "titulo": "LOS VECINOS PEDÍAN",
+   "texto": "Los vecinos pedían comida de su tierra, y la volvieron mercado.",
+   "voz": "Los vecinos latinos pedían comida de su tierra... y la familia la convirtió en mercado.",
+   "emoji": "🌽",
+   "escena3d": {
+    "set": "tienda",
+    "cielo": "dia",
+    "camara": "paneo",
+    "pose": "señalando",
+    "letrero": "MERCADO",
+    "personas": 3,
+    "variante": 2,
+    "persona": {
+     "ropa": 15261904,
+     "pant": 5981746,
+     "piel": 13012574,
+     "pelo": "pelo",
+     "colorPelo": 7829367,
+     "bigote": true
+    }
+   }
+  },
+  {
+   "titulo": "CERO EMPLEADOS",
+   "texto": "Año y medio sin contratar a nadie: la familia lo hacía todo.",
+   "voz": "Año y medio sin contratar a nadie. La familia lo hacía todo.",
+   "emoji": "💪",
+   "escena3d": {
+    "set": "tienda",
+    "cielo": "noche",
+    "camara": "arriba",
+    "pose": "trabajando",
+    "letrero": "0 EMPLEADOS",
+    "persona": {
+     "ropa": 15261904,
+     "pant": 5981746,
+     "piel": 13012574,
+     "pelo": "pelo",
+     "colorPelo": 7829367,
+     "bigote": true
+    }
+   }
+  },
+  {
+   "titulo": "TORTILLAS DE PIEDRA",
+   "texto": "Hoy hacen la masa cada día con maíz molido en piedra.",
+   "voz": "Hasta hoy hacen la masa cada día, con maíz molido en piedra, como allá.",
+   "emoji": "🫓",
+   "escena3d": {
+    "set": "fabrica",
+    "cielo": "atardecer",
+    "camara": "acercar",
+    "pose": "trabajando",
+    "letrero": "CADA DÍA",
+    "persona": {
+     "ropa": 15261904,
+     "pant": 5981746,
+     "piel": 13012574,
+     "pelo": "pelo",
+     "colorPelo": 7829367,
+     "bigote": true
+    }
+   }
+  },
+  {
+   "titulo": "40 AÑOS DESPUÉS",
+   "texto": "Hoy son más de cuarenta tiendas y miles de empleados.",
+   "voz": "Hoy Northgate González tiene más de cuarenta tiendas y miles de empleados.",
+   "emoji": "📈",
+   "escena3d": {
+    "set": "grafica",
+    "direccion": "sube",
+    "cielo": "noche",
+    "camara": "orbita",
+    "pose": "celebrando",
+    "letrero": "40+ TIENDAS",
+    "persona": {
+     "ropa": 15261904,
+     "pant": 5981746,
+     "piel": 13012574,
+     "pelo": "pelo",
+     "colorPelo": 7829367,
+     "bigote": true
+    }
+   }
+  },
+  {
+   "titulo": "MIL MILLONES",
+   "texto": "Venden alrededor de mil millones de dólares al año.",
+   "voz": "Y venden alrededor de mil millones de dólares al año.",
+   "emoji": "💵",
+   "escena3d": {
+    "set": "dinero",
+    "efecto": "billetes",
+    "cielo": "atardecer",
+    "camara": "frente",
+    "pose": "celebrando",
+    "letrero": "$1,000 MILLONES",
+    "persona": {
+     "ropa": 15261904,
+     "pant": 5981746,
+     "piel": 13012574,
+     "pelo": "pelo",
+     "colorPelo": 7829367,
+     "bigote": true
+    }
+   }
+  },
+  {
+   "titulo": "EL SECRETO",
+   "texto": "Dejaron el nombre Northgate: para ellos es 'la puerta del norte'.",
+   "voz": "¿El secreto? Dejaron el nombre Northgate, porque para ellos significa: la puerta del norte.",
+   "emoji": "🚪",
+   "escena3d": {
+    "set": "ciudad",
+    "cielo": "noche",
+    "efecto": "lluvia",
+    "camara": "descenso",
+    "pose": "señalando",
+    "letrero": "LA PUERTA",
+    "persona": {
+     "ropa": 15261904,
+     "pant": 5981746,
+     "piel": 13012574,
+     "pelo": "pelo",
+     "colorPelo": 7829367,
+     "bigote": true
+    }
+   }
+  },
+  {
+   "titulo": "¿DE QUÉ PAÍS ERES?",
+   "texto": "Guárdalo y mándaselo a quien empezó con poco. ¿De qué país eres? Sígueme.",
+   "voz": "Guárdalo y mándaselo a quien empezó con poco. ¿De qué país eres? Sígueme. Porque todo empezó con un taller que se quemó.",
+   "emoji": "🫶",
+   "escena3d": {
+    "set": "tienda",
+    "cielo": "noche",
+    "efecto": "confeti",
+    "camara": "alejar",
+    "pose": "celebrando",
+    "letrero": "COMENTA PUERTA",
+    "personas": 3,
+    "persona": {
+     "ropa": 15261904,
+     "pant": 5981746,
+     "piel": 13012574,
+     "pelo": "pelo",
+     "colorPelo": 7829367,
+     "bigote": true
+    }
+   }
+  }
+ ]
+}
