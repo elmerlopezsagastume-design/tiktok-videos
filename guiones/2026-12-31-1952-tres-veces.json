@@ -1,0 +1,318 @@
+{
+ "idioma": "es",
+ "voz_neural": "es-US-AlonsoNeural",
+ "velocidad": "+8%",
+ "titulo": "Cuando el Año Nuevo llega tres veces",
+ "caption": "En mi casa el Año Nuevo llega tres veces… y ninguna a tiempo 😂 Guárdalo y mándaselo al tío que siempre está en el baño a las 12. ¿Te ha pasado? Sí o no 👇 Comenta VEZ 3. Serie Puro humor #humor #comedia #humorlatino #latinosenusa #añonuevo #parati #fyp",
+ "portada": {
+  "etiqueta": "Cuando...",
+  "texto": "El Año Nuevo llegó tres veces",
+  "resalta": "tres veces",
+  "escena3d": {
+   "set": "casa",
+   "cielo": "noche",
+   "efecto": "brillos",
+   "camara": "frente",
+   "pose": "sorprendido",
+   "letrero": "3 VECES",
+   "persona": {
+    "ropa": 3038158,
+    "pant": 3881787,
+    "piel": 13010498,
+    "pelo": "pelo",
+    "colorPelo": 1710618
+   }
+  }
+ },
+ "escenas": [
+  {
+   "titulo": "LLEGA TRES VECES",
+   "texto": "En mi casa el Año Nuevo llega tres veces.",
+   "voz": "En mi casa el Año Nuevo llega tres veces.",
+   "emoji": "🎆",
+   "escena3d": {
+    "set": "casa",
+    "cielo": "noche",
+    "camara": "descenso",
+    "pose": "hablando",
+    "letrero": "3 VECES",
+    "persona": {
+     "ropa": 3038158,
+     "pant": 3881787,
+     "piel": 13010498,
+     "pelo": "pelo",
+     "colorPelo": 1710618
+    }
+   }
+  },
+  {
+   "titulo": "LA TERCERA...",
+   "texto": "Y la tercera nadie la vio venir.",
+   "voz": "Y la tercera, nadie la vio venir.",
+   "emoji": "🤫",
+   "escena3d": {
+    "set": "ciudad",
+    "cielo": "noche",
+    "efecto": "lluvia",
+    "camara": "paneo",
+    "pose": "caminando",
+    "letrero": "10:00 PM",
+    "persona": {
+     "ropa": 3038158,
+     "pant": 3881787,
+     "piel": 13010498,
+     "pelo": "pelo",
+     "colorPelo": 1710618
+    }
+   }
+  },
+  {
+   "titulo": "¡FELIZ AÑO, MIJO!",
+   "texto": "Diez de la noche: '¡Feliz año, mijo!' Es mi mamá.",
+   "voz": "Diez de la noche: ¡Feliz año, mijo! Es mi mamá.",
+   "emoji": "📱",
+   "escena3d": {
+    "set": "casa",
+    "cielo": "atardecer",
+    "camara": "acercar",
+    "pose": "sorprendido",
+    "letrero": "VEZ 1",
+    "variante": 2,
+    "persona": {
+     "ropa": 3038158,
+     "pant": 3881787,
+     "piel": 13010498,
+     "pelo": "pelo",
+     "colorPelo": 1710618
+    }
+   }
+  },
+  {
+   "titulo": "CON CEBOLLA",
+   "texto": "Allá ya es medianoche. Yo picando cebolla, llorando. De cebolla.",
+   "voz": "Allá ya es medianoche. Yo picando cebolla, llorando... de cebolla.",
+   "emoji": "🧅",
+   "escena3d": {
+    "set": "casa",
+    "cielo": "noche",
+    "camara": "primerplano",
+    "pose": "triste",
+    "letrero": "10:01 PM",
+    "persona": {
+     "ropa": 3038158,
+     "pant": 3881787,
+     "piel": 13010498,
+     "pelo": "pelo",
+     "colorPelo": 1710618
+    }
+   }
+  },
+  {
+   "titulo": "TRES RELOJES",
+   "texto": "11:50. El tío pone la cuenta en su celular. La tía, en la tele.",
+   "voz": "Once cincuenta. El tío pone la cuenta en su celular. La tía, en la tele.",
+   "emoji": "⏱️",
+   "escena3d": {
+    "set": "casa",
+    "cielo": "noche",
+    "camara": "orbita",
+    "pose": "señalando",
+    "letrero": "11:50 PM",
+    "persona": {
+     "ropa": 3038158,
+     "pant": 3881787,
+     "piel": 13010498,
+     "pelo": "pelo",
+     "colorPelo": 1710618
+    }
+   }
+  },
+  {
+   "titulo": "LA ABUELA",
+   "texto": "La abuela ya anda abrazando a todos. 'Por si me da sueño.'",
+   "voz": "La abuela ya anda abrazando a todos. Por si me da sueño.",
+   "emoji": "👵",
+   "escena3d": {
+    "set": "casa",
+    "cielo": "atardecer",
+    "camara": "frente",
+    "pose": "riendo",
+    "letrero": "11:59 PM",
+    "variante": 2,
+    "persona": {
+     "ropa": 3038158,
+     "pant": 3881787,
+     "piel": 13010498,
+     "pelo": "pelo",
+     "colorPelo": 1710618
+    }
+   }
+  },
+  {
+   "titulo": "¡CERO!",
+   "texto": "El celular del tío llega a cero. ¡Abrazos, lágrimas, uvas!",
+   "voz": "El celular del tío llega a cero. ¡Abrazos, lágrimas, uvas!",
+   "emoji": "🍇",
+   "escena3d": {
+    "set": "casa",
+    "cielo": "noche",
+    "efecto": "confeti",
+    "camara": "alejar",
+    "pose": "celebrando",
+    "letrero": "12:00",
+    "persona": {
+     "ropa": 3038158,
+     "pant": 3881787,
+     "piel": 13010498,
+     "pelo": "pelo",
+     "colorPelo": 1710618
+    }
+   }
+  },
+  {
+   "titulo": "PERO MIRA ESTO",
+   "texto": "Pero mira esto: la tele dice que faltan diez segundos.",
+   "voz": "Pero mira esto: la tele dice que faltan diez segundos.",
+   "emoji": "📺",
+   "escena3d": {
+    "set": "ciudad",
+    "cielo": "tormenta",
+    "efecto": "lluvia",
+    "camara": "primerplano",
+    "pose": "sorprendido",
+    "letrero": "11:59:50",
+    "persona": {
+     "ropa": 3038158,
+     "pant": 3881787,
+     "piel": 13010498,
+     "pelo": "pelo",
+     "colorPelo": 1710618
+    }
+   }
+  },
+  {
+   "titulo": "¡TODAVÍA NO!",
+   "texto": "La tía: '¡Todavía no!' Y todos se sueltan del abrazo.",
+   "voz": "La tía: ¡Todavía no! Y todos se sueltan del abrazo.",
+   "emoji": "✋",
+   "escena3d": {
+    "set": "casa",
+    "cielo": "noche",
+    "camara": "paneo",
+    "pose": "parado",
+    "letrero": "¡ALTO!",
+    "persona": {
+     "ropa": 3038158,
+     "pant": 3881787,
+     "piel": 13010498,
+     "pelo": "pelo",
+     "colorPelo": 1710618
+    }
+   }
+  },
+  {
+   "titulo": "AHORA SÍ",
+   "texto": "La tele llega a cero. Vez dos: abrazos aprobados por la tía.",
+   "voz": "La tele llega a cero. Vez dos: abrazos aprobados por la tía.",
+   "emoji": "🥳",
+   "escena3d": {
+    "set": "ciudad",
+    "cielo": "noche",
+    "efecto": "brillos",
+    "camara": "descenso",
+    "pose": "celebrando",
+    "letrero": "VEZ 2",
+    "persona": {
+     "ropa": 3038158,
+     "pant": 3881787,
+     "piel": 13010498,
+     "pelo": "pelo",
+     "colorPelo": 1710618
+    }
+   }
+  },
+  {
+   "titulo": "¿Y LA TERCERA?",
+   "texto": "¿La tercera? A las doce y cuatro sale el tío del baño.",
+   "voz": "¿La tercera? A las doce y cuatro, sale el tío del baño.",
+   "emoji": "🚪",
+   "escena3d": {
+    "set": "casa",
+    "cielo": "noche",
+    "camara": "frente",
+    "pose": "caminando",
+    "letrero": "12:04",
+    "variante": 2,
+    "persona": {
+     "ropa": 3038158,
+     "pant": 3881787,
+     "piel": 13010498,
+     "pelo": "pelo",
+     "colorPelo": 1710618
+    }
+   }
+  },
+  {
+   "titulo": "¡TRES, DOS, UNO!",
+   "texto": "Grita '¡Tres, dos, uno!' Nadie le dice nada. Todos lo abrazamos.",
+   "voz": "Grita: ¡Tres, dos, uno! Nadie le dice nada. Todos lo abrazamos.",
+   "emoji": "🤗",
+   "escena3d": {
+    "set": "casa",
+    "cielo": "atardecer",
+    "efecto": "confeti",
+    "camara": "orbita",
+    "pose": "riendo",
+    "letrero": "VEZ 3",
+    "persona": {
+     "ropa": 3038158,
+     "pant": 3881787,
+     "piel": 13010498,
+     "pelo": "pelo",
+     "colorPelo": 1710618
+    }
+   }
+  },
+  {
+   "titulo": "¿TE HA PASADO?",
+   "texto": "¿Te ha pasado? Mándaselo al tío del baño y sígueme.",
+   "voz": "¿Te ha pasado? Sí o no. Mándaselo al tío del baño, y sígueme.",
+   "emoji": "👇",
+   "escena3d": {
+    "set": "ciudad",
+    "cielo": "noche",
+    "efecto": "lluvia",
+    "camara": "alejar",
+    "pose": "señalando",
+    "letrero": "SÍ O NO",
+    "persona": {
+     "ropa": 3038158,
+     "pant": 3881787,
+     "piel": 13010498,
+     "pelo": "pelo",
+     "colorPelo": 1710618
+    }
+   }
+  },
+  {
+   "titulo": "EL PRÓXIMO AÑO",
+   "texto": "Y el próximo año, el Año Nuevo vuelve a llegar tres veces.",
+   "voz": "Y el próximo año... vuelve a llegar tres veces.",
+   "emoji": "🔁",
+   "escena3d": {
+    "set": "casa",
+    "cielo": "noche",
+    "camara": "primerplano",
+    "pose": "hablando",
+    "letrero": "3 VECES",
+    "persona": {
+     "ropa": 3038158,
+     "pant": 3881787,
+     "piel": 13010498,
+     "pelo": "pelo",
+     "colorPelo": 1710618
+    }
+   }
+  }
+ ]
+}
