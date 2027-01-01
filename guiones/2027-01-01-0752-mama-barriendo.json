@@ -1,0 +1,329 @@
+{
+ "idioma": "es",
+ "voz_neural": "es-GT-MartaNeural",
+ "velocidad": "+8%",
+ "titulo": "El 1 de enero en mi casa",
+ "caption": "1 de enero, 7 de la mañana… y mi mamá ya barriendo 😂 Guárdalo y mándaselo a quien va por el tercer recalentado. ¿Te ha pasado? Sí o no 👇 Comenta UVA. Serie Puro humor #humor #comedia #humorlatino #latinosenusa #añonuevo #parati #fyp",
+ "portada": {
+  "etiqueta": "Así somos",
+  "texto": "1 de enero: mamá barriendo",
+  "resalta": "barriendo",
+  "escena3d": {
+   "set": "casa",
+   "camara": "frente",
+   "pose": "riendo",
+   "letrero": "7:00 AM",
+   "persona": {
+    "ropa": 10167093,
+    "pant": 2238513,
+    "piel": 11038026,
+    "pelo": "pelo",
+    "colorPelo": 3875604,
+    "lentes": true
+   },
+   "cielo": "dia",
+   "efecto": "brillos"
+  }
+ },
+ "escenas": [
+  {
+   "titulo": "7 AM, 1 DE ENERO",
+   "texto": "Primero de enero, siete de la mañana, y mi mamá ya barriendo.",
+   "voz": "Primero de enero, siete de la mañana, y mi mamá ya barriendo.",
+   "emoji": "🧹",
+   "escena3d": {
+    "set": "casa",
+    "camara": "descenso",
+    "pose": "sorprendido",
+    "letrero": "7:00 AM",
+    "persona": {
+     "ropa": 10167093,
+     "pant": 2238513,
+     "piel": 11038026,
+     "pelo": "pelo",
+     "colorPelo": 3875604,
+     "lentes": true
+    },
+    "cielo": "dia"
+   }
+  },
+  {
+   "titulo": "LO DEL SILLÓN",
+   "texto": "Y lo que sacó debajo del sillón... te lo cuento al final.",
+   "voz": "Y lo que sacó debajo del sillón... te lo cuento al final.",
+   "emoji": "🛋️",
+   "escena3d": {
+    "set": "escenario",
+    "camara": "primerplano",
+    "pose": "hablando",
+    "letrero": "AL FINAL",
+    "persona": {
+     "ropa": 10167093,
+     "pant": 2238513,
+     "piel": 11038026,
+     "pelo": "pelo",
+     "colorPelo": 3875604,
+     "lentes": true
+    },
+    "efecto": "brillos"
+   }
+  },
+  {
+   "titulo": "SE DURMIÓ A LAS 3",
+   "texto": "Nos dormimos a las tres. Ella, a las tres y cinco.",
+   "voz": "Nos dormimos a las tres. Ella, a las tres y cinco.",
+   "emoji": "😴",
+   "escena3d": {
+    "set": "casa",
+    "camara": "frente",
+    "pose": "riendo",
+    "letrero": "3:05 AM",
+    "persona": {
+     "ropa": 10167093,
+     "pant": 2238513,
+     "piel": 11038026,
+     "pelo": "pelo",
+     "colorPelo": 3875604,
+     "lentes": true
+    },
+    "cielo": "noche",
+    "variante": 2
+   }
+  },
+  {
+   "titulo": "BARRE CON TODO",
+   "texto": "Barre tan fuerte que se lleva el polvo, el sueño y mis propósitos.",
+   "voz": "Barre tan fuerte que se lleva el polvo, el sueño y mis propósitos.",
+   "emoji": "💨",
+   "escena3d": {
+    "set": "escenario",
+    "camara": "orbita",
+    "pose": "señalando",
+    "letrero": "¡A BARRER!",
+    "persona": {
+     "ropa": 10167093,
+     "pant": 2238513,
+     "piel": 11038026,
+     "pelo": "pelo",
+     "colorPelo": 3875604,
+     "lentes": true
+    }
+   }
+  },
+  {
+   "titulo": "MENÚ DEL DÍA",
+   "texto": "Desayuno: recalentado. Almuerzo: recalentado. Cena: el recalentado del recalentado.",
+   "voz": "Desayuno: recalentado. Almuerzo: recalentado. Cena: el recalentado del recalentado.",
+   "emoji": "🍲",
+   "escena3d": {
+    "set": "casa",
+    "camara": "acercar",
+    "pose": "pensando",
+    "letrero": "RECALENTADO",
+    "persona": {
+     "ropa": 10167093,
+     "pant": 2238513,
+     "piel": 11038026,
+     "pelo": "pelo",
+     "colorPelo": 3875604,
+     "lentes": true
+    },
+    "cielo": "atardecer"
+   }
+  },
+  {
+   "titulo": "EL TAMAL HEREDADO",
+   "texto": "El tamal del treinta y uno ya no es tamal. Es herencia familiar.",
+   "voz": "El tamal del treinta y uno ya no es tamal. Es herencia familiar.",
+   "emoji": "🫔",
+   "escena3d": {
+    "set": "tienda",
+    "camara": "paneo",
+    "pose": "hablando",
+    "letrero": "HERENCIA",
+    "persona": {
+     "ropa": 10167093,
+     "pant": 2238513,
+     "piel": 11038026,
+     "pelo": "pelo",
+     "colorPelo": 3875604,
+     "lentes": true
+    },
+    "cielo": "noche",
+    "efecto": "lluvia"
+   }
+  },
+  {
+   "titulo": "EL BOTE DE HELADO",
+   "texto": "Abres el bote de helado... y es pavo. Todos los años caigo.",
+   "voz": "Abres el bote de helado... y es pavo. Todos los años caigo.",
+   "emoji": "🍦",
+   "escena3d": {
+    "set": "casa",
+    "camara": "primerplano",
+    "pose": "triste",
+    "letrero": "ES PAVO",
+    "persona": {
+     "ropa": 10167093,
+     "pant": 2238513,
+     "piel": 11038026,
+     "pelo": "pelo",
+     "colorPelo": 3875604,
+     "lentes": true
+    },
+    "cielo": "noche"
+   }
+  },
+  {
+   "titulo": "MI PAPÁ DORMIDO",
+   "texto": "Papá dormido con el control. Le cambias: lo estaba viendo.",
+   "voz": "Papá, dormido con el control. Le cambias: lo estaba viendo.",
+   "emoji": "📺",
+   "escena3d": {
+    "set": "escenario",
+    "camara": "frente",
+    "pose": "riendo",
+    "letrero": "LO ESTABA VIENDO",
+    "persona": {
+     "ropa": 10167093,
+     "pant": 2238513,
+     "piel": 11038026,
+     "pelo": "pelo",
+     "colorPelo": 3875604,
+     "lentes": true
+    },
+    "cielo": "noche"
+   }
+  },
+  {
+   "titulo": "PERO MIRA ESTO",
+   "texto": "Mamá dice: hoy no se cocina, descansen. A la una, cocinando para veinte.",
+   "voz": "Pero mira: hoy no se cocina, descansen. A la una, cocinando para veinte.",
+   "emoji": "🍳",
+   "escena3d": {
+    "set": "ciudad",
+    "camara": "descenso",
+    "pose": "sorprendido",
+    "letrero": "PARA 20",
+    "persona": {
+     "ropa": 10167093,
+     "pant": 2238513,
+     "piel": 11038026,
+     "pelo": "pelo",
+     "colorPelo": 3875604,
+     "lentes": true
+    },
+    "cielo": "tormenta",
+    "efecto": "lluvia"
+   }
+  },
+  {
+   "titulo": "LA TÍA Y SU PLATO",
+   "texto": "La tía llega con un plato para que prueben. Se lleva tres llenos.",
+   "voz": "La tía trae un platito para que prueben. Se va con tres llenos.",
+   "emoji": "🍽️",
+   "escena3d": {
+    "set": "casa",
+    "camara": "alejar",
+    "pose": "caminando",
+    "letrero": "1 → 3",
+    "persona": {
+     "ropa": 10167093,
+     "pant": 2238513,
+     "piel": 11038026,
+     "pelo": "pelo",
+     "colorPelo": 3875604,
+     "lentes": true
+    },
+    "cielo": "atardecer"
+   }
+  },
+  {
+   "titulo": "EL CHAT FAMILIAR",
+   "texto": "El tío manda el mismo video de feliz año cinco veces.",
+   "voz": "Y el tío manda el mismo video de feliz año. Cinco veces.",
+   "emoji": "📱",
+   "escena3d": {
+    "set": "escenario",
+    "camara": "orbita",
+    "pose": "riendo",
+    "letrero": "5 VECES",
+    "persona": {
+     "ropa": 10167093,
+     "pant": 2238513,
+     "piel": 11038026,
+     "pelo": "pelo",
+     "colorPelo": 3875604,
+     "lentes": true
+    },
+    "cielo": "noche",
+    "efecto": "confeti"
+   }
+  },
+  {
+   "titulo": "LO DEL SILLÓN",
+   "texto": "Lo del sillón: una uva. La número doce. Mi deseo no cuenta.",
+   "voz": "¿Lo del sillón? Una uva. La número doce. O sea que mi deseo... todavía no cuenta.",
+   "emoji": "🍇",
+   "escena3d": {
+    "set": "casa",
+    "camara": "primerplano",
+    "pose": "sorprendido",
+    "letrero": "UVA 12",
+    "persona": {
+     "ropa": 10167093,
+     "pant": 2238513,
+     "piel": 11038026,
+     "pelo": "pelo",
+     "colorPelo": 3875604,
+     "lentes": true
+    },
+    "cielo": "noche",
+    "efecto": "brillos"
+   }
+  },
+  {
+   "titulo": "¿TE HA PASADO?",
+   "texto": "¿Te ha pasado? Sí o no. Mándaselo a quien va por el tercer recalentado.",
+   "voz": "¿Te ha pasado? Sí o no. Mándaselo a quien va por el tercer recalentado, y sígueme.",
+   "emoji": "😂",
+   "escena3d": {
+    "set": "ciudad",
+    "camara": "alejar",
+    "pose": "señalando",
+    "letrero": "SÍ O NO",
+    "persona": {
+     "ropa": 10167093,
+     "pant": 2238513,
+     "piel": 11038026,
+     "pelo": "pelo",
+     "colorPelo": 3875604,
+     "lentes": true
+    },
+    "cielo": "noche",
+    "efecto": "lluvia"
+   }
+  },
+  {
+   "titulo": "Y MAÑANA...",
+   "texto": "Y mañana, a las siete... mi mamá barriendo otra vez.",
+   "voz": "Y mañana, a las siete... mi mamá, barriendo otra vez.",
+   "emoji": "🧹",
+   "escena3d": {
+    "set": "escenario",
+    "camara": "primerplano",
+    "pose": "hablando",
+    "letrero": "7:00 AM",
+    "persona": {
+     "ropa": 10167093,
+     "pant": 2238513,
+     "piel": 11038026,
+     "pelo": "pelo",
+     "colorPelo": 3875604,
+     "lentes": true
+    },
+    "cielo": "atardecer"
+   }
+  }
+ ]
+}
