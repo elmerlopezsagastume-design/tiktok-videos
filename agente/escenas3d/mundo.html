@@ -534,6 +534,14 @@ const PROYECTOS = {
     g => { for (let i = 0; i < 6; i++) box(3.7, 0.16, 0.31, MAD(), 0, 2.23, -0.85 + i * 0.34, g); },
     g => { maceta(g, 0.9, 2.31, 0, 0.7); for (const x of [-1.1, -0.3]) cil(0.22, 0.22, 0.03, M(0xf4f4f4), x, 2.33, 0.3, g, 18); cil(0.07, 0.06, 0.3, M(0x9ad0f5, {transparent: true, opacity: 0.7}), -0.7, 2.46, -0.3, g, 10); },
   ],
+  rosca: [
+    g => { box(3.6, 0.15, 2.0, MAD(), 0, 1.9, 0, g); for (const [x, z] of [[-1.6, 0.8], [1.6, 0.8], [-1.6, -0.8], [1.6, -0.8]]) box(0.16, 1.9, 0.16, MADO(), x, 0.95, z, g); },
+    g => { cil(0.6, 0.42, 0.45, M(0xe8e0d0), -1.2, 2.2, -0.3, g, 18); esf(0.5, M(0xf3e2b8), -1.2, 2.45, -0.3, g, 14).scale.set(1, 0.7, 1); },
+    g => { box(2.2, 0.05, 1.5, M(0x555555, {metalness: 0.6}), 0.5, 2.0, 0.1, g); const t = add(new THREE.TorusGeometry(0.55, 0.2, 12, 28), M(0xf0dcae), 0.5, 2.18, 0.1, g); t.rotation.x = Math.PI / 2; t.scale.set(1.5, 1, 1); },
+    g => { esf(0.08, M(0xffffff), 1.65, 2.12, 0.55, g, 10); esf(0.06, M(0xffffff), 1.65, 2.24, 0.55, g, 10); },
+    g => { for (let i = 0; i < 8; i++) { const a = i / 8 * Math.PI * 2; const x = 0.5 + Math.cos(a) * 0.84, z = 0.1 + Math.sin(a) * 0.56; const b = box(0.32, 0.06, 0.12, M(i % 2 ? 0xf5ecd8 : 0xd8402a), x, 2.40, z, g); b.rotation.y = -a + Math.PI / 2; } for (let i = 0; i < 4; i++) { const a = (i + 0.5) / 4 * Math.PI * 2; esf(0.07, M(0x2f8a3a), 0.5 + Math.cos(a) * 0.84, 2.44, 0.1 + Math.sin(a) * 0.56, g, 8); } },
+    g => { const t = add(new THREE.TorusGeometry(0.56, 0.215, 14, 32), M(0xc9822e), 0.5, 2.18, 0.1, g); t.rotation.x = Math.PI / 2; t.scale.set(1.5, 1, 1); },
+  ],
   tortillas: [
     g => { box(3.4, 0.15, 1.8, MAD(), 0, 1.9, 0, g); for (const [x, z] of [[-1.5, 0.7], [1.5, 0.7], [-1.5, -0.7], [1.5, -0.7]]) box(0.16, 1.9, 0.16, MADO(), x, 0.95, z, g); },
     g => { cil(0.55, 0.4, 0.4, M(0xe8e0d0), -1.1, 2.17, 0, g, 16); esf(0.42, M(0xf1d9a0), -1.1, 2.35, 0, g, 12).scale.set(1, 0.6, 1); },
