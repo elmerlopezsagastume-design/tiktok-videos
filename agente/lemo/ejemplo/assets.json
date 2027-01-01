@@ -1,0 +1,48 @@
+{
+ "img": [
+  "centenario",
+  "barco",
+  "blatter"
+ ],
+ "vid": {},
+ "tag": {
+  "baur": "",
+  "calle": "",
+  "charter": "",
+  "congreso": "",
+  "centenario": "FOTO · Estadio Centenario, 1930",
+  "centenario2": "",
+  "barco": "FOTO · Conte Verde, 1923",
+  "rimet": "",
+  "blatter": "FOTO · Joseph Blatter, abr 2015",
+  "paris": "",
+  "partido": "",
+  "masas": ""
+ },
+ "pos": {
+  "baur": [
+   0.5,
+   0.5
+  ],
+  "calle": [
+   0.5,
+   0.5
+  ],
+  "charter": 0.2,
+  "centenario": 0.5,
+  "rimet": [
+   0.5,
+   0.3
+  ]
+ },
+ "ring": {
+  "baur": [
+   0.5,
+   0.5
+  ],
+  "baurR": [
+   260,
+   170
+  ]
+ }
+}
