@@ -1,0 +1,336 @@
+{
+ "idioma": "es",
+ "voz_neural": "es-GT-AndresNeural",
+ "velocidad": "+8%",
+ "titulo": "Cuando tu mamá dice ahorita vengo",
+ "caption": "Mi mamá dijo “ahorita vengo”… hace 5 horas 😂 Guárdalo y mándaselo a tu mamá (ella sabe lo que hizo). ¿Te ha pasado? Sí o no 👇 Comenta PLATO. Serie Puro humor #humor #comedia #humorlatino #latinosenusa #mamalatina #parati #fyp",
+ "portada": {
+  "etiqueta": "Cuando...",
+  "texto": "Mamá dijo: ahorita vengo",
+  "resalta": "ahorita",
+  "escena3d": {
+   "set": "ciudad",
+   "cielo": "atardecer",
+   "efecto": "lluvia",
+   "camara": "frente",
+   "pose": "sorprendido",
+   "letrero": "5 HORAS",
+   "persona": {
+    "ropa": 15105570,
+    "pant": 5592405,
+    "piel": 9262372,
+    "pelo": "gorra",
+    "colorGorra": 2899536
+   }
+  }
+ },
+ "escenas": [
+  {
+   "titulo": "AHORITA VENGO",
+   "texto": "Mi mamá dijo 'ahorita vengo'... hace cinco horas.",
+   "voz": "Mi mamá dijo: ahorita vengo... hace cinco horas.",
+   "emoji": "⏰",
+   "escena3d": {
+    "set": "casa",
+    "cielo": "atardecer",
+    "camara": "descenso",
+    "pose": "sorprendido",
+    "letrero": "AHORITA",
+    "persona": {
+     "ropa": 15105570,
+     "pant": 5592405,
+     "piel": 9262372,
+     "pelo": "gorra",
+     "colorGorra": 2899536
+    }
+   }
+  },
+  {
+   "titulo": "LO QUE TRAJO",
+   "texto": "Y lo que trajo de regreso, nadie se lo esperaba.",
+   "voz": "Y lo que trajo de regreso, nadie se lo esperaba.",
+   "emoji": "🤫",
+   "escena3d": {
+    "set": "escenario",
+    "camara": "primerplano",
+    "pose": "hablando",
+    "letrero": "AL FINAL",
+    "efecto": "brillos",
+    "persona": {
+     "ropa": 15105570,
+     "pant": 5592405,
+     "piel": 9262372,
+     "pelo": "gorra",
+     "colorGorra": 2899536
+    }
+   }
+  },
+  {
+   "titulo": "4:00 PM",
+   "texto": "Cuatro de la tarde: 'Voy con la vecina a devolverle su plato.'",
+   "voz": "Cuatro de la tarde. Voy con la vecina, a devolverle su plato.",
+   "emoji": "🍽️",
+   "escena3d": {
+    "set": "ciudad",
+    "cielo": "dia",
+    "camara": "paneo",
+    "pose": "caminando",
+    "letrero": "4:00 PM",
+    "personas": 2,
+    "persona": {
+     "ropa": 15105570,
+     "pant": 5592405,
+     "piel": 9262372,
+     "pelo": "gorra",
+     "colorGorra": 2899536
+    }
+   }
+  },
+  {
+   "titulo": "EL PLATO",
+   "texto": "Un plato que tenía guardado desde diciembre. Del año pasado.",
+   "voz": "Un plato guardado desde diciembre... del año pasado.",
+   "emoji": "😅",
+   "escena3d": {
+    "set": "casa",
+    "cielo": "dia",
+    "camara": "acercar",
+    "pose": "riendo",
+    "letrero": "DESDE DICIEMBRE",
+    "variante": 2,
+    "persona": {
+     "ropa": 15105570,
+     "pant": 5592405,
+     "piel": 9262372,
+     "pelo": "gorra",
+     "colorGorra": 2899536
+    }
+   }
+  },
+  {
+   "titulo": "4:05 PM",
+   "texto": "Cinco minutos después la veo por la ventana. Ya está sentada.",
+   "voz": "Cinco minutos después, la veo por la ventana. Ya está sentada.",
+   "emoji": "🪑",
+   "escena3d": {
+    "set": "ciudad",
+    "cielo": "atardecer",
+    "camara": "acercar",
+    "pose": "señalando",
+    "letrero": "4:05 PM",
+    "persona": {
+     "ropa": 15105570,
+     "pant": 5592405,
+     "piel": 9262372,
+     "pelo": "gorra",
+     "colorGorra": 2899536
+    }
+   }
+  },
+  {
+   "titulo": "SE SENTÓ",
+   "texto": "Y cuando mi mamá se sienta, el 'ahorita' deja de existir.",
+   "voz": "Y cuando mi mamá se sienta, el ahorita deja de existir.",
+   "emoji": "🫠",
+   "escena3d": {
+    "set": "escenario",
+    "camara": "orbita",
+    "pose": "riendo",
+    "letrero": "GAME OVER",
+    "persona": {
+     "ropa": 15105570,
+     "pant": 5592405,
+     "piel": 9262372,
+     "pelo": "gorra",
+     "colorGorra": 2899536
+    }
+   }
+  },
+  {
+   "titulo": "5:00 PM",
+   "texto": "Le escribo: '¿Ya vienes?' Me contesta: 'Ya voy, mijo.'",
+   "voz": "Cinco de la tarde. Le escribo: ¿ya vienes? Me contesta: ya voy, mijo.",
+   "emoji": "📱",
+   "escena3d": {
+    "set": "casa",
+    "cielo": "atardecer",
+    "camara": "frente",
+    "pose": "pensando",
+    "letrero": "5:00 PM",
+    "persona": {
+     "ropa": 15105570,
+     "pant": 5592405,
+     "piel": 9262372,
+     "pelo": "gorra",
+     "colorGorra": 2899536
+    }
+   }
+  },
+  {
+   "titulo": "YA VOY > AHORITA",
+   "texto": "Y 'ya voy' dura más que 'ahorita'. Eso lo sabe cualquier hijo.",
+   "voz": "Y ya voy, dura más que ahorita. Eso lo sabe cualquier hijo.",
+   "emoji": "📏",
+   "escena3d": {
+    "set": "escenario",
+    "camara": "primerplano",
+    "pose": "señalando",
+    "letrero": "YA VOY",
+    "persona": {
+     "ropa": 15105570,
+     "pant": 5592405,
+     "piel": 9262372,
+     "pelo": "gorra",
+     "colorGorra": 2899536
+    }
+   }
+  },
+  {
+   "titulo": "PERO MIRA ESTO",
+   "texto": "Seis de la tarde, voy a buscarla... y la vecina me invita a pasar.",
+   "voz": "Pero mira esto. Seis de la tarde, voy a buscarla... y la vecina me invita a pasar.",
+   "emoji": "🚪",
+   "escena3d": {
+    "set": "ciudad",
+    "cielo": "noche",
+    "efecto": "lluvia",
+    "camara": "paneo",
+    "pose": "caminando",
+    "letrero": "6:00 PM",
+    "persona": {
+     "ropa": 15105570,
+     "pant": 5592405,
+     "piel": 9262372,
+     "pelo": "gorra",
+     "colorGorra": 2899536
+    }
+   }
+  },
+  {
+   "titulo": "YA SOMOS DOS",
+   "texto": "Cafecito, pan dulce... ahora somos dos los de 'ahorita vengo'.",
+   "voz": "Cafecito, pan dulce... y ahora somos dos los de ahorita vengo.",
+   "emoji": "☕",
+   "escena3d": {
+    "set": "casa",
+    "cielo": "noche",
+    "camara": "orbita",
+    "pose": "riendo",
+    "letrero": "YA SOMOS 2",
+    "personas": 2,
+    "variante": 2,
+    "persona": {
+     "ropa": 15105570,
+     "pant": 5592405,
+     "piel": 9262372,
+     "pelo": "gorra",
+     "colorGorra": 2899536
+    }
+   }
+  },
+  {
+   "titulo": "7:00 PM",
+   "texto": "Siete: mi papá sale a buscarnos con sombrilla.",
+   "voz": "Siete. Mi papá sale a buscarnos con sombrilla.",
+   "emoji": "☂️",
+   "escena3d": {
+    "set": "ciudad",
+    "cielo": "tormenta",
+    "efecto": "lluvia",
+    "camara": "alejar",
+    "pose": "caminando",
+    "letrero": "7:00 PM",
+    "persona": {
+     "ropa": 15105570,
+     "pant": 5592405,
+     "piel": 9262372,
+     "pelo": "gorra",
+     "colorGorra": 2899536
+    }
+   }
+  },
+  {
+   "titulo": "8:00 PM",
+   "texto": "Ocho: los tres en la sala de la vecina viendo su novela.",
+   "voz": "Ocho de la noche: los tres, en la sala de la vecina, viendo su novela.",
+   "emoji": "📺",
+   "escena3d": {
+    "set": "casa",
+    "cielo": "noche",
+    "camara": "frente",
+    "pose": "sorprendido",
+    "letrero": "YA SOMOS 3",
+    "personas": 3,
+    "variante": 2,
+    "persona": {
+     "ropa": 15105570,
+     "pant": 5592405,
+     "piel": 9262372,
+     "pelo": "gorra",
+     "colorGorra": 2899536
+    }
+   }
+  },
+  {
+   "titulo": "LO QUE TRAJO",
+   "texto": "A las nueve volvemos. Y mi mamá trae... el mismo plato, lleno otra vez.",
+   "voz": "A las nueve volvemos. Y mi mamá trae... el mismo plato, lleno otra vez.",
+   "emoji": "🍲",
+   "escena3d": {
+    "set": "casa",
+    "cielo": "noche",
+    "camara": "acercar",
+    "pose": "celebrando",
+    "letrero": "9:00 PM",
+    "efecto": "brillos",
+    "persona": {
+     "ropa": 15105570,
+     "pant": 5592405,
+     "piel": 9262372,
+     "pelo": "gorra",
+     "colorGorra": 2899536
+    }
+   }
+  },
+  {
+   "titulo": "HAY QUE DEVOLVERLO",
+   "texto": "O sea que hay que devolverlo. Y ya sabes quién va a ir.",
+   "voz": "O sea, que hay que devolverlo. Y ya sabes quién va a ir.",
+   "emoji": "🔁",
+   "escena3d": {
+    "set": "escenario",
+    "camara": "primerplano",
+    "pose": "triste",
+    "letrero": "OTRA VEZ",
+    "persona": {
+     "ropa": 15105570,
+     "pant": 5592405,
+     "piel": 9262372,
+     "pelo": "gorra",
+     "colorGorra": 2899536
+    }
+   }
+  },
+  {
+   "titulo": "¿TE HA PASADO?",
+   "texto": "¿Te ha pasado? Sí o no. Mándaselo a tu mamá y sígueme.",
+   "voz": "¿Te ha pasado? Sí o no. Mándaselo a tu mamá, y sígueme. Porque mañana dice: ahorita vengo.",
+   "emoji": "👇",
+   "escena3d": {
+    "set": "ciudad",
+    "cielo": "noche",
+    "efecto": "lluvia",
+    "camara": "descenso",
+    "pose": "señalando",
+    "letrero": "COMENTA PLATO",
+    "persona": {
+     "ropa": 15105570,
+     "pant": 5592405,
+     "piel": 9262372,
+     "pelo": "gorra",
+     "colorGorra": 2899536
+    }
+   }
+  }
+ ]
+}
