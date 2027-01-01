@@ -1,0 +1,306 @@
+{
+ "idioma": "es",
+ "voz_neural": "es-CO-GonzaloNeural",
+ "velocidad": "+14%",
+ "titulo": "Así se hace la rosca de Reyes en casa",
+ "caption": "Esta rosca esconde un muñequito que te puede costar tamales 👑 Así se hace en casa por unos $11. Guárdalo para el 6 de enero y mándaselo a quien siempre saca el muñeco. ¿La harías? Sí o no 👇 Comenta HABA. Serie ¿Cómo se hace? #roscadereyes #comosehace #hazloentucasa #diadereyes #latinosenusa #parati #fyp",
+ "portada": {
+  "etiqueta": "¿Cómo se hace?",
+  "texto": "La rosca que cuesta tamales",
+  "resalta": "tamales",
+  "escena3d": {
+   "set": "obra",
+   "proyecto": "rosca",
+   "paso": "final",
+   "lugar": "interior",
+   "camara": "arriba",
+   "letrero": "6 DE ENERO",
+   "pose": "celebrando",
+   "persona": {
+    "ropa": 16777215,
+    "pant": 3355443,
+    "piel": 13934694
+   },
+   "efecto": "brillos"
+  }
+ },
+ "escenas": [
+  {
+   "titulo": "ESCONDE ALGO",
+   "texto": "Esta rosca esconde un muñequito que te puede costar tamales.",
+   "voz": "Esta rosca esconde un muñequito... que te puede costar tamales.",
+   "emoji": "👑",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "rosca",
+    "paso": "final",
+    "lugar": "interior",
+    "camara": "arriba",
+    "letrero": "6 DE ENERO",
+    "pose": "señalando",
+    "persona": {
+     "ropa": 16777215,
+     "pant": 3355443,
+     "piel": 13934694
+    },
+    "efecto": "brillos"
+   }
+  },
+  {
+   "titulo": "ANTES ERA OTRA COSA",
+   "texto": "Antes del plástico, adentro iba otra cosa. Al final te digo qué.",
+   "voz": "Antes del plástico, adentro iba otra cosa. Al final te digo qué.",
+   "emoji": "🤫",
+   "escena3d": {
+    "set": "ciudad",
+    "camara": "descenso",
+    "cielo": "noche",
+    "letrero": "ANTES...",
+    "pose": "pensando",
+    "persona": {
+     "ropa": 16777215,
+     "pant": 3355443,
+     "piel": 13934694
+    },
+    "efecto": "lluvia"
+   }
+  },
+  {
+   "titulo": "COMPRADA O EN CASA",
+   "texto": "Comprada cuesta de $13 a $55. En casa, unos $11.",
+   "voz": "Comprada, de trece a cincuenta y cinco dólares. En casa, unos once.",
+   "emoji": "💵",
+   "escena3d": {
+    "set": "tienda",
+    "camara": "paneo",
+    "cielo": "noche",
+    "letrero": "$13 - $55",
+    "pose": "pensando",
+    "persona": {
+     "ropa": 16777215,
+     "pant": 3355443,
+     "piel": 13934694
+    }
+   }
+  },
+  {
+   "titulo": "LO QUE NECESITAS",
+   "texto": "Harina, 3 huevos, mantequilla, azúcar, levadura y una naranja.",
+   "voz": "Harina, huevos, mantequilla, azúcar, levadura y una naranja.",
+   "emoji": "🥚",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "rosca",
+    "paso": 0,
+    "lugar": "interior",
+    "camara": "arriba",
+    "letrero": "$11",
+    "pose": "señalando",
+    "persona": {
+     "ropa": 16777215,
+     "pant": 3355443,
+     "piel": 13934694
+    }
+   }
+  },
+  {
+   "titulo": "PASO 1: LEVADURA",
+   "texto": "Leche tibia, azúcar y la levadura. Diez minutos, hasta que espume.",
+   "voz": "Paso uno: leche tibia, azúcar y levadura. Diez minutos, a que espume.",
+   "emoji": "🥛",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "rosca",
+    "paso": 1,
+    "lugar": "interior",
+    "camara": "frente",
+    "letrero": "10 MIN",
+    "pose": "trabajando",
+    "persona": {
+     "ropa": 16777215,
+     "pant": 3355443,
+     "piel": 13934694
+    }
+   }
+  },
+  {
+   "titulo": "PASO 2: AMASA Y REPOSA",
+   "texto": "Amasa 15 minutos con ralladura de naranja. Tapada, una hora.",
+   "voz": "Paso dos: mezcla con ralladura de naranja, amasa quince minutos, y déjala tapada una hora.",
+   "emoji": "🍊",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "rosca",
+    "paso": 2,
+    "lugar": "interior",
+    "camara": "acercar",
+    "letrero": "1 HORA",
+    "pose": "trabajando",
+    "persona": {
+     "ropa": 16777215,
+     "pant": 3355443,
+     "piel": 13934694
+    }
+   }
+  },
+  {
+   "titulo": "AQUÍ FALLAN TODOS",
+   "texto": "Si hace frío, no crece. Horno apagado, con la luz prendida.",
+   "voz": "Pero aquí casi todos fallan: si hace frío, no crece. Horno apagado, con la luz prendida.",
+   "emoji": "❄️",
+   "escena3d": {
+    "set": "casa",
+    "camara": "acercar",
+    "cielo": "tormenta",
+    "letrero": "OJO",
+    "pose": "señalando",
+    "persona": {
+     "ropa": 16777215,
+     "pant": 3355443,
+     "piel": 13934694
+    },
+    "efecto": "lluvia"
+   }
+  },
+  {
+   "titulo": "PASO 3: EL ANILLO",
+   "texto": "Haz un cilindro largo y une las puntas en forma de anillo.",
+   "voz": "Paso tres: haz un cilindro largo, y une las puntas en forma de anillo.",
+   "emoji": "⭕",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "rosca",
+    "paso": 3,
+    "lugar": "interior",
+    "camara": "arriba",
+    "letrero": "PASO 3",
+    "pose": "trabajando",
+    "persona": {
+     "ropa": 16777215,
+     "pant": 3355443,
+     "piel": 13934694
+    }
+   }
+  },
+  {
+   "titulo": "PASO 4: ESCÓNDELO",
+   "texto": "Mete el muñequito por debajo, que no se vea. Apto para hornear.",
+   "voz": "Paso cuatro: mete el muñequito por debajo. Que sea apto para hornear.",
+   "emoji": "🤫",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "rosca",
+    "paso": 4,
+    "lugar": "interior",
+    "camara": "acercar",
+    "letrero": "PASO 4",
+    "pose": "señalando",
+    "persona": {
+     "ropa": 16777215,
+     "pant": 3355443,
+     "piel": 13934694
+    }
+   }
+  },
+  {
+   "titulo": "PASO 5: DECORA",
+   "texto": "Barniza con huevo y ponle tiras de costra dulce y ate.",
+   "voz": "Paso cinco: barnízala con huevo, y ponle tiras de costra dulce y de ate.",
+   "emoji": "🍬",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "rosca",
+    "paso": 5,
+    "lugar": "interior",
+    "camara": "paneo",
+    "letrero": "PASO 5",
+    "pose": "trabajando",
+    "persona": {
+     "ropa": 16777215,
+     "pant": 3355443,
+     "piel": 13934694
+    }
+   }
+  },
+  {
+   "titulo": "PASO 6: AL HORNO",
+   "texto": "Reposa 40 minutos y hornea a 350 °F por 25 minutos.",
+   "voz": "Paso seis: reposa cuarenta minutos, y al horno a trescientos cincuenta grados, veinticinco minutos.",
+   "emoji": "🔥",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "rosca",
+    "paso": "final",
+    "lugar": "interior",
+    "camara": "frente",
+    "letrero": "350 °F",
+    "pose": "celebrando",
+    "persona": {
+     "ropa": 16777215,
+     "pant": 3355443,
+     "piel": 13934694
+    },
+    "efecto": "brillos"
+   }
+  },
+  {
+   "titulo": "EL 6 DE ENERO",
+   "texto": "Al que le sale el muñeco, le toca dar tamales el 2 de febrero.",
+   "voz": "El seis de enero, al que le salga el muñeco, le toca dar tamales el dos de febrero.",
+   "emoji": "🫔",
+   "escena3d": {
+    "set": "casa",
+    "camara": "orbita",
+    "cielo": "noche",
+    "letrero": "2 DE FEB",
+    "pose": "riendo",
+    "persona": {
+     "ropa": 16777215,
+     "pant": 3355443,
+     "piel": 13934694
+    },
+    "efecto": "confeti"
+   }
+  },
+  {
+   "titulo": "LO QUE IBA ADENTRO",
+   "texto": "Antes era un haba. Hoy, un muñequito que te puede costar tamales.",
+   "voz": "¿Y antes del plástico? Un haba. Hoy, un muñequito que te puede costar tamales.",
+   "emoji": "🫘",
+   "escena3d": {
+    "set": "ciudad",
+    "camara": "alejar",
+    "cielo": "atardecer",
+    "letrero": "UN HABA",
+    "pose": "sorprendido",
+    "persona": {
+     "ropa": 16777215,
+     "pant": 3355443,
+     "piel": 13934694
+    },
+    "efecto": "lluvia"
+   }
+  },
+  {
+   "titulo": "GUÁRDALO PARA EL 6",
+   "texto": "Guárdalo y mándaselo a quien siempre saca el muñeco. ¿La harías?",
+   "voz": "Guárdalo, y mándaselo a quien siempre saca el muñeco. ¿La harías? Sí o no. Sígueme.",
+   "emoji": "📌",
+   "escena3d": {
+    "set": "obra",
+    "proyecto": "rosca",
+    "paso": "final",
+    "lugar": "interior",
+    "camara": "orbita",
+    "letrero": "¿LA HARÍAS?",
+    "pose": "celebrando",
+    "persona": {
+     "ropa": 16777215,
+     "pant": 3355443,
+     "piel": 13934694
+    },
+    "efecto": "confeti"
+   }
+  }
+ ]
+}
