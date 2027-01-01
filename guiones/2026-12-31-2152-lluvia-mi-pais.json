@@ -1,0 +1,334 @@
+{
+ "idioma": "es",
+ "voz_neural": "es-MX-JorgeNeural",
+ "velocidad": "+14%",
+ "titulo": "Un día de lluvia en mi país: 3 detalles",
+ "caption": "Un día de lluvia en mi país tiene 3 detalles que aquí nadie entiende… el tercero duele 🥹 Guárdalo y mándaselo a quien se bañaba contigo en la lluvia. ¿De qué país eres? 👇 Comenta LLUVIA. Serie Mi país #mipais #cultura #vidadiaria #latinosenusa #hispanosenusa #parati #fyp",
+ "marcador": {
+  "desde": 3,
+  "hasta": 1,
+  "texto": "detalles"
+ },
+ "portada": {
+  "etiqueta": "Mi país",
+  "texto": "Un día de lluvia allá",
+  "resalta": "lluvia",
+  "escena3d": {
+   "set": "ciudad",
+   "cielo": "noche",
+   "camara": "descenso",
+   "pose": "celebrando",
+   "letrero": "AGUACERO",
+   "persona": {
+    "ropa": 3316110,
+    "pant": 2634294,
+    "piel": 11234659,
+    "pelo": "pelo",
+    "colorPelo": 1705490
+   },
+   "efecto": "lluvia"
+  }
+ },
+ "escenas": [
+  {
+   "titulo": "UN DÍA DE LLUVIA ALLÁ",
+   "texto": "Un día de lluvia en mi país tiene 3 detalles que aquí nadie entiende.",
+   "voz": "Un día de lluvia en mi país tiene tres detalles que aquí nadie entiende.",
+   "emoji": "🌧️",
+   "escena3d": {
+    "set": "ciudad",
+    "cielo": "tormenta",
+    "camara": "descenso",
+    "pose": "señalando",
+    "letrero": "AGUACERO",
+    "persona": {
+     "ropa": 3316110,
+     "pant": 2634294,
+     "piel": 11234659,
+     "pelo": "pelo",
+     "colorPelo": 1705490
+    },
+    "efecto": "lluvia"
+   }
+  },
+  {
+   "titulo": "EL TERCERO DUELE",
+   "texto": "El tercero llega de noche, con el ruido del techo. Y ese duele.",
+   "voz": "El tercero llega de noche, con el ruido del techo. Y ese duele.",
+   "emoji": "💔",
+   "escena3d": {
+    "set": "casa",
+    "cielo": "noche",
+    "camara": "orbita",
+    "pose": "triste",
+    "letrero": "DE NOCHE",
+    "persona": {
+     "ropa": 3316110,
+     "pant": 2634294,
+     "piel": 11234659,
+     "pelo": "pelo",
+     "colorPelo": 1705490
+    },
+    "efecto": "lluvia",
+    "variante": 2
+   }
+  },
+  {
+   "titulo": "DETALLE 1",
+   "texto": "Tres de la tarde: cae el aguacero y alguien grita: ¡la ropa!",
+   "voz": "Detalle uno. Tres de la tarde: cae el aguacero, y alguien grita: ¡la ropa!",
+   "emoji": "👕",
+   "escena3d": {
+    "set": "casa",
+    "cielo": "tormenta",
+    "camara": "paneo",
+    "pose": "caminando",
+    "letrero": "3:00 PM",
+    "persona": {
+     "ropa": 3316110,
+     "pant": 2634294,
+     "piel": 11234659,
+     "pelo": "pelo",
+     "colorPelo": 1705490
+    },
+    "efecto": "lluvia",
+    "variante": 3
+   },
+   "contador": "1/3"
+  },
+  {
+   "titulo": "TODOS AL TENDEDERO",
+   "texto": "Y toda la familia corre al tendedero como si fuera emergencia nacional.",
+   "voz": "Y toda la familia corre al tendedero, como si fuera emergencia nacional.",
+   "emoji": "🏃",
+   "escena3d": {
+    "set": "casa",
+    "cielo": "tormenta",
+    "camara": "frente",
+    "pose": "sorprendido",
+    "letrero": "¡LA ROPA!",
+    "persona": {
+     "ropa": 3316110,
+     "pant": 2634294,
+     "piel": 11234659,
+     "pelo": "pelo",
+     "colorPelo": 1705490
+    },
+    "efecto": "lluvia",
+    "variante": 4
+   }
+  },
+  {
+   "titulo": "AQUÍ, LA SECADORA",
+   "texto": "Aquí llueve, la ropa está en la secadora y nadie corre.",
+   "voz": "Aquí llueve, la ropa está en la secadora, y nadie corre.",
+   "emoji": "🧺",
+   "escena3d": {
+    "set": "oficina",
+    "cielo": "noche",
+    "camara": "primerplano",
+    "pose": "parado",
+    "letrero": "SECADORA",
+    "persona": {
+     "ropa": 3316110,
+     "pant": 2634294,
+     "piel": 11234659,
+     "pelo": "pelo",
+     "colorPelo": 1705490
+    }
+   }
+  },
+  {
+   "titulo": "DETALLE 2",
+   "texto": "Cuatro de la tarde: los niños salen descalzos a bañarse en la lluvia.",
+   "voz": "Detalle dos. Cuatro de la tarde: los niños salen descalzos a bañarse en la lluvia.",
+   "emoji": "💦",
+   "escena3d": {
+    "set": "ciudad",
+    "cielo": "atardecer",
+    "camara": "alejar",
+    "pose": "celebrando",
+    "letrero": "4:00 PM",
+    "persona": {
+     "ropa": 3316110,
+     "pant": 2634294,
+     "piel": 11234659,
+     "pelo": "pelo",
+     "colorPelo": 1705490
+    },
+    "efecto": "lluvia"
+   },
+   "contador": "2/3"
+  },
+  {
+   "titulo": "MILLONARIOS SIN SABERLO",
+   "texto": "Barquitos de papel en la corriente. Éramos millonarios y no lo sabíamos.",
+   "voz": "Barquitos de papel en la corriente de la calle. Éramos millonarios, y no lo sabíamos.",
+   "emoji": "⛵",
+   "escena3d": {
+    "set": "ciudad",
+    "cielo": "atardecer",
+    "camara": "paneo",
+    "pose": "riendo",
+    "letrero": "BARQUITOS",
+    "persona": {
+     "ropa": 3316110,
+     "pant": 2634294,
+     "piel": 11234659,
+     "pelo": "pelo",
+     "colorPelo": 1705490
+    },
+    "efecto": "lluvia"
+   }
+  },
+  {
+   "titulo": "AQUÍ, TRÁFICO",
+   "texto": "Aquí la lluvia solo significa una cosa: tráfico y llegar tarde.",
+   "voz": "Aquí, la lluvia solo significa una cosa: tráfico, y llegar tarde.",
+   "emoji": "🚗",
+   "escena3d": {
+    "set": "ciudad",
+    "cielo": "noche",
+    "camara": "frente",
+    "pose": "triste",
+    "letrero": "TRÁFICO",
+    "persona": {
+     "ropa": 3316110,
+     "pant": 2634294,
+     "piel": 11234659,
+     "pelo": "pelo",
+     "colorPelo": 1705490
+    },
+    "efecto": "lluvia"
+   }
+  },
+  {
+   "titulo": "PERO MIRA ESTO",
+   "texto": "Pero ni la ropa ni los barquitos son lo que más duele.",
+   "voz": "Pero ni la ropa ni los barquitos son lo que más duele.",
+   "emoji": "🤔",
+   "escena3d": {
+    "set": "mundo",
+    "cielo": "noche",
+    "camara": "acercar",
+    "pose": "pensando",
+    "letrero": "PERO...",
+    "persona": {
+     "ropa": 3316110,
+     "pant": 2634294,
+     "piel": 11234659,
+     "pelo": "pelo",
+     "colorPelo": 1705490
+    }
+   }
+  },
+  {
+   "titulo": "DETALLE 3",
+   "texto": "De noche: la lluvia suena en el techo de lámina como tambor.",
+   "voz": "Detalle tres. De noche: la lluvia suena en el techo de lámina, como tambor.",
+   "emoji": "🏠",
+   "escena3d": {
+    "set": "casa",
+    "cielo": "noche",
+    "camara": "descenso",
+    "pose": "parado",
+    "letrero": "8:00 PM",
+    "persona": {
+     "ropa": 3316110,
+     "pant": 2634294,
+     "piel": 11234659,
+     "pelo": "pelo",
+     "colorPelo": 1705490
+    },
+    "efecto": "lluvia",
+    "variante": 5
+   },
+   "contador": "3/3"
+  },
+  {
+   "titulo": "QUÉDATE, MIJO",
+   "texto": "Tu mamá hace café con pan y te dice: no salgas, quédate.",
+   "voz": "Tu mamá hace café con pan, y te dice: no salgas, mijo, quédate aquí.",
+   "emoji": "☕",
+   "escena3d": {
+    "set": "tienda",
+    "cielo": "noche",
+    "camara": "orbita",
+    "pose": "hablando",
+    "letrero": "CAFÉ CON PAN",
+    "persona": {
+     "ropa": 3316110,
+     "pant": 2634294,
+     "piel": 11234659,
+     "pelo": "pelo",
+     "colorPelo": 1705490
+    },
+    "efecto": "brillos"
+   }
+  },
+  {
+   "titulo": "AQUÍ, SALES IGUAL",
+   "texto": "Aquí llueve igual. Pero nadie te dice quédate. Y sales igual.",
+   "voz": "Aquí llueve igual. Pero nadie te dice quédate. Y sales igual.",
+   "emoji": "🌂",
+   "escena3d": {
+    "set": "ciudad",
+    "cielo": "tormenta",
+    "camara": "arriba",
+    "pose": "caminando",
+    "letrero": "TURNO",
+    "persona": {
+     "ropa": 3316110,
+     "pant": 2634294,
+     "piel": 11234659,
+     "pelo": "pelo",
+     "colorPelo": 1705490
+    },
+    "efecto": "lluvia"
+   }
+  },
+  {
+   "titulo": "MÁNDASELO HOY",
+   "texto": "Mándaselo a quien se bañaba contigo en la lluvia. Y guárdalo.",
+   "voz": "Mándaselo a quien se bañaba contigo en la lluvia. Y guárdalo.",
+   "emoji": "❤️",
+   "escena3d": {
+    "set": "casa",
+    "cielo": "atardecer",
+    "camara": "alejar",
+    "pose": "señalando",
+    "letrero": "MÁNDASELO",
+    "persona": {
+     "ropa": 3316110,
+     "pant": 2634294,
+     "piel": 11234659,
+     "pelo": "pelo",
+     "colorPelo": 1705490
+    },
+    "efecto": "brillos",
+    "variante": 6
+   }
+  },
+  {
+   "titulo": "¿DE QUÉ PAÍS ERES?",
+   "texto": "Comenta LLUVIA y tu país, y sígueme. Porque un día de lluvia en mi país...",
+   "voz": "¿De qué país eres? Comenta lluvia y tu país, y sígueme. Porque un día de lluvia en mi país...",
+   "emoji": "🌎",
+   "escena3d": {
+    "set": "mundo",
+    "cielo": "atardecer",
+    "camara": "orbita",
+    "pose": "celebrando",
+    "letrero": "LLUVIA",
+    "persona": {
+     "ropa": 3316110,
+     "pant": 2634294,
+     "piel": 11234659,
+     "pelo": "pelo",
+     "colorPelo": 1705490
+    },
+    "efecto": "confeti"
+   }
+  }
+ ]
+}
