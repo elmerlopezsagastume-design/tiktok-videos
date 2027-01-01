@@ -1,3 +1,5 @@
+> DESDE 2027-01-01 (pedido de Elmer): nicho único = reacciones a POLÉMICAS, con el diseño del video de la FIFA. Lo de abajo es historial de los nichos anteriores: no guía los temas ni el estilo.
+
 # Inspiración y lo que funciona
 
 ## Sección "Inspiración" de TikTok Studio (capturas de Elmer)

@@ -3,9 +3,9 @@ Probado el 2027-01-01. Instalar + voz + música + render de 90 s: unos 5 minutos
 
 ## Pasos
 1. `. agente/lemo/preparar.sh` (deja LIB, PY y PATH; repetirlo en cada comando de Bash nuevo, es rápido la segunda vez).
-2. Lee `$LIB/styles/<estilo>/STYLE.md` y `$LIB/styles/README.md`. Técnica y dirección: `$LIB/TECHNIQUE.md`, `$LIB/DIRECTOR.md` (solo lo que haga falta).
-3. Crea `proyectos/<nombre>/` copiando de `ejemplo/`: `index.html`, `fonts/`, `guion.json`, `assets.json`. Cambia el guion y vuelve a programar las escenas en el estilo elegido; del ejemplo se reutiliza el motor (voz, subtítulos, eventos, portada), no su aspecto.
-4. `$PY agente/lemo/voz.py proyectos/<nombre>` crea `film.json` e imprime DURACION (debe dar 61 a 75).
+2. Estilo ÚNICO desde el 2027-01-01 (pedido de Elmer): el diseño del video de la FIFA, `visual-investigation`. Lee `$LIB/styles/visual-investigation/STYLE.md` y mira el ejemplo.
+3. Copia `ejemplo/` a `proyectos/<nombre>/`. Conserva el diseño: fondo casi negro, tipografías, rojo #FF4A2E solo para señalar, cifras enormes, fotos en blanco y negro con etiqueta de fuente, círculo rojo, tarjeta de documento, contador de años, puntos, mapa de evidencias final, subtítulos y portada. Cambia guion, datos, fotos y dibujos; combina las escenas en otro orden para que no sea el mismo video con otro nombre.
+4. `$PY agente/lemo/voz.py proyectos/<nombre>` crea `film.json` e imprime DURACION (debe dar 61 a 95).
 5. `sh agente/lemo/cuadros.sh proyectos/<nombre> /tmp/hoja.jpg 0 2 6 10 ...` y revisa la hoja con Read. Corrige antes del render.
 6. `sh agente/lemo/producir.sh proyectos/<nombre> videos/<archivo>.mp4`
 
@@ -15,7 +15,7 @@ Los tiempos salen de `film.json`: `at('l02',1)` = momento en que se dice la part
 
 ## Zona segura de TikTok
 Contenido importante entre x 70-950 y y 170-1330. Subtítulos en y 1440. Debajo de 1550 y a la derecha de 960 tapan los botones.
-Llena el cuadro: en acuarela, 3D, caricatura, etc. la escena ocupa los 1080x1920 completos (el ejemplo deja negro abajo; no lo imites).
+Movimiento constante: ninguna imagen quieta más de 3 s (acercamiento, círculo, cifra que sube, corte). Paneles grandes: ocupan casi toda la zona segura, sin huecos negros entre ellos.
 Portada en t < 0.6: etiqueta, titular enorme y la escena más llamativa de fondo.
 
 ## Fotos y película reales
