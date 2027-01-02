@@ -30,3 +30,6 @@ Motor listo para copiar en proyectos/2027-01-02-0752-52-semanas-dolares (pop.js 
 
 ## Música y sonidos nuevos (2027-01-01 21:52)
 "animo": "ragtime" = banda de los años 30 a 120 pulsos (rubber-hose). "chip" = consola (pixel-rpg). Eventos nuevos: boing, wood, ding.
+
+## Caricatura años 50 (2027-01-02 10:52)
+Motor listo en proyectos/2027-01-02-1052-26-cheques: toon.js (trazo), Beto (personaje con gorra), chk (cheque), jar (frasco), coin. Render de 77 s: 5 minutos, 49 MB.

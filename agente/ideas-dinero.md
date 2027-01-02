@@ -9,7 +9,7 @@ Cuentas ya comprobadas. Marca [x] con la fecha al usar una idea y agrega 3 nueva
 - [x] (2027-01-01 19:52, en quetzales) 100 sobres del 1 al 100 = 5,050. Se puede rehacer en dólares después del 2027-01-20, con otro gancho y estilo
 - [ ] 52 semanas con $1: $1 la primera, $52 la última = $1,378
 - [x] (2027-01-02 07:52, pop-art) 52 semanas con $5: $5 la primera, $260 la última = $6,890 (las últimas 10 piden $2,375)
-- [ ] 26 cheques (pago cada dos semanas): $10 el primero, $10 más cada vez = $3,510 (los últimos 10 piden $2,150)
+- [x] (2027-01-02 10:52, midcentury-toon) 26 cheques (pago cada dos semanas): $10 el primero, $10 más cada vez = $3,510 (los últimos 10 piden $2,150)
 - [ ] $5 al día, menos que un café y un pan = $1,825 al año
 - [ ] 30 días: $1 el día 1, $30 el día 30 = $465
 - [ ] 365 días de centavo en centavo: 1¢, 2¢, 3¢... = $667.95 (el último día solo $3.65)

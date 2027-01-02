@@ -6,7 +6,7 @@ Regla: usa uno sin fecha o, si todos tienen, el de fecha más antigua que vaya c
 | pixel-rpg | Videojuego retro | oscuro | reto | cada semana es un nivel, el ahorro es el puntaje | 2027-01-01 19:52 |
 | pop-art | Pop art | color | ¿cuál eliges?, reto | cifras enormes, objetos repetidos que se multiplican | 2027-01-02 07:52 |
 | game-show | Concurso de TV | color | ¿cuál eliges? | dos opciones, suspenso, respuesta | |
-| midcentury-toon | Caricatura años 50 | claro | sueldo | un personaje y su quincena en 3 pasos | |
+| midcentury-toon | Caricatura años 50 | claro | sueldo | un personaje y su quincena en 3 pasos | 2027-01-02 10:52 |
 | sketchnote | Apuntes dibujados | claro | sueldo, trucos | una página que se dibuja, trucos numerados | |
 | risograph | Risografía | color | sueldo, mercado | el mercado y las compras | |
 | crayon-book | Libro de crayones | color | reto en familia | la alcancía y los niños | |
