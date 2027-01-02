@@ -5,7 +5,7 @@ Modelo ganador: "Con Q10 la primera semana terminas 2027 con Q13,780" (1,379 vis
 Cuentas ya comprobadas. Marca [x] con la fecha al usar una idea y agrega 3 nuevas cada noche.
 
 ## Retos de ahorro (prioridad: es lo que pegó)
-- [ ] 100 sobres del 1 al 100: uno cada vez que puedas = Q5,050
+- [x] (2027-01-01 19:52) 100 sobres del 1 al 100: uno cada vez que puedas = Q5,050
 - [ ] 24 quincenas: Q25 la primera, Q25 más cada vez = Q7,500 (la última pide Q600)
 - [ ] 12 meses: Q50 en enero, Q100 en febrero... = Q3,900 (diciembre pide Q600: hazlo al revés)
 - [ ] 30 días: Q1 el día 1, Q30 el día 30 = Q465

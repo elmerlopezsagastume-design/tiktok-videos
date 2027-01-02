@@ -3,7 +3,7 @@ Regla: usa uno sin fecha o, si todos tienen, el de fecha más antigua que vaya c
 
 | Estilo | En español | Fondo | Mejor para | Cómo contar el dinero | Último uso |
 |---|---|---|---|---|---|
-| pixel-rpg | Videojuego retro | oscuro | reto | cada semana es un nivel, el ahorro es el puntaje | |
+| pixel-rpg | Videojuego retro | oscuro | reto | cada semana es un nivel, el ahorro es el puntaje | 2027-01-01 19:52 |
 | pop-art | Pop art | color | ¿cuál eliges?, reto | cifras enormes, objetos repetidos que se multiplican | |
 | game-show | Concurso de TV | color | ¿cuál eliges? | dos opciones, suspenso, respuesta | |
 | midcentury-toon | Caricatura años 50 | claro | sueldo | un personaje y su quincena en 3 pasos | |

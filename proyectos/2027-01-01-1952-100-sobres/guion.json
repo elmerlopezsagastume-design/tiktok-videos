@@ -1,0 +1,273 @@
+{
+ "voz": "es-MX-JorgeNeural",
+ "velocidad": "+10%",
+ "animo": "chip",
+ "estilo": "pixel-rpg",
+ "caption": "Con 100 sobres y un lapicero juntas Q5,050 ✉️ El truco de las parejas: cada semana pagas lo mismo. Guárdalo para no perder la cuenta. ¿Te unes? Comenta RETO 👇 Serie Trucos de Dinero #ahorro #dinero #finanzaspersonales #guatemala #retodeahorro #metas2027 #parati",
+ "lineas": [
+  {
+   "id": "l01",
+   "pausa": 0.35,
+   "partes": [
+    [
+     "Con cien sobres y un lapicero,",
+     "Con 100 sobres y un lapicero"
+    ],
+    [
+     "juntas cinco mil cincuenta quetzales.",
+     "juntas Q5,050."
+    ]
+   ]
+  },
+  {
+   "id": "l02",
+   "pausa": 0.35,
+   "partes": [
+    [
+     "Pero los sobres grandes cuestan.",
+     "Pero los sobres grandes cuestan."
+    ],
+    [
+     "Aquí te digo cómo vencerlos.",
+     "Aquí te digo cómo vencerlos."
+    ]
+   ]
+  },
+  {
+   "id": "l03",
+   "pausa": 0.35,
+   "partes": [
+    [
+     "Es el reto de los cien sobres.",
+     "Es el reto de los 100 sobres."
+    ],
+    [
+     "Numéralos del uno al cien.",
+     "Numéralos del 1 al 100."
+    ]
+   ]
+  },
+  {
+   "id": "l04",
+   "pausa": 0.35,
+   "partes": [
+    [
+     "El número es lo que guardas.",
+     "El número es lo que guardas."
+    ],
+    [
+     "Sobre uno, un quetzal.",
+     "Sobre 1: Q1."
+    ],
+    [
+     "Sobre cien, cien.",
+     "Sobre 100: Q100."
+    ]
+   ]
+  },
+  {
+   "id": "l05",
+   "pausa": 0.35,
+   "partes": [
+    [
+     "Cuando llenas los cien,",
+     "Cuando llenas los 100,"
+    ],
+    [
+     "adentro hay cinco mil cincuenta exactos.",
+     "adentro hay Q5,050 exactos."
+    ]
+   ]
+  },
+  {
+   "id": "l06",
+   "pausa": 0.35,
+   "partes": [
+    [
+     "Empieza facilito:",
+     "Empieza facilito:"
+    ],
+    [
+     "los primeros diez, todos juntos,",
+     "los primeros 10, todos juntos,"
+    ],
+    [
+     "piden cincuenta y cinco quetzales.",
+     "piden Q55."
+    ]
+   ]
+  },
+  {
+   "id": "l07",
+   "pausa": 0.35,
+   "partes": [
+    [
+     "Aquí está la trampa.",
+     "Aquí está la trampa."
+    ],
+    [
+     "Los últimos diez piden novecientos cincuenta y cinco.",
+     "Los últimos 10 piden Q955."
+    ]
+   ]
+  },
+  {
+   "id": "l08",
+   "pausa": 0.35,
+   "partes": [
+    [
+     "Y los treinta más grandes,",
+     "Y los 30 más grandes,"
+    ],
+    [
+     "dos mil quinientos sesenta y cinco.",
+     "Q2,565."
+    ],
+    [
+     "Más de la mitad del reto.",
+     "Más de la mitad del reto."
+    ]
+   ]
+  },
+  {
+   "id": "l09",
+   "pausa": 0.35,
+   "partes": [
+    [
+     "Truco uno: parejas.",
+     "Truco 1: parejas."
+    ],
+    [
+     "El más chiquito con el más grande.",
+     "El más chiquito con el más grande."
+    ],
+    [
+     "Uno más cien, ciento uno.",
+     "1 + 100 = Q101."
+    ]
+   ]
+  },
+  {
+   "id": "l10",
+   "pausa": 0.35,
+   "partes": [
+    [
+     "Dos más noventa y nueve, ciento uno.",
+     "2 + 99 = Q101."
+    ],
+    [
+     "Tres más noventa y ocho, ciento uno.",
+     "3 + 98 = Q101."
+    ],
+    [
+     "Nunca sube.",
+     "Nunca sube."
+    ]
+   ]
+  },
+  {
+   "id": "l11",
+   "pausa": 0.35,
+   "partes": [
+    [
+     "Haz una pareja por semana.",
+     "Haz una pareja por semana."
+    ],
+    [
+     "Son cincuenta semanas.",
+     "Son 50 semanas."
+    ],
+    [
+     "Si empiezas hoy,",
+     "Si empiezas hoy,"
+    ],
+    [
+     "terminas antes de Navidad.",
+     "terminas antes de Navidad."
+    ]
+   ]
+  },
+  {
+   "id": "l12",
+   "pausa": 0.35,
+   "partes": [
+    [
+     "Truco dos. ¿Es mucho?",
+     "Truco 2. ¿Es mucho?"
+    ],
+    [
+     "Haz solo cincuenta sobres",
+     "Haz solo 50 sobres"
+    ],
+    [
+     "y juntas mil doscientos setenta y cinco.",
+     "y juntas Q1,275."
+    ]
+   ]
+  },
+  {
+   "id": "l13",
+   "pausa": 0.35,
+   "partes": [
+    [
+     "Truco tres. No dejes todo en casa.",
+     "Truco 3. No dejes todo en casa."
+    ],
+    [
+     "Cada cinco parejas son quinientos cinco quetzales.",
+     "Cada 5 parejas son Q505."
+    ],
+    [
+     "Pásalos a tu cuenta de ahorro.",
+     "Pásalos a tu cuenta de ahorro."
+    ]
+   ]
+  },
+  {
+   "id": "l14",
+   "pausa": 0.35,
+   "partes": [
+    [
+     "Y funciona igual con tu moneda.",
+     "Y funciona igual con tu moneda."
+    ]
+   ]
+  },
+  {
+   "id": "l15",
+   "pausa": 0.35,
+   "partes": [
+    [
+     "Guárdalo para no perder la cuenta.",
+     "Guárdalo para no perder la cuenta."
+    ],
+    [
+     "¿Lo empiezas conmigo?",
+     "¿Lo empiezas conmigo?"
+    ],
+    [
+     "Comenta: reto.",
+     "Comenta RETO."
+    ]
+   ]
+  },
+  {
+   "id": "l16",
+   "pausa": 0.35,
+   "partes": [
+    [
+     "Sígueme para otro truco.",
+     "Sígueme para otro truco."
+    ],
+    [
+     "Cien sobres y un lapicero.",
+     "100 sobres y un lapicero."
+    ],
+    [
+     "Hoy llenas el primero.",
+     "Hoy llenas el primero."
+    ]
+   ]
+  }
+ ]
+}
