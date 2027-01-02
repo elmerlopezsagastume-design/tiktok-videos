@@ -1,3 +1,5 @@
+> CAMBIO DE ELMER (2027-01-01 19:51): los videos ya NO van en 3D. Se hacen con el kit agente/lemo (lee agente/lemo/LEEME.md), cada uno en un estilo distinto de agente/lemo/estilos-dinero.md.
+
 # Banco de ideas: trucos para tener más dinero (nicho único desde 2027-01-01 19:42)
 Modelo ganador: "Con Q10 la primera semana terminas 2027 con Q13,780" (1,379 vistas, 15 guardados). Fórmula: cantidad CHIQUITA que cualquiera tiene + total GRANDE exacto + la trampa + 3 trucos + "¿te unes?".
 Cuentas ya comprobadas. Marca [x] con la fecha al usar una idea y agrega 3 nuevas cada noche.
