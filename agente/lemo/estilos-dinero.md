@@ -12,6 +12,6 @@ Regla: usa uno sin fecha o, si todos tienen, el de fecha más antigua que vaya c
 | crayon-book | Libro de crayones | color | reto en familia | la alcancía y los niños | |
 | neon-tubes | Tubos de neón | oscuro | ingresos | totales que se encienden | |
 | rubber-hose | Caricatura años 30 | gris | deudas | el billete con patas que se escapa | 2027-01-01 21:52 |
-| chalkboard | Pizarra de tiza | oscuro | reto | la cuenta se escribe, las casillas se tachan | |
+| chalkboard | Pizarra de tiza | oscuro | reto | la cuenta se escribe, las casillas se tachan | 2027-01-02 13:52 |
 | silkscreen-poster | Póster serigrafiado | oscuro | reto, metas | el camino a la meta del año | |
 | pictogram-motion | Pictogramas | color | deudas | figuras simples que explican | |

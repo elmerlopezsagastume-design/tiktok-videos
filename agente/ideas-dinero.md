@@ -22,7 +22,7 @@ Cuentas ya comprobadas. Marca [x] con la fecha al usar una idea y agrega 3 nueva
 - [ ] El reto en familia: dos alcancías, una meta
 - [ ] Seguimiento semanal: "semana 2 del reto, ¿cuánto llevas?"
 
-- [ ] (idea 2027-01-01) Los 7 días: $1 el lunes, $2 el martes... $7 el domingo = $28 por semana y $1,456 al año
+- [x] (2027-01-02 13:52, chalkboard) Los 7 días: $1 el lunes, $2 el martes... $7 el domingo = $28 por semana y $1,456 al año
 - [ ] (idea 2027-01-01) Redondeo de 50¢ en 2 compras al día = $365 al año
 
 ## Trucos para que el cheque alcance

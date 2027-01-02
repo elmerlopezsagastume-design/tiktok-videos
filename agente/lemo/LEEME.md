@@ -33,3 +33,6 @@ Motor listo para copiar en proyectos/2027-01-02-0752-52-semanas-dolares (pop.js 
 
 ## Caricatura años 50 (2027-01-02 10:52)
 Motor listo en proyectos/2027-01-02-1052-26-cheques: toon.js (trazo), Beto (personaje con gorra), chk (cheque), jar (frasco), coin. Render de 77 s: 5 minutos, 49 MB.
+
+## Pizarra de tiza (2027-01-02 13:52)
+Motor listo en proyectos/2027-01-02-1352-7-dias: tiza.js (letra de un trazo que se escribe sola con tildes, grano, salón), hen (gallina), fox (zorro), egg (huevo con cifra), basket (canasta) y 3 transiciones (borrar, pizarrón que sube, barrido). La letra EMS sale del paquete npm hersheytext (svg_fonts, OFL).
