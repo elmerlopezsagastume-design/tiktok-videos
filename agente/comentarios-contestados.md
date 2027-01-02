@@ -1,7 +1,9 @@
 # Comentarios contestados
 
-> REGLAS (2027-01-02). Elmer: los comentarios son importantes; contesta TODOS los de personas reales, con cariño y mencionando lo que dijeron.
-> NO contestes a los que elogian de forma genérica y etiquetan a otra persona (ej.: "Todo lo que compartes tiene un valor enorme... @Marta Fernández"), recomiendan a un "asesor", "mentor" o "trader", o invitan a WhatsApp, Telegram o inversiones: parecen anuncios de estafa. Avísale a Elmer en el resumen para que los borre. No acuses a nadie en público.
+> REGLA DE ELMER (2027-01-02 10:48): RESPONDE TODOS LOS COMENTARIOS, SIEMPRE. Nadie se queda sin respuesta.
+> - Personas reales: con cariño, mencionando lo que dijeron.
+> - Elogios genéricos que etiquetan a otra persona, "asesores", "mentores", WhatsApp, Telegram o inversiones: respuesta amable y neutral, sin nombrar ni etiquetar a esa persona ni aceptar la recomendación. Ej.: "¡Gracias por pasar! 💛 Aquí solo compartimos trucos de ahorro: no recomendamos asesores ni pedimos dinero a nadie." Cambia las palabras cada vez y avísale a Elmer en el resumen.
+> - Críticas o insultos: una respuesta corta, tranquila y educada, sin discutir.
 
 - 7723978534751322902 (video 7723723037983493415, 2026-12-27 09:52)
 - 7724014573682115350 (video 7723723037983493415, 2026-12-27 13:52)
