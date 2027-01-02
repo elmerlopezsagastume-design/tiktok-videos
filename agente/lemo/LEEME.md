@@ -25,5 +25,8 @@ Nunca pongas la foto de alguien de modo que parezca acusado de algo que no se le
 ## Tildes
 Revisa que Á É Í Ó Ú Ñ y ¿ ¡ existan en la letra elegida, también en mayúsculas ("SÍGUEME", "NÚMERO"). Si la letra no las trae, dibuja la tilde o usa otra letra. En el video de los 100 sobres salieron como minúsculas.
 
+## Pop art (2027-01-02 07:52)
+Motor listo para copiar en proyectos/2027-01-02-0752-52-semanas-dolares (pop.js y marranito). El render de 89 s tarda 9 minutos y sale de 145 MB: reduce el mp4 antes de subir con `ffmpeg -i x.mp4 -c:v libx264 -preset veryfast -crf 21 -maxrate 8M -bufsize 16M -c:a copy -movflags +faststart y.mp4` (límite: 95 MB).
+
 ## Música y sonidos nuevos (2027-01-01 21:52)
 "animo": "ragtime" = banda de los años 30 a 120 pulsos (rubber-hose). "chip" = consola (pixel-rpg). Eventos nuevos: boing, wood, ding.

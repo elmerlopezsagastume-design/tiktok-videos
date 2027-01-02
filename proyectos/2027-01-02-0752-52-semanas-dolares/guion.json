@@ -1,0 +1,245 @@
+{
+ "voz": "es-US-AlonsoNeural",
+ "velocidad": "+10%",
+ "animo": "alegre",
+ "estilo": "pop-art",
+ "caption": "Con $5 la primera semana terminas el año con $6,890 💵 El reto de las 52 semanas, si vives en Estados Unidos.\nGuárdalo para no perder la cuenta: cada semana guardas $5 más que la anterior.\n¿Te unes? Comenta RETO 👇\nSerie Trucos de Dinero\n#ahorro #dinero #latinosenusa #finanzaspersonales #retodeahorro #savingschallenge #metas2027",
+ "lineas": [
+  {
+   "id": "l01",
+   "pausa": 0.3,
+   "partes": [
+    [
+     "Con cinco dólares la primera semana,",
+     "Con $5 la primera semana,"
+    ],
+    [
+     "terminas el año con seis mil ochocientos noventa.",
+     "terminas el año con $6,890."
+    ]
+   ]
+  },
+  {
+   "id": "l02",
+   "pausa": 0.3,
+   "partes": [
+    [
+     "Pero hay una trampa, y llega en diciembre.",
+     "Pero hay una trampa, y llega en diciembre."
+    ],
+    [
+     "Quédate, y te digo cómo ganarle.",
+     "Quédate y te digo cómo ganarle."
+    ]
+   ]
+  },
+  {
+   "id": "l03",
+   "pausa": 0.3,
+   "partes": [
+    [
+     "Es el reto de las cincuenta y dos semanas.",
+     "Es el reto de las 52 semanas."
+    ],
+    [
+     "Si vives en Estados Unidos, empiézalo hoy.",
+     "Si vives en Estados Unidos, empiézalo hoy."
+    ]
+   ]
+  },
+  {
+   "id": "l04",
+   "pausa": 0.3,
+   "partes": [
+    [
+     "Semana uno: cinco dólares.",
+     "Semana 1: $5."
+    ],
+    [
+     "Semana dos: diez.",
+     "Semana 2: $10."
+    ],
+    [
+     "Semana tres: quince.",
+     "Semana 3: $15."
+    ]
+   ]
+  },
+  {
+   "id": "l05",
+   "pausa": 0.3,
+   "partes": [
+    [
+     "Cada semana, solo cinco dólares más que la anterior.",
+     "Cada semana, solo $5 más que la anterior."
+    ]
+   ]
+  },
+  {
+   "id": "l06",
+   "pausa": 0.3,
+   "partes": [
+    [
+     "En diez semanas ya juntaste doscientos setenta y cinco.",
+     "En 10 semanas ya juntaste $275."
+    ],
+    [
+     "A medio año, mil setecientos cincuenta y cinco.",
+     "A medio año, $1,755."
+    ]
+   ]
+  },
+  {
+   "id": "l07",
+   "pausa": 0.3,
+   "partes": [
+    [
+     "Y en la semana cincuenta y dos,",
+     "Y en la semana 52,"
+    ],
+    [
+     "seis mil ochocientos noventa dólares. ¡Tuyos!",
+     "$6,890. ¡Tuyos!"
+    ]
+   ]
+  },
+  {
+   "id": "l08",
+   "pausa": 0.3,
+   "partes": [
+    [
+     "Ahora sí, la trampa.",
+     "Ahora sí, la trampa."
+    ],
+    [
+     "Empiezas guardando cinco,",
+     "Empiezas guardando $5,"
+    ],
+    [
+     "pero la última semana te toca guardar doscientos sesenta.",
+     "pero la última semana te tocan $260."
+    ]
+   ]
+  },
+  {
+   "id": "l09",
+   "pausa": 0.3,
+   "partes": [
+    [
+     "Las últimas cuatro semanas te piden mil diez dólares,",
+     "Las últimas 4 semanas te piden $1,010,"
+    ],
+    [
+     "justo con los regalos y la cena.",
+     "justo con los regalos y la cena."
+    ]
+   ]
+  },
+  {
+   "id": "l10",
+   "pausa": 0.3,
+   "partes": [
+    [
+     "Truco uno: las casillas.",
+     "Truco 1: las casillas."
+    ],
+    [
+     "Dibuja cincuenta y dos, de cinco a doscientos sesenta dólares.",
+     "Dibuja 52, de $5 a $260."
+    ],
+    [
+     "Cada semana, tacha la que puedas pagar.",
+     "Cada semana, tacha la que puedas pagar."
+    ]
+   ]
+  },
+  {
+   "id": "l11",
+   "pausa": 0.3,
+   "partes": [
+    [
+     "¿El cheque vino corto? Tacha una chiquita.",
+     "¿El cheque vino corto? Tacha una chiquita."
+    ],
+    [
+     "¿Hubo horas extra? Tacha una grande.",
+     "¿Hubo horas extra? Tacha una grande."
+    ]
+   ]
+  },
+  {
+   "id": "l12",
+   "pausa": 0.3,
+   "partes": [
+    [
+     "¿Reembolso de taxes? Tacha varias grandes.",
+     "¿Reembolso de taxes? Tacha varias grandes."
+    ],
+    [
+     "Y a diciembre le dejas las chiquitas.",
+     "Y a diciembre le dejas las chiquitas."
+    ]
+   ]
+  },
+  {
+   "id": "l13",
+   "pausa": 0.3,
+   "partes": [
+    [
+     "Truco dos: a tu medida.",
+     "Truco 2: a tu medida."
+    ],
+    [
+     "¿Cinco es mucho? Empieza con un dólar,",
+     "¿$5 es mucho? Empieza con $1,"
+    ],
+    [
+     "y juntas mil trescientos setenta y ocho.",
+     "y juntas $1,378."
+    ]
+   ]
+  },
+  {
+   "id": "l14",
+   "pausa": 0.3,
+   "partes": [
+    [
+     "Truco tres: apártalo el día que llega el cheque.",
+     "Truco 3: apártalo el día del cheque."
+    ],
+    [
+     "Lo que no ves, no lo gastas.",
+     "Lo que no ves, no lo gastas."
+    ]
+   ]
+  },
+  {
+   "id": "l15",
+   "pausa": 0.3,
+   "partes": [
+    [
+     "Guárdalo para no perder la cuenta.",
+     "Guárdalo para no perder la cuenta."
+    ],
+    [
+     "¿Te unes? Comenta: reto.",
+     "¿Te unes? Comenta RETO."
+    ]
+   ]
+  },
+  {
+   "id": "l16",
+   "pausa": 0.3,
+   "partes": [
+    [
+     "Sígueme para otro truco.",
+     "Sígueme para otro truco."
+    ],
+    [
+     "Y esta semana, solo te tocan cinco dólares.",
+     "Y esta semana, solo te tocan $5."
+    ]
+   ]
+  }
+ ]
+}
