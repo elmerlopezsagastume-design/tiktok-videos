@@ -21,3 +21,6 @@ Portada en t < 0.6: etiqueta, titular enorme y la escena más llamativa de fondo
 ## Fotos y película reales
 Solo dominio público, CC0 o CC BY (con crédito en pantalla y en el caption). Nada con NC, ND, SA, ni logotipos. Si Wikimedia responde 429, respeta su espera: no insistas; usa dibujo marcado como "ESQUEMA".
 Nunca pongas la foto de alguien de modo que parezca acusado de algo que no se le atribuye.
+
+## Tildes
+Revisa que Á É Í Ó Ú Ñ y ¿ ¡ existan en la letra elegida, también en mayúsculas ("SÍGUEME", "NÚMERO"). Si la letra no las trae, dibuja la tilde o usa otra letra. En el video de los 100 sobres salieron como minúsculas.
