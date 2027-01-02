@@ -1,31 +1,17 @@
-# Estilos para "Trucos de dinero" (ninguno es 3D)
-Regla: usa el de arriba que tenga la fecha más antigua o ninguna; anota la fecha al usarlo. Nunca repitas hasta pasar por todos, salvo que los datos muestren un ganador claro (máximo 1 vez al día). Dos videos seguidos nunca con el mismo tipo de fondo (claro/oscuro).
+# Los 12 estilos de "Trucos de dinero" (aprobados por Elmer el 2027-01-01; ninguno es 3D)
+Regla: usa uno sin fecha o, si todos tienen, el de fecha más antigua que vaya con el tipo de video. No repitas ninguno hasta pasar por los 12. Dos videos seguidos nunca con el mismo fondo (claro/oscuro/color). Empieza por pixel-rpg, pop-art y game-show. Anota fecha y hora al usarlo.
 
-| Estilo | Fondo | Bueno para | Último uso |
-|---|---|---|---|
-| whiteboard (pizarra blanca) | claro | la cuenta paso a paso | |
-| chalkboard (pizarra de tiza) | oscuro | retos con tabla de números | |
-| pixel-rpg (videojuego retro) | oscuro | retos por niveles: semana = nivel | |
-| crayon-book (libro de crayones) | claro | ahorro en familia, niños | |
-| pop-art | claro | ¿cuál eliges?, errores | |
-| sketchnote (apuntes) | claro | trucos numerados | |
-| neon-tubes (neón) | oscuro | totales grandes, ingresos extra | |
-| midcentury-toon (caricatura años 50) | claro | vida diaria, quincena | |
-| dataviz (historia con datos) | claro | deudas, pago mínimo | |
-| game-show (concurso) | claro | ¿cuál eliges? | |
-| watercolor (acuarela) | claro | metas, Navidad, familia | |
-| ascii-crt (computadora antigua) | oscuro | la cuenta que se calcula sola | |
-| risograph | claro | trucos del mercado | |
-| stick-explainer (monigotes) | claro | la trampa explicada | |
-| transit-map (mapa de metro) | claro | ruta de 52 semanas o 12 meses | |
-| rubber-hose (caricatura años 30) | claro | el billete que se escapa | |
-| instruction-manual (manual) | claro | cómo armar los 100 sobres | |
-| papercut-red (papel recortado) | oscuro | cuchubal, tradición | |
-| spreadsheet (hoja de cálculo) | claro | presupuesto de la quincena | |
-| cel-anime-80s (anime) | oscuro | historia de alguien que lo logra | |
-| ipad-sketch (dibujo en tablet) | claro | ingresos extra | |
-| woodcut (grabado) | claro | refranes y dinero | |
-| swiss-motion (letras en movimiento) | claro | datos cortos y rápidos | |
-| marker-paper (marcador) | claro | deudas, bola de nieve | |
-| silkscreen-poster (póster) | claro | metas del año | |
-| one-line (una sola línea) | claro | de Q5 a la meta, sin levantar el lápiz | |
+| Estilo | En español | Fondo | Mejor para | Cómo contar el dinero | Último uso |
+|---|---|---|---|---|---|
+| pixel-rpg | Videojuego retro | oscuro | reto | cada semana es un nivel, el ahorro es el puntaje | |
+| pop-art | Pop art | color | ¿cuál eliges?, reto | cifras enormes, objetos repetidos que se multiplican | |
+| game-show | Concurso de TV | color | ¿cuál eliges? | dos opciones, suspenso, respuesta | |
+| midcentury-toon | Caricatura años 50 | claro | sueldo | un personaje y su quincena en 3 pasos | |
+| sketchnote | Apuntes dibujados | claro | sueldo, trucos | una página que se dibuja, trucos numerados | |
+| risograph | Risografía | color | sueldo, mercado | el mercado y las compras | |
+| crayon-book | Libro de crayones | color | reto en familia | la alcancía y los niños | |
+| neon-tubes | Tubos de neón | oscuro | ingresos | totales que se encienden | |
+| rubber-hose | Caricatura años 30 | gris | deudas | el billete con patas que se escapa | |
+| chalkboard | Pizarra de tiza | oscuro | reto | la cuenta se escribe, las casillas se tachan | |
+| silkscreen-poster | Póster serigrafiado | oscuro | reto, metas | el camino a la meta del año | |
+| pictogram-motion | Pictogramas | color | deudas | figuras simples que explican | |
