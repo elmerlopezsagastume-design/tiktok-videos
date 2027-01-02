@@ -22,6 +22,9 @@ Cuentas ya comprobadas. Marca [x] con la fecha al usar una idea y agrega 3 nueva
 - [ ] El reto en familia: dos alcancías, una meta
 - [ ] Seguimiento semanal: "semana 2 del reto, ¿cuánto llevas?"
 
+- [ ] (idea 2027-01-01) Los 7 días: $1 el lunes, $2 el martes... $7 el domingo = $28 por semana y $1,456 al año
+- [ ] (idea 2027-01-01) Redondeo de 50¢ en 2 compras al día = $365 al año
+
 ## Trucos para que el cheque alcance
 - [ ] Págate primero: 5% de un cheque de $900 cada dos semanas = $1,170 al año
 - [ ] Los 2 meses del año con 3 cheques: qué hacer con el extra (si te pagan cada dos semanas)
@@ -36,6 +39,8 @@ Cuentas ya comprobadas. Marca [x] con la fecha al usar una idea y agrega 3 nueva
 - [ ] El reembolso de taxes: 3 cosas antes de gastarlo (sin dar consejo fiscal)
 
 ## Deudas
+- [x] (2027-01-01 21:52, rubber-hose) $5 extra por semana: $2,000 al 22%, de $45 a $65 al mes = 46 meses en vez de 93 y $1,206 menos de interés
+- [ ] (idea 2027-01-01) Medio pago cada dos semanas: cuota de $500 en 26 mitades de $250 = 13 pagos, $500 más al año sin sentirlo (confirmar antes que el banco acepte medios pagos)
 - [ ] $1,000 en la tarjeta al 22%: pagando $35 al mes tardas 41 meses y pagas unos $429 de interés; pagando $100, 12 meses y unos $115
 - [ ] Bola de nieve: cuál deuda pagas primero y por qué
 - [ ] "Solo $30 al mes": cuánto pagas al final por ese celular

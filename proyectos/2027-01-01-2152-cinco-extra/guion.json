@@ -1,0 +1,263 @@
+{
+ "voz": "es-MX-DaliaNeural",
+ "velocidad": "+10%",
+ "animo": "ragtime",
+ "estilo": "rubber-hose",
+ "caption": "Con $5 más por semana te ahorras $1,206 de intereses y terminas casi 4 años antes 💸 (ejemplo: $2,000 al 22%). Guárdalo para hacer tu cuenta. ¿Te unes? Comenta CINCO 👇 Serie Trucos de Dinero #ahorro #dinero #finanzaspersonales #guatemala #deudas #latinosenusa #parati",
+ "lineas": [
+  {
+   "id": "l01",
+   "pausa": 0.3,
+   "partes": [
+    [
+     "Con cinco dólares más por semana,",
+     "Con $5 más por semana"
+    ],
+    [
+     "te ahorras mil doscientos seis dólares.",
+     "te ahorras $1,206."
+    ]
+   ]
+  },
+  {
+   "id": "l02",
+   "pausa": 0.3,
+   "partes": [
+    [
+     "Y terminas de pagar casi cuatro años antes.",
+     "Y terminas de pagar casi 4 años antes."
+    ],
+    [
+     "Pero hay una trampa. Ya te la digo.",
+     "Pero hay una trampa. Ya te la digo."
+    ]
+   ]
+  },
+  {
+   "id": "l03",
+   "pausa": 0.3,
+   "partes": [
+    [
+     "Es el reto de los cinco extra.",
+     "Es el reto de los $5 extra."
+    ],
+    [
+     "Imagina que debes dos mil en la tarjeta,",
+     "Imagina: debes $2,000 en la tarjeta"
+    ],
+    [
+     "al veintidós por ciento.",
+     "al 22% al año."
+    ]
+   ]
+  },
+  {
+   "id": "l04",
+   "pausa": 0.3,
+   "partes": [
+    [
+     "Así anda el promedio en Estados Unidos.",
+     "Así anda el promedio en EE. UU."
+    ],
+    [
+     "Y pagas cuarenta y cinco al mes.",
+     "Y pagas $45 al mes."
+    ]
+   ]
+  },
+  {
+   "id": "l05",
+   "pausa": 0.3,
+   "partes": [
+    [
+     "¿Cuánto tardas?",
+     "¿Cuánto tardas?"
+    ],
+    [
+     "Noventa y tres meses. ¡Casi ocho años!",
+     "93 meses. ¡Casi 8 años!"
+    ]
+   ]
+  },
+  {
+   "id": "l06",
+   "pausa": 0.3,
+   "partes": [
+    [
+     "Y solo de intereses,",
+     "Y solo de intereses,"
+    ],
+    [
+     "pagas dos mil ciento setenta y siete.",
+     "pagas $2,177."
+    ],
+    [
+     "¡Más de lo que debías!",
+     "¡Más de lo que debías!"
+    ]
+   ]
+  },
+  {
+   "id": "l07",
+   "pausa": 0.3,
+   "partes": [
+    [
+     "¿Por qué? El primer mes, de tus cuarenta y cinco,",
+     "¿Por qué? El primer mes, de tus $45,"
+    ],
+    [
+     "unos treinta y siete se los come el interés.",
+     "unos $37 se los come el interés."
+    ],
+    [
+     "Solo ocho bajan tu deuda.",
+     "Solo $8 bajan tu deuda."
+    ]
+   ]
+  },
+  {
+   "id": "l08",
+   "pausa": 0.3,
+   "partes": [
+    [
+     "Ahora entran los cinco extra.",
+     "Ahora entran los $5 extra."
+    ],
+    [
+     "Cuatro semanas, veinte dólares más al mes.",
+     "4 semanas: $20 más al mes."
+    ]
+   ]
+  },
+  {
+   "id": "l09",
+   "pausa": 0.3,
+   "partes": [
+    [
+     "Y ya no bajan ocho.",
+     "Y ya no bajan $8."
+    ],
+    [
+     "Bajan veintiocho. ¡Más del triple!",
+     "Bajan $28. ¡Más del triple!"
+    ]
+   ]
+  },
+  {
+   "id": "l10",
+   "pausa": 0.3,
+   "partes": [
+    [
+     "Terminas en cuarenta y seis meses,",
+     "Terminas en 46 meses,"
+    ],
+    [
+     "y pagas novecientos setenta y uno de intereses.",
+     "y pagas $971 de intereses."
+    ]
+   ]
+  },
+  {
+   "id": "l11",
+   "pausa": 0.3,
+   "partes": [
+    [
+     "Haz la resta:",
+     "Haz la resta:"
+    ],
+    [
+     "mil doscientos seis dólares se quedan contigo.",
+     "$1,206 se quedan contigo."
+    ]
+   ]
+  },
+  {
+   "id": "l12",
+   "pausa": 0.3,
+   "partes": [
+    [
+     "Ahora sí, la trampa.",
+     "Ahora sí, la trampa."
+    ],
+    [
+     "Cuando debes menos, el pago mínimo suele bajar.",
+     "Si debes menos, el mínimo suele bajar."
+    ],
+    [
+     "Si tú bajas con él, vuelves a tardar años.",
+     "Si bajas con él, tardas años."
+    ]
+   ]
+  },
+  {
+   "id": "l13",
+   "pausa": 0.3,
+   "partes": [
+    [
+     "Truco uno: pago fijo.",
+     "Truco 1: pago fijo."
+    ],
+    [
+     "Sesenta y cinco, automático, el día que te pagan.",
+     "$65 automático, el día de pago."
+    ]
+   ]
+  },
+  {
+   "id": "l14",
+   "pausa": 0.3,
+   "partes": [
+    [
+     "Truco dos: esa tarjeta se va a dormir.",
+     "Truco 2: esa tarjeta se va a dormir."
+    ],
+    [
+     "Nada nuevo hasta terminarla.",
+     "Nada nuevo hasta terminarla."
+    ]
+   ]
+  },
+  {
+   "id": "l15",
+   "pausa": 0.3,
+   "partes": [
+    [
+     "Truco tres: ¿veinte al mes es mucho?",
+     "Truco 3: ¿$20 al mes es mucho?"
+    ],
+    [
+     "Con solo diez más, te ahorras ochocientos cincuenta y uno.",
+     "Con solo $10 más, te ahorras $851."
+    ]
+   ]
+  },
+  {
+   "id": "l16",
+   "pausa": 0.3,
+   "partes": [
+    [
+     "Guárdalo, y haz la cuenta con tu saldo y tu tasa.",
+     "Guárdalo y haz tu propia cuenta."
+    ],
+    [
+     "¿Te unes? Comenta: cinco.",
+     "¿Te unes? Comenta CINCO."
+    ]
+   ]
+  },
+  {
+   "id": "l17",
+   "pausa": 0.3,
+   "partes": [
+    [
+     "Sígueme para otro truco.",
+     "Sígueme para otro truco."
+    ],
+    [
+     "Y esta semana, aparta tus primeros cinco dólares.",
+     "Esta semana, aparta tus primeros $5."
+    ]
+   ]
+  }
+ ]
+}

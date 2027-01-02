@@ -24,3 +24,6 @@ Nunca pongas la foto de alguien de modo que parezca acusado de algo que no se le
 
 ## Tildes
 Revisa que Á É Í Ó Ú Ñ y ¿ ¡ existan en la letra elegida, también en mayúsculas ("SÍGUEME", "NÚMERO"). Si la letra no las trae, dibuja la tilde o usa otra letra. En el video de los 100 sobres salieron como minúsculas.
+
+## Música y sonidos nuevos (2027-01-01 21:52)
+"animo": "ragtime" = banda de los años 30 a 120 pulsos (rubber-hose). "chip" = consola (pixel-rpg). Eventos nuevos: boing, wood, ding.
