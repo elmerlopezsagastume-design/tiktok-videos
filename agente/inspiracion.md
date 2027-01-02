@@ -1,4 +1,4 @@
-> DESDE 2027-01-01 (pedido de Elmer): nicho único = reacciones a POLÉMICAS, con el diseño del video de la FIFA. Lo de abajo es historial de los nichos anteriores: no guía los temas ni el estilo.
+> DESDE 2027-01-01 19:42 (pedido de Elmer): nicho único = TRUCOS PARA TENER MÁS DINERO, con el formato del reto de 52 semanas (motor 3D agente/render.py). Ideas en agente/ideas-dinero.md. Lo de abajo es historial: no guía temas ni estilo.
 
 # Inspiración y lo que funciona
 
